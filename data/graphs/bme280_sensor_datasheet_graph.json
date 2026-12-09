@@ -1,0 +1,805 @@
+{
+  "doc_id": "bme280_sensor_datasheet",
+  "entities": [
+    {
+      "entity_id": "BME280_SENSOR",
+      "name": "bme280_sensor",
+      "entity_type": "Component",
+      "description": "Primary hardware component documented in bme280_sensor_datasheet."
+    },
+    {
+      "entity_id": "SPI",
+      "name": "SPI",
+      "entity_type": "Peripheral",
+      "description": "Peripheral SPI referenced in bme280_sensor_datasheet."
+    },
+    {
+      "entity_id": "CAN",
+      "name": "can",
+      "entity_type": "Peripheral",
+      "description": "Peripheral can referenced in bme280_sensor_datasheet."
+    },
+    {
+      "entity_id": "3_4_MHZ",
+      "name": "3.4 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 3.4 MHz."
+    },
+    {
+      "entity_id": "10_MHZ",
+      "name": "10 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 10 MHz."
+    },
+    {
+      "entity_id": "1_71_V",
+      "name": "1.71 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1.71 V."
+    },
+    {
+      "entity_id": "3_6_V",
+      "name": "3.6 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 3.6 V."
+    },
+    {
+      "entity_id": "1_2_V",
+      "name": "1.2 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1.2 V."
+    },
+    {
+      "entity_id": "1_58_V",
+      "name": "1.58 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1.58 V."
+    },
+    {
+      "entity_id": "0_65_V",
+      "name": "0.65 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 0.65 V."
+    },
+    {
+      "entity_id": "3_3V",
+      "name": "3.3V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 3.3V."
+    },
+    {
+      "entity_id": "ADC",
+      "name": "ADC",
+      "entity_type": "Peripheral",
+      "description": "Peripheral ADC referenced in bme280_sensor_datasheet."
+    },
+    {
+      "entity_id": "6V",
+      "name": "6V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 6V."
+    },
+    {
+      "entity_id": "1_62_V",
+      "name": "1.62 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1.62 V."
+    },
+    {
+      "entity_id": "3_MA",
+      "name": "3 mA",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 3 mA."
+    },
+    {
+      "entity_id": "1_20_V",
+      "name": "1.20 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1.20 V."
+    },
+    {
+      "entity_id": "1_MA",
+      "name": "1 mA",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1 mA."
+    },
+    {
+      "entity_id": "1_6_V",
+      "name": "1.6 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1.6 V."
+    },
+    {
+      "entity_id": "033A",
+      "name": "033A",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 033A."
+    },
+    {
+      "entity_id": "1_MHZ",
+      "name": "1 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1 MHz."
+    },
+    {
+      "entity_id": "I2C0",
+      "name": "I2C0",
+      "entity_type": "Peripheral",
+      "description": "Peripheral I2C0 referenced in bme280_sensor_datasheet."
+    }
+  ],
+  "triples": [
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "metal lid LGA - Digital interface I²C (up to 3.4 MHz) and SPI (3 and 4 wire, up to 10 MHz) - Supply voltage VDD main su",
+      "chunk_id": "8fd81c3242951c4e",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "idity, 300…1100 hPa - Humidity sensor and pressure sensor can be independently enabled / disabled - Register and perfor",
+      "chunk_id": "8fd81c3242951c4e",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_4_MHZ",
+      "evidence": "x 0.93 mm metal lid LGA - Digital interface I²C (up to 3.4 MHz) and SPI (3 and 4 wire, up to 10 MHz) - Supply voltage",
+      "chunk_id": "8fd81c3242951c4e",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "10_MHZ",
+      "evidence": "terface I²C (up to 3.4 MHz) and SPI (3 and 4 wire, up to 10 MHz) - Supply voltage VDD main supply voltage range: 1.71 V",
+      "chunk_id": "8fd81c3242951c4e",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_71_V",
+      "evidence": "10 MHz) - Supply voltage VDD main supply voltage range: 1.71 V to 3.6 V - Current consumption VDDIO interface voltage r",
+      "chunk_id": "8fd81c3242951c4e",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_6_V",
+      "evidence": "Supply voltage VDD main supply voltage range: 1.71 V to 3.6 V - Current consumption VDDIO interface voltage range: 1.2",
+      "chunk_id": "8fd81c3242951c4e",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_2_V",
+      "evidence": "6 V - Current consumption VDDIO interface voltage range: 1.2 V to 3.6 V 1.8 µA @ 1 Hz humidity and temperature 2.8 µA @",
+      "chunk_id": "8fd81c3242951c4e",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ure compensation of the pressure and humidity sensors and can also be used for estimation of the ambient temperature. T",
+      "chunk_id": "ad32806d4da34ddf",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "tion of the ambient temperature. The sensor provides both SPI and I²C interfaces and can be supplied using 1.71 to 3.6",
+      "chunk_id": "ad32806d4da34ddf",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "CAN",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_6_V",
+      "evidence": "SPI and I²C interfaces and can be supplied using 1.71 to 3.6 V for the sensor supply VDD and 1.2 to 3.6 V for the inter",
+      "chunk_id": "ad32806d4da34ddf",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "...................................... , 3 = 33. 6.3, 1 = SPI interface ...............................................",
+      "chunk_id": "24ba468969f216ee",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "................................ 6.3, 3 = 34. , 1 = 6.3.2 SPI read ....................................................",
+      "chunk_id": "cf3d03cdaf7e38a9",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "......................................................... SPI timings .................................................",
+      "chunk_id": "f719787418fe1379",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "............................. = Connection diagram 4-wire SPI .........................................................",
+      "chunk_id": "ef7c8e9919760ace",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_58_V",
+      "evidence": "| - | 1.58 V and VDDIO > 0.65 V. Start-up time, Min = . Start-up time",
+      "chunk_id": "bc8cc3ee8ae824f4",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "0_65_V",
+      "evidence": "| - | 1.58 V and VDDIO > 0.65 V. Start-up time, Min = . Start-up time, Typ = . Start-up",
+      "chunk_id": "bc8cc3ee8ae824f4",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3V",
+      "evidence": ", = . Relative accuracy pressure, Pa/K cm/K = hPa. VDD = 3.3V, TCOP = . VDD = 3.3V, 25…65 °C, 900 hPa = . VDD = 3.3V,",
+      "chunk_id": "d02f363fbc79c94b",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "gh level when VDDIO is switched off. Such a configuration can permanently damage the device due an excessive current fl",
+      "chunk_id": "757aeadac2edd579",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "sor modes: sleep mode, forced mode and normal mode. These can be selected using the mode[1:0] setting (see chapter 5.4.",
+      "chunk_id": "e7f877c577823e54",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ers are accessible; Chip-ID and compensation coefficients can be read. There are no special restrictions on interface t",
+      "chunk_id": "eae39a140cd95063",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "sensor returns to sleep mode and the measurement results can be obtained from the data registers. For a next measureme",
+      "chunk_id": "f70d2a8da97a397b",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "e standby time is determined by the setting t_sb[2:0] and can be set to between 0.5 and 1000 ms according to Table 27.",
+      "chunk_id": "e0376a5eda8aa2d2",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "the measurement period, the pressure and temperature data can be passed through an optional IIR filter, which removes s",
+      "chunk_id": "b62dd06a4e8cdbd1",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "The humidity measurement can be enabled or skipped. When enabled, several oversampling",
+      "chunk_id": "f13d96bf83c87d2b",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "resolution of the humidity measurement is fixed at 16 bit ADC output.",
+      "chunk_id": "f13d96bf83c87d2b",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "Pressure measurement can be enabled or skipped. When enabled, several oversampling",
+      "chunk_id": "2c29607855f55cbe",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "Temperature measurement can be enabled or skipped. Skipping the measurement could be",
+      "chunk_id": "aca4f8d1f0e3bc20",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "lter memory, and data_ADC is the data coming from current ADC acquisition. Data_filtered is the new value of filter mem",
+      "chunk_id": "92bbdddb1c421636",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "that will be sent to the output registers. The IIR filter can be configured to different filter coefficients, which slo",
+      "chunk_id": "92bbdddb1c421636",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "Since the BME280 does not sample continuously, filtering can suffer from signals with a frequency higher than the samp",
+      "chunk_id": "9d98e01bafc4bb65",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "the burst read is marked by the rising edge of CSB pin in SPI case or by the recognition of a stop condition in I 2 C c",
+      "chunk_id": "5b93393b4e093f83",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "The BME280 output consists of the ADC output values. However, each sensing element behaves diff",
+      "chunk_id": "a3ea672e4a9ee3ac",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ted. In this case the floating-point code in appendix 8.1 can be used as an alternative. For 8-bit micro controllers, t",
+      "chunk_id": "a3ea672e4a9ee3ac",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "t and compensation. If this is not wanted, the code below can be applied at the user's risk. Both pressure and temperat",
+      "chunk_id": "c91b3f64a7ad8d97",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ification number chip_id[7:0], which is 0x60. This number can be read as soon as the device finished the power-on-reset",
+      "chunk_id": "4fdfcb5eed8d1763",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": ", Name = spi3w_en[0]. Bit 0, Description = Enables 3-wire SPI interface when set to '1'. See chapter 6.3 for details. T",
+      "chunk_id": "d54d26d9645d8343",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "The BME280 supports the I²C and SPI digital interfaces; it acts as a slave for both protocols",
+      "chunk_id": "bf68b9ee7510c20a",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": ", the I²C interface is active. If CSB is pulled down, the SPI interface is activated. After CSB has been pulled down on",
+      "chunk_id": "ae7c956d9a94d36e",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ts are fixed. The last bit is changeable by SDO value and can be changed during operation. Connecting SDO to GND result",
+      "chunk_id": "ae7c956d9a94d36e",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "The SPI interface is compatible with SPI mode '00' (CPOL = CPHA =",
+      "chunk_id": "59d9aa07a78408c3",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "bytes and register data. The control bytes consist of the SPI register address (= full register address without bit 7)",
+      "chunk_id": "63380288028e290f",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "7) and the write command (bit7 = RW = '0'). Several pairs can be written without raising CSB. The transaction is ended",
+      "chunk_id": "63380288028e290f",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "ending one control byte. The control bytes consist of the SPI register address (= full register address without bit 7)",
+      "chunk_id": "b51c3d8d64fd6b7d",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "| - | | Figure 13: SPI multiple byte read | | CSB =, Control byte.RW = . CSB =,",
+      "chunk_id": "3b8e18b0704e48d5",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "Output low level I 2 C, Unit = %VDDI O. Output low level SPI, Symbol = Vol_SDO. Output low level SPI, Condition = VDDI",
+      "chunk_id": "806cad0d17cfee58",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_2_V",
+      "evidence": "vel, Symbol = Vil_si. Input low level, Condition = VDDIO=1.2 V to 3. 6V. Input low level, Min = . Input low level, Typ",
+      "chunk_id": "806cad0d17cfee58",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "6V",
+      "evidence": "l = Vil_si. Input low level, Condition = VDDIO=1.2 V to 3. 6V. Input low level, Min = . Input low level, Typ = . Input l",
+      "chunk_id": "806cad0d17cfee58",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_6_V",
+      "evidence": "l = Vih_si. Input high level, Condition = VDDIO=1.2 V to 3.6 V. Input high level, Min = 80. Input high level, Typ = . I",
+      "chunk_id": "806cad0d17cfee58",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_62_V",
+      "evidence": "bol = Vol_SDI. Output low level I 2 C, Condition = VDDIO=1.62 V, Iol=3 mA. Output low level I 2 C, Min = . Output low le",
+      "chunk_id": "806cad0d17cfee58",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_MA",
+      "evidence": "DI. Output low level I 2 C, Condition = VDDIO=1.62 V, Iol=3 mA. Output low level I 2 C, Min = . Output low level I 2 C,",
+      "chunk_id": "806cad0d17cfee58",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_20_V",
+      "evidence": "= Vol_SDI_1.2. Output low level I 2 C, Condition = VDDIO=1.20 V, Iol=3 mA. Output low level I 2 C, Min = . Output low le",
+      "chunk_id": "806cad0d17cfee58",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_62_V",
+      "evidence": "ymbol = Vol_SDO. Output low level SPI, Condition = VDDIO=1.62 V, Iol=1 mA. Output low level SPI, Min = . Output low leve",
+      "chunk_id": "806cad0d17cfee58",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_MA",
+      "evidence": "_SDO. Output low level SPI, Condition = VDDIO=1.62 V, Iol=1 mA. Output low level SPI, Min = . Output low level SPI, Typ",
+      "chunk_id": "806cad0d17cfee58",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_20_V",
+      "evidence": "l = Vol_SDO_1.2. Output low level SPI, Condition = VDDIO=1.20 V, Iol=1 mA. Output low level SPI, Min = . Output low leve",
+      "chunk_id": "806cad0d17cfee58",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_MA",
+      "evidence": "| - | Ioh=1 mA (SDO, SDI). Output high level, Min = 80. Output high leve",
+      "chunk_id": "7f94f03bb8a446f1",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_20_V",
+      "evidence": ", Symbol = Voh_1.2. Output high level, Condition = VDDIO=1.20 V, Ioh=1 mA (SDO, SDI). Output high level, Min = 60. Outpu",
+      "chunk_id": "7f94f03bb8a446f1",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_62_V",
+      "evidence": "W. SCK low pulse, Condition = HS mode, Cb≤100 pF VDDIO = 1.62 V. SCK low pulse, Min = 160. SCK low pulse, Typ = . SCK lo",
+      "chunk_id": "40fa664d43dc1552",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_2_V",
+      "evidence": "W. SCK low pulse, Condition = HS mode, Cb≤100 pF VDDIO = 1.2 V. SCK low pulse, Min = 210. SCK low pulse, Typ = . SCK lo",
+      "chunk_id": "40fa664d43dc1552",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "The SPI timing diagram is in Figure 15, while the corresponding v",
+      "chunk_id": "8a8c6dd10494d5db",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "| - | | Table 34: SPI timings | | SPI clock input frequency, Symbol = F_spi. SP",
+      "chunk_id": "b1f0bc399eafd1e3",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_6_V",
+      "evidence": "lay_sdo. SDO output delay, Condition = 25 pF load, VDDIO=1.6 V min. SDO output delay, Min = . SDO output delay, Typ = .",
+      "chunk_id": "b1f0bc399eafd1e3",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_2_V",
+      "evidence": "lay_sdo. SDO output delay, Condition = 25 pF load, VDDIO=1.2 V min. SDO output delay, Min = . SDO output delay, Typ = .",
+      "chunk_id": "b1f0bc399eafd1e3",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "O Type. = Supply. 1, Description. = Ground. 1, Connect to.SPI 4W = GND. 1, Connect to.SPI 3W = GND. 1, Connect to.I²C =",
+      "chunk_id": "8557e2def519b84d",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "| - | 4W = VDD. 8, Connect to.SPI 3W = . 8, Connect to.I²C = |",
+      "chunk_id": "3288602933cc7052",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "Figure 18: 4-wire SPI connection diagram Note: The recommended value for C1, C2",
+      "chunk_id": "6238f341d4d871c4",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "Figure 19: 3-wire SPI connection diagram Note: The recommended value for C1, C2",
+      "chunk_id": "cab74fb070f91c32",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "033A",
+      "evidence": "etic Solid State Surface Mount Devices\" - IPC/JEDEC J-STD-033A \"Joint Industry Standard: Handling, Packing, Shipping and",
+      "chunk_id": "3f4d3022088f8ff8",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ng operation the sensor chip is sensitive to light, which can influence the accuracy of the measurement (photo-current",
+      "chunk_id": "9021bfb938db3b72",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "described above are 100% identical for all sources, there can be differences in the chemical content and the internal s",
+      "chunk_id": "6d65ebff179c4c64",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "t and compensation. If this is not wanted, the code below can be applied at the user's risk. Both pressure and temperat",
+      "chunk_id": "bcbcd3abe73ff992",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "t and compensation. If this is not wanted, the code below can be applied at the user's risk. Both pressure and temperat",
+      "chunk_id": "ae6e61b33bff5902",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "s for humidity, temperature and pressure oversampling and can be calculated in milliseconds using the formulas below. <",
+      "chunk_id": "9f8af16f16dfa681",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "orced by the master. The highest possible frequency in Hz can be calculated as: <!-- formula-not-decoded --> If measure",
+      "chunk_id": "f11efca796451822",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "depends on the measurement time and the standby time and can be calculated in Hz using the following formula: <!-- for",
+      "chunk_id": "0753e8b7e8e1a9ee",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "he selected filter coefficient and the data rate used. It can be calculated using the following formula: <!-- formula-n",
+      "chunk_id": "5fb83e0d7ede69cb",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "nd the sensor mode, but not on the IIR filter setting. It can be calculated as: <!-- formula-not-decoded --> <!-- formu",
+      "chunk_id": "3e2510dabd0f3900",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "(Application Programming Interface) of the sensor, which can be obtained from Bosch Sensortec and is also included in",
+      "chunk_id": "daae0c29ffe4cf14",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "A list of the possible function return codes can be found below. - 0 Sensor OK - 10 Communication error or",
+      "chunk_id": "340a0549ad8fb935",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "Assuming burst read is used, the following time duration can be expected for communication including overhead: -  6.0",
+      "chunk_id": "332a8dbc69f3b624",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "C at 100 kHz -  1.5 ms for I²C at 400 kHz -  0.5 ms for SPI at 1 MHz Assuming a 400 kHz I²C interface with burst read",
+      "chunk_id": "332a8dbc69f3b624",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_MHZ",
+      "evidence": "kHz -  1.5 ms for I²C at 400 kHz -  0.5 ms for SPI at 1 MHz Assuming a 400 kHz I²C interface with burst reads, the t",
+      "chunk_id": "332a8dbc69f3b624",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "results are clipped to the respective minimum or maximum ADC values, this is usually caused by defective bond wires. H",
+      "chunk_id": "5c04e29cfc764a2b",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ill therefore not be detected with this test. These cases can be detected by the plausibility test instead.",
+      "chunk_id": "5c04e29cfc764a2b",
+      "doc_id": "bme280_sensor_datasheet"
+    },
+    {
+      "subject_id": "BME280_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "I2C0",
+      "evidence": "gpos; array[0] = reg_addr; iError = I2C_write_read_string(I2C0, device_addr, array, array, 1, cnt); for(stringpos=0;stri",
+      "chunk_id": "8026f6b9231877fc",
+      "doc_id": "bme280_sensor_datasheet"
+    }
+  ]
+}

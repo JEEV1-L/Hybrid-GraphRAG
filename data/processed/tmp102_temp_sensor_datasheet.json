@@ -1,0 +1,1341 @@
+{
+  "doc_id": "tmp102_temp_sensor_datasheet",
+  "source_file": "tmp102_temp_sensor_datasheet.pdf",
+  "total_pages": 33,
+  "chunks": [
+    {
+      "chunk_id": "cc2f694f71b69854",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        1
+      ],
+      "section_header": "",
+      "text": "[TMP102](https://www.ti.com/product/TMP102)\nSBOS397I - AUGUST 2007 - REVISED JUNE 2024",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Root]\n[TMP102](https://www.ti.com/product/TMP102)\nSBOS397I - AUGUST 2007 - REVISED JUNE 2024",
+      "has_table": false
+    },
+    {
+      "chunk_id": "69e8d7781f9236a6",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        1
+      ],
+      "section_header": "1 Features",
+      "text": "- SOT563 package (1.6mm × 1.6mm) is a 68% smaller footprint than SOT-23\n- Accuracy without calibration:\n- 2.0°C (maximum) from -25°C to 85°C\n- 3.0°C (maximum) from -40°C to 125°C\n- Low quiescent current:\n- 7.5μA active (maximum)\n- 0.35μA shutdown (maximum)\n- Supply range: 1.4V to 3.6V\n- Resolution: 12 bits\n- Digital output: SMBus, two-wire, and I 2 C interface compatibility\n- NIST traceable",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 1 Features]\n- SOT563 package (1.6mm × 1.6mm) is a 68% smaller footprint than SOT-23\n- Accuracy without calibration:\n- 2.0°C (maximum) from -25°C to 85°C\n- 3.0°C (maximum) from -40°C to 125°C\n- Low quiescent current:\n- 7.5μA active (maximum)\n- 0.35μA shutdown (maximum)\n- Supply range: 1.4V to 3.6V\n- Resolution: 12 bits\n- Digital output: SMBus, two-wire, and I 2 C interface compatibility\n- NIST traceable",
+      "has_table": false
+    },
+    {
+      "chunk_id": "4ed33f88b9f17547",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        1
+      ],
+      "section_header": "2 Applications",
+      "text": "- [Portable electronics](https://www.ti.com/applications/personal-electronics/portable-electronics/overview.html/overview.html)\n- Power-supply temperature monitoring\n- [Connected peripherals and printers](https://www.ti.com/applications/personal-electronics/connected-peripherals-printers/overview.html)\n- [PC and notebooks](https://www.ti.com/applications/personal-electronics/pc-notebooks/overview.html)\n- Battery management\n- [Enterprise machine](https://www.ti.com/applications/enterprise-systems/enterprise-machine/overview.html)\n- [Thermostat](https://www.ti.com/solution/thermostat)\n- Electromechanical device temperatures\n- General temperature measurements:\n- [Factory automation & control](https://www.ti.com/applications/industrial/factory-automation/overview.html)\n- [Test & measurement](https://www.ti.com/applications/industrial/test-measurement/overview.html)\n- [Medical and healthcare](https://www.ti.com/applications/industrial/medical-healthcare/overview.html)\nSimplified Schematic",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 2 Applications]\n- [Portable electronics](https://www.ti.com/applications/personal-electronics/portable-electronics/overview.html/overview.html)\n- Power-supply temperature monitoring\n- [Connected peripherals and printers](https://www.ti.com/applications/personal-electronics/connected-peripherals-printers/overview.html)\n- [PC and notebooks](https://www.ti.com/applications/personal-electronics/pc-notebooks/overview.html)\n- Battery management\n- [Enterprise machine](https://www.ti.com/applications/enterprise-systems/enterprise-machine/overview.html)\n- [Thermostat](https://www.ti.com/solution/thermostat)\n- Electromechanical device temperatures\n- General temperature measurements:\n- [Factory automation & control](https://www.ti.com/applications/industrial/factory-automation/overview.html)\n- [Test & measurement](https://www.ti.com/applications/industrial/test-measurement/overview.html)\n- [Medical and healthcare](https://www.ti.com/applications/industrial/medical-healthcare/overview.html)\nSimplified Schematic",
+      "has_table": false
+    },
+    {
+      "chunk_id": "1952b6b8d915acfa",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        1
+      ],
+      "section_header": "3 Description",
+      "text": "The TMP102 device is a digital temperature sensor designed for NTC/PTC thermistor replacement where high accuracy is required. The device offers an accuracy of ±0.5°C without requiring calibration or external component signal conditioning. Device temperature sensors are highly linear and do not require complex calculations or lookup tables to derive the temperature. The on-chip 12-bit ADC offers resolutions down to 0.0625°C.\nThe 1.6mm × 1.6mm SOT563 package is 68% smaller footprint than an SOT-23 package. The TMP102 device features SMBus™, two-wire and I 2 C interface compatibility, and allows up to four devices on one bus. The device also features an SMBus alert function. The device is specified to operate over supply voltages from 1.4V to 3.6V with the maximum quiescent current of 7.5µA over the full operating range.\nThe TMP102 device is designed for extended temperature measurement in a variety of communication, computer, consumer, environmental, industrial, and instrumentation applications. The device is specified for operation over a temperature range of -40°C to 125°C.\nThe TMP102 production units are 100% tested against sensors that are NIST-traceable and are verified with equipment that are NIST-traceable through ISO/IEC 17025 accredited calibrations.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 3 Description]\nThe TMP102 device is a digital temperature sensor designed for NTC/PTC thermistor replacement where high accuracy is required. The device offers an accuracy of ±0.5°C without requiring calibration or external component signal conditioning. Device temperature sensors are highly linear and do not require complex calculations or lookup tables to derive the temperature. The on-chip 12-bit ADC offers resolutions down to 0.0625°C.\nThe 1.6mm × 1.6mm SOT563 package is 68% smaller footprint than an SOT-23 package. The TMP102 device features SMBus™, two-wire and I 2 C interface compatibility, and allows up to four devices on one bus. The device also features an SMBus alert function. The device is specified to operate over supply voltages from 1.4V to 3.6V with the maximum quiescent current of 7.5µA over the full operating range.\nThe TMP102 device is designed for extended temperature measurement in a variety of communication, computer, consumer, environmental, industrial, and instrumentation applications. The device is specified for operation over a temperature range of -40°C to 125°C.\nThe TMP102 production units are 100% tested against sensors that are NIST-traceable and are verified with equipment that are NIST-traceable through ISO/IEC 17025 accredited calibrations.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "2df23f3f0245e6e3",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        1
+      ],
+      "section_header": "Package Information",
+      "text": "TMP102, PACKAGE (1) = SOT563 (6). TMP102, PACKAGE SIZE (2) = 1.60mm × 1.60mm\n- (1) For more information, see Section 10.\n- (2) The package size (length × width) is a nominal value and includes pins, where applicable.\nBlock Diagram",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Package Information]\nTMP102, PACKAGE (1) = SOT563 (6). TMP102, PACKAGE SIZE (2) = 1.60mm × 1.60mm\n- (1) For more information, see Section 10.\n- (2) The package size (length × width) is a nominal value and includes pins, where applicable.\nBlock Diagram",
+      "has_table": true
+    },
+    {
+      "chunk_id": "31198d454d9a95e3",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        2
+      ],
+      "section_header": "Table of Contents",
+      "text": "| - |\n| 1 Features............................................................................1, 1 = 6.5 Programming............................................................. 1 Features............................................................................1, 2 = 16. 2 Applications.....................................................................1, 1 = 7 Application and Implementation..................................20. 2 Applications.....................................................................1, 2 = . 3 Description.......................................................................1, 1 = 7.1 Application",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table of Contents]\n| - |\n| 1 Features............................................................................1, 1 = 6.5 Programming............................................................. 1 Features............................................................................1, 2 = 16. 2 Applications.....................................................................1, 1 = 7 Application and Implementation..................................20. 2 Applications.....................................................................1, 2 = . 3 Description.......................................................................1, 1 = 7.1 Application",
+      "has_table": false
+    },
+    {
+      "chunk_id": "cfd537e5f076c643",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        2
+      ],
+      "section_header": "Table of Contents",
+      "text": "| - |\n Information.............................................. 3 Description.......................................................................1, 2 = 20. 4 Pin Configuration and Functions...................................3, 1 = 7.2 Typical Application..................................................... 4 Pin Configuration and Functions...................................3, 2 = 20. 5 Specifications.................................................................. 4, 1 = 7.3 Power Supply Recommendations.............................21. 5 Specifications.................................................................. 4, 2 = . 5.1 Absolute Maximum Ratings........................................ 4, 1 =",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table of Contents]\n| - |\n Information.............................................. 3 Description.......................................................................1, 2 = 20. 4 Pin Configuration and Functions...................................3, 1 = 7.2 Typical Application..................................................... 4 Pin Configuration and Functions...................................3, 2 = 20. 5 Specifications.................................................................. 4, 1 = 7.3 Power Supply Recommendations.............................21. 5 Specifications.................................................................. 4, 2 = . 5.1 Absolute Maximum Ratings........................................ 4, 1 =",
+      "has_table": false
+    },
+    {
+      "chunk_id": "8ff1216a66fca806",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        2
+      ],
+      "section_header": "Table of Contents",
+      "text": "| - |\n 7.4 Layout........................................................................ 5.1 Absolute Maximum Ratings........................................ 4, 2 = 22. 5.2 ESD Ratings............................................................... 4, 1 = 8 Device and Documentation Support............................23. 5.2 ESD Ratings............................................................... 4, 2 = . 5.3 Recommended Operating Conditions.........................4, 1 = 8.1 Documentation Support............................................. 5.3 Recommended Operating Conditions.........................4, 2 = 23. 5.4 Thermal Information....................................................4, 1 = 8.2 Receiving Notification of Documentation",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table of Contents]\n| - |\n 7.4 Layout........................................................................ 5.1 Absolute Maximum Ratings........................................ 4, 2 = 22. 5.2 ESD Ratings............................................................... 4, 1 = 8 Device and Documentation Support............................23. 5.2 ESD Ratings............................................................... 4, 2 = . 5.3 Recommended Operating Conditions.........................4, 1 = 8.1 Documentation Support............................................. 5.3 Recommended Operating Conditions.........................4, 2 = 23. 5.4 Thermal Information....................................................4, 1 = 8.2 Receiving Notification of Documentation",
+      "has_table": false
+    },
+    {
+      "chunk_id": "c95909a472401244",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        2
+      ],
+      "section_header": "Table of Contents",
+      "text": "| - |\n Updates....23. 5.4 Thermal Information....................................................4, 2 = . 5.5 Electrical Characteristics.............................................5, 1 = 8.3 Support Resources.................................................... 5.5 Electrical Characteristics.............................................5, 2 = 23. 5.6 Timing Requirements..................................................6, 1 = 8.4 Trademarks...............................................................23. 5.6 Timing Requirements..................................................6, 2 = . 5.7 Typical Characteristics................................................7, 1 = 8.5 Electrostatic Discharge",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table of Contents]\n| - |\n Updates....23. 5.4 Thermal Information....................................................4, 2 = . 5.5 Electrical Characteristics.............................................5, 1 = 8.3 Support Resources.................................................... 5.5 Electrical Characteristics.............................................5, 2 = 23. 5.6 Timing Requirements..................................................6, 1 = 8.4 Trademarks...............................................................23. 5.6 Timing Requirements..................................................6, 2 = . 5.7 Typical Characteristics................................................7, 1 = 8.5 Electrostatic Discharge",
+      "has_table": false
+    },
+    {
+      "chunk_id": "70d8dcba5fb4249c",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        2
+      ],
+      "section_header": "Table of Contents",
+      "text": "| - |\n Caution................................23. 5.7 Typical Characteristics................................................7, 2 = . 6 Detailed Description........................................................8, 1 = 8.6 Glossary....................................................................23. 6 Detailed Description........................................................8, 2 = . 6.1 Overview.....................................................................8, 1 = 9 Revision History............................................................. 6.1",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table of Contents]\n| - |\n Caution................................23. 5.7 Typical Characteristics................................................7, 2 = . 6 Detailed Description........................................................8, 1 = 8.6 Glossary....................................................................23. 6 Detailed Description........................................................8, 2 = . 6.1 Overview.....................................................................8, 1 = 9 Revision History............................................................. 6.1",
+      "has_table": false
+    },
+    {
+      "chunk_id": "76111e43ddd667bf",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        2
+      ],
+      "section_header": "Table of Contents",
+      "text": "| - |\n Overview.....................................................................8, 2 = 23. 6.2 Functional Block Diagram...........................................8 6.3 Feature Description.....................................................8, 1 = 10 Mechanical, Packaging, and Orderable Information..................................................................... 6.2 Functional Block Diagram...........................................8 6.3 Feature Description.....................................................8, 2 = 25. 6.4 Device Functional Modes..........................................14, 1 = . 6.4 Device Functional Modes..........................................14, 2 = |",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table of Contents]\n| - |\n Overview.....................................................................8, 2 = 23. 6.2 Functional Block Diagram...........................................8 6.3 Feature Description.....................................................8, 1 = 10 Mechanical, Packaging, and Orderable Information..................................................................... 6.2 Functional Block Diagram...........................................8 6.3 Feature Description.....................................................8, 2 = 25. 6.4 Device Functional Modes..........................................14, 1 = . 6.4 Device Functional Modes..........................................14, 2 = |",
+      "has_table": false
+    },
+    {
+      "chunk_id": "31a4129b2be4c0dd",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        3
+      ],
+      "section_header": "4 Pin Configuration and Functions",
+      "text": "Figure 4-1. DRL Package 6-Pin SOT563 Top View\nTable 4-1. Pin Functions\n\n1, PIN.NAME = SCL. 1, TYPE (1) = I. 1, DESCRIPTION = Serial clock. 2, PIN.NAME = GND. 2, TYPE (1) = -. 2, DESCRIPTION = Ground. 3, PIN.NAME = ALERT. 3, TYPE (1) = O. 3, DESCRIPTION = Overtemperature alert. Open-drain output; requires a pullup resistor.. 4, PIN.NAME = ADD0. 4, TYPE (1) = I. 4, DESCRIPTION = Address select. Connect to GND or V+. 5, PIN.NAME = V+. 5, TYPE (1) = I. 5, DESCRIPTION = Supply voltage, 1.4 V to 3.6 V. 6, PIN.NAME = SDA. 6, TYPE (1) = I/O. 6, DESCRIPTION = Serial data. Open-drain output; requires a pullup resistor.\n\n(1) I = Input, O = Output, I/O = Input or Output",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 4 Pin Configuration and Functions]\nFigure 4-1. DRL Package 6-Pin SOT563 Top View\nTable 4-1. Pin Functions\n\n1, PIN.NAME = SCL. 1, TYPE (1) = I. 1, DESCRIPTION = Serial clock. 2, PIN.NAME = GND. 2, TYPE (1) = -. 2, DESCRIPTION = Ground. 3, PIN.NAME = ALERT. 3, TYPE (1) = O. 3, DESCRIPTION = Overtemperature alert. Open-drain output; requires a pullup resistor.. 4, PIN.NAME = ADD0. 4, TYPE (1) = I. 4, DESCRIPTION = Address select. Connect to GND or V+. 5, PIN.NAME = V+. 5, TYPE (1) = I. 5, DESCRIPTION = Supply voltage, 1.4 V to 3.6 V. 6, PIN.NAME = SDA. 6, TYPE (1) = I/O. 6, DESCRIPTION = Serial data. Open-drain output; requires a pullup resistor.\n\n(1) I = Input, O = Output, I/O = Input or Output",
+      "has_table": true
+    },
+    {
+      "chunk_id": "7002c150b2892995",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        4
+      ],
+      "section_header": "5.1 Absolute Maximum Ratings",
+      "text": "Over operating free-air temperature range (unless otherwise noted) (1)\nSupply voltage, MIN = 4. Supply voltage, MAX = 4. Supply voltage, UNIT = V. Voltage at SCL, SDA and ADD0 (2), MIN = -0.5. Voltage at SCL, SDA and ADD0 (2), MAX = 4. Voltage at SCL, SDA and ADD0 (2), UNIT = V. Voltage at ALERT, MIN = ((V+) + 0.3) and ≤ 4. Voltage at ALERT, MAX = ((V+) + 0.3) and ≤ 4. Voltage at ALERT, UNIT = V. Operating temperature, MIN = -55. Operating temperature, MAX = 150. Operating temperature, UNIT = °C. Junction temperature, MIN = 150. Junction temperature, MAX = 150. Junction temperature, UNIT = °C. Storage temperature, Tstg, MIN = -60. Storage temperature, Tstg, MAX = 150. Storage temperature, Tstg, UNIT = °C\n\n(1) Operation outside the Absolute Maximum Ratings may cause permanent device damage. Absolute Maximum Ratings do not imply functional operation of the device at these or any other conditions beyond those listed under Recommended Operating Conditions. If used outside the Recommended Operating Conditions but within the Absolute Maximum Ratings, the device may not be fully functional, and this may affect device reliability, functionality, performance, and shorten the device lifetime.\n\n(2) Input voltage rating applies to all TMP102 input voltages.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.1 Absolute Maximum Ratings]\nOver operating free-air temperature range (unless otherwise noted) (1)\nSupply voltage, MIN = 4. Supply voltage, MAX = 4. Supply voltage, UNIT = V. Voltage at SCL, SDA and ADD0 (2), MIN = -0.5. Voltage at SCL, SDA and ADD0 (2), MAX = 4. Voltage at SCL, SDA and ADD0 (2), UNIT = V. Voltage at ALERT, MIN = ((V+) + 0.3) and ≤ 4. Voltage at ALERT, MAX = ((V+) + 0.3) and ≤ 4. Voltage at ALERT, UNIT = V. Operating temperature, MIN = -55. Operating temperature, MAX = 150. Operating temperature, UNIT = °C. Junction temperature, MIN = 150. Junction temperature, MAX = 150. Junction temperature, UNIT = °C. Storage temperature, Tstg, MIN = -60. Storage temperature, Tstg, MAX = 150. Storage temperature, Tstg, UNIT = °C\n\n(1) Operation outside the Absolute Maximum Ratings may cause permanent device damage. Absolute Maximum Ratings do not imply functional operation of the device at these or any other conditions beyond those listed under Recommended Operating Conditions. If used outside the Recommended Operating Conditions but within the Absolute Maximum Ratings, the device may not be fully functional, and this may affect device reliability, functionality, performance, and shorten the device lifetime.\n\n(2) Input voltage rating applies to all TMP102 input voltages.",
+      "has_table": true
+    },
+    {
+      "chunk_id": "64469b0746cee4e7",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        4
+      ],
+      "section_header": "5.2 ESD Ratings",
+      "text": "V(ESD),  = Electrostatic discharge. V(ESD), VALUE = Human-body model (HBM), per ANSI/ESDA/JEDEC JS-001 (1) ±2000. V(ESD), UNIT = . V(ESD),  = Electrostatic discharge. V(ESD), VALUE = Charged-device model (CDM), per JEDEC specification JESD22- C101 (2) ±1000. V(ESD), UNIT = V\n\n(1) Level listed above is the passing level per ANSI, ESDA, and JEDEC JS-001. JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process.\n\n(2) Level listed above is the passing level per EIA-JEDEC JESD22-C101. JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.2 ESD Ratings]\nV(ESD),  = Electrostatic discharge. V(ESD), VALUE = Human-body model (HBM), per ANSI/ESDA/JEDEC JS-001 (1) ±2000. V(ESD), UNIT = . V(ESD),  = Electrostatic discharge. V(ESD), VALUE = Charged-device model (CDM), per JEDEC specification JESD22- C101 (2) ±1000. V(ESD), UNIT = V\n\n(1) Level listed above is the passing level per ANSI, ESDA, and JEDEC JS-001. JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process.\n\n(2) Level listed above is the passing level per EIA-JEDEC JESD22-C101. JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process",
+      "has_table": true
+    },
+    {
+      "chunk_id": "09b07ea576570ea0",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        4
+      ],
+      "section_header": "5.3 Recommended Operating Conditions",
+      "text": "Over operating free-air temperature range (unless otherwise noted)\nV+,  = Supply voltage. V+, MIN = 1.4. V+, NOM = 3.3. V+, MAX = 3.6. V+, UNIT = V. TA,  = Operating free-air temperature. TA, MIN = -40. TA, NOM = . TA, MAX = 125. TA, UNIT = °C",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.3 Recommended Operating Conditions]\nOver operating free-air temperature range (unless otherwise noted)\nV+,  = Supply voltage. V+, MIN = 1.4. V+, NOM = 3.3. V+, MAX = 3.6. V+, UNIT = V. TA,  = Operating free-air temperature. TA, MIN = -40. TA, NOM = . TA, MAX = 125. TA, UNIT = °C",
+      "has_table": true
+    },
+    {
+      "chunk_id": "17743a91fb4309c9",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        4
+      ],
+      "section_header": "5.4 Thermal Information",
+      "text": "RθJA, THERMAL METRIC (1) = Junction-to-ambient thermal resistance. RθJA, TMP102 DRL (SOT563) 6 PINS = 240.2. RθJA, UNIT = °C/W. RθJC(top), THERMAL METRIC (1) = Junction-to-case (top) thermal resistance. RθJC(top), TMP102 DRL (SOT563) 6 PINS = 96.4. RθJC(top), UNIT = °C/W. RθJB, THERMAL METRIC (1) = Junction-to-board thermal resistance. RθJB, TMP102 DRL (SOT563) 6 PINS = 124.3. RθJB, UNIT = °C/W. ψJT, THERMAL METRIC (1) = Junction-to-top characterization parameter. ψJT, TMP102 DRL (SOT563) 6 PINS = 4.0. ψJT, UNIT = °C/W. ψJB, THERMAL METRIC (1) = Junction-to-board characterization parameter. ψJB, TMP102 DRL (SOT563) 6 PINS = 123.1. ψJB, UNIT = °C/W\n\n(1) For more information about traditional and new thermal metrics, see the Semiconductor and IC Package Thermal Metrics application note.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.4 Thermal Information]\nRθJA, THERMAL METRIC (1) = Junction-to-ambient thermal resistance. RθJA, TMP102 DRL (SOT563) 6 PINS = 240.2. RθJA, UNIT = °C/W. RθJC(top), THERMAL METRIC (1) = Junction-to-case (top) thermal resistance. RθJC(top), TMP102 DRL (SOT563) 6 PINS = 96.4. RθJC(top), UNIT = °C/W. RθJB, THERMAL METRIC (1) = Junction-to-board thermal resistance. RθJB, TMP102 DRL (SOT563) 6 PINS = 124.3. RθJB, UNIT = °C/W. ψJT, THERMAL METRIC (1) = Junction-to-top characterization parameter. ψJT, TMP102 DRL (SOT563) 6 PINS = 4.0. ψJT, UNIT = °C/W. ψJB, THERMAL METRIC (1) = Junction-to-board characterization parameter. ψJB, TMP102 DRL (SOT563) 6 PINS = 123.1. ψJB, UNIT = °C/W\n\n(1) For more information about traditional and new thermal metrics, see the Semiconductor and IC Package Thermal Metrics application note.",
+      "has_table": true
+    },
+    {
+      "chunk_id": "a8e8bb6aa0bc824e",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        5
+      ],
+      "section_header": "5.5 Electrical Characteristics",
+      "text": "At TA = 25°C and V+ = 1.4 to 3.6 V, unless otherwise noted.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.5 Electrical Characteristics]\nAt TA = 25°C and V+ = 1.4 to 3.6 V, unless otherwise noted.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "eb6b661bff64adc0",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        5
+      ],
+      "section_header": "5.5 Electrical Characteristics",
+      "text": "| - |\n| TEMPERATURE SENSOR, PARAMETER = TEMPERATURE SENSOR. TEMPERATURE SENSOR, TEST CONDITIONS = . TEMPERATURE SENSOR, MIN TYP = . TEMPERATURE SENSOR, MAX = . TEMPERATURE SENSOR, UNIT = . , PARAMETER = Range. , TEST CONDITIONS = . , MIN TYP = -40. , MAX = 125. , UNIT = °C. , PARAMETER = -25°C. , TEST CONDITIONS = to 85°C. , MIN TYP = ± 0.5. , MAX = ± 2. , UNIT = °C. , PARAMETER = Accuracy (temperature error). , TEST CONDITIONS = -40°C to 125°C. , MIN TYP = ± 1. , MAX = ± 3. , UNIT = . , PARAMETER = vs supply. , TEST CONDITIONS = . , MIN TYP = 0.2. , MAX = 0.5. , UNIT = °C/V. , PARAMETER = Resolution. , TEST CONDITIONS = . , MIN TYP = 0.0625. , MAX = . , UNIT = °C. DIGITAL INPUT/OUTPUT Input capacitance VIH Input logic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA Resolution Conversion time Conversion modes CR1 = 0, CR0 = 0 CR1 = 0, CR0 = 1 CR1 = 1, CR0 = 0 CR1 = 1, CR0 = 1 Timeout time POWER SUPPLY Operating supply range IQ Average quiescent current Serial bus inactive, CR1 0, CR0 = 1 Serial bus inactive, CR1 1, CR0 = 0 (default) Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz TEMPERATURE, PARAMETER = DIGITAL INPUT/OUTPUT Input capacitance VIH Input logic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.5 Electrical Characteristics]\n| - |\n| TEMPERATURE SENSOR, PARAMETER = TEMPERATURE SENSOR. TEMPERATURE SENSOR, TEST CONDITIONS = . TEMPERATURE SENSOR, MIN TYP = . TEMPERATURE SENSOR, MAX = . TEMPERATURE SENSOR, UNIT = . , PARAMETER = Range. , TEST CONDITIONS = . , MIN TYP = -40. , MAX = 125. , UNIT = °C. , PARAMETER = -25°C. , TEST CONDITIONS = to 85°C. , MIN TYP = ± 0.5. , MAX = ± 2. , UNIT = °C. , PARAMETER = Accuracy (temperature error). , TEST CONDITIONS = -40°C to 125°C. , MIN TYP = ± 1. , MAX = ± 3. , UNIT = . , PARAMETER = vs supply. , TEST CONDITIONS = . , MIN TYP = 0.2. , MAX = 0.5. , UNIT = °C/V. , PARAMETER = Resolution. , TEST CONDITIONS = . , MIN TYP = 0.0625. , MAX = . , UNIT = °C. DIGITAL INPUT/OUTPUT Input capacitance VIH Input logic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA Resolution Conversion time Conversion modes CR1 = 0, CR0 = 0 CR1 = 0, CR0 = 1 CR1 = 1, CR0 = 0 CR1 = 1, CR0 = 1 Timeout time POWER SUPPLY Operating supply range IQ Average quiescent current Serial bus inactive, CR1 0, CR0 = 1 Serial bus inactive, CR1 1, CR0 = 0 (default) Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz TEMPERATURE, PARAMETER = DIGITAL INPUT/OUTPUT Input capacitance VIH Input logic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3",
+      "has_table": true
+    },
+    {
+      "chunk_id": "7f38a8b24597f7d6",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        5
+      ],
+      "section_header": "5.5 Electrical Characteristics",
+      "text": "| - |\n mA Resolution Conversion time Conversion modes CR1 = 0, CR0 = 0 CR1 = 0, CR0 = 1 CR1 = 1, CR0 = 0 CR1 = 1, CR0 = 1 Timeout time POWER SUPPLY Operating supply range IQ Average quiescent current Serial bus inactive, CR1 0, CR0 = 1 Serial bus inactive, CR1 1, CR0 = 0 (default) Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz TEMPERATURE. DIGITAL INPUT/OUTPUT Input capacitance VIH Input logic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA Resolution Conversion time Conversion modes CR1 = 0, CR0 = 0 CR1 = 0, CR0 = 1 CR1 = 1, CR0 = 0 CR1 = 1, CR0 = 1 Timeout time POWER SUPPLY Operating supply range IQ Average quiescent current Serial bus inactive, CR1 0, CR0 = 1 Serial bus inactive, CR1 1, CR0 = 0 (default) Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz TEMPERATURE, TEST CONDITIONS = . DIGITAL INPUT/OUTPUT Input capacitance VIH Input logic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA Resolution Conversion time Conversion modes CR1 = 0, CR0 = 0 CR1 = 0, CR0 = 1 CR1 = 1, CR0 = 0 CR1 = 1, CR0 = 1 Timeout time POWER SUPPLY Operating supply range IQ Average quiescent current Serial bus inactive, CR1 0, CR0",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.5 Electrical Characteristics]\n| - |\n mA Resolution Conversion time Conversion modes CR1 = 0, CR0 = 0 CR1 = 0, CR0 = 1 CR1 = 1, CR0 = 0 CR1 = 1, CR0 = 1 Timeout time POWER SUPPLY Operating supply range IQ Average quiescent current Serial bus inactive, CR1 0, CR0 = 1 Serial bus inactive, CR1 1, CR0 = 0 (default) Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz TEMPERATURE. DIGITAL INPUT/OUTPUT Input capacitance VIH Input logic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA Resolution Conversion time Conversion modes CR1 = 0, CR0 = 0 CR1 = 0, CR0 = 1 CR1 = 1, CR0 = 0 CR1 = 1, CR0 = 1 Timeout time POWER SUPPLY Operating supply range IQ Average quiescent current Serial bus inactive, CR1 0, CR0 = 1 Serial bus inactive, CR1 1, CR0 = 0 (default) Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz TEMPERATURE, TEST CONDITIONS = . DIGITAL INPUT/OUTPUT Input capacitance VIH Input logic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA Resolution Conversion time Conversion modes CR1 = 0, CR0 = 0 CR1 = 0, CR0 = 1 CR1 = 1, CR0 = 0 CR1 = 1, CR0 = 1 Timeout time POWER SUPPLY Operating supply range IQ Average quiescent current Serial bus inactive, CR1 0, CR0",
+      "has_table": true
+    },
+    {
+      "chunk_id": "edb08b26839bf18b",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        5
+      ],
+      "section_header": "5.5 Electrical Characteristics",
+      "text": "| - |\n = 1 Serial bus inactive, CR1 1, CR0 = 0 (default) Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz TEMPERATURE, MIN TYP = . DIGITAL INPUT/OUTPUT Input capacitance VIH Input logic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA Resolution Conversion time Conversion modes CR1 = 0, CR0 = 0 CR1 = 0, CR0 = 1 CR1 = 1, CR0 = 0 CR1 = 1, CR0 = 1 Timeout time POWER SUPPLY Operating supply range IQ Average quiescent current Serial bus inactive, CR1 0, CR0 = 1 Serial bus inactive, CR1 1, CR0 = 0 (default) Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz TEMPERATURE, MAX = . DIGITAL INPUT/OUTPUT Input capacitance VIH Input logic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA Resolution Conversion time Conversion modes CR1 = 0, CR0 = 0 CR1 = 0, CR0 = 1 CR1 = 1, CR0 = 0 CR1 = 1, CR0 = 1 Timeout time POWER SUPPLY Operating supply range IQ Average quiescent current Serial bus inactive, CR1 0, CR0 = 1 Serial bus inactive, CR1 1, CR0 = 0 (default) Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus active, SCL frequency = 400 kHz Serial bus active,",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.5 Electrical Characteristics]\n| - |\n = 1 Serial bus inactive, CR1 1, CR0 = 0 (default) Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz TEMPERATURE, MIN TYP = . DIGITAL INPUT/OUTPUT Input capacitance VIH Input logic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA Resolution Conversion time Conversion modes CR1 = 0, CR0 = 0 CR1 = 0, CR0 = 1 CR1 = 1, CR0 = 0 CR1 = 1, CR0 = 1 Timeout time POWER SUPPLY Operating supply range IQ Average quiescent current Serial bus inactive, CR1 0, CR0 = 1 Serial bus inactive, CR1 1, CR0 = 0 (default) Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz TEMPERATURE, MAX = . DIGITAL INPUT/OUTPUT Input capacitance VIH Input logic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA Resolution Conversion time Conversion modes CR1 = 0, CR0 = 0 CR1 = 0, CR0 = 1 CR1 = 1, CR0 = 0 CR1 = 1, CR0 = 1 Timeout time POWER SUPPLY Operating supply range IQ Average quiescent current Serial bus inactive, CR1 0, CR0 = 1 Serial bus inactive, CR1 1, CR0 = 0 (default) Serial bus active, SCL frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus active, SCL frequency = 400 kHz Serial bus active,",
+      "has_table": true
+    },
+    {
+      "chunk_id": "ecb784d6dc6b2071",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        5
+      ],
+      "section_header": "5.5 Electrical Characteristics",
+      "text": "| - |\n SCL frequency = 2.85 MHz TEMPERATURE, UNIT = . , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 3. , MAX = . , UNIT = pF. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 0.7 × (V+). , MAX = 3.6. , UNIT = V. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = -0.5. , MAX = 0.3 × (V+). , UNIT = V. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = . , MAX = 1. , UNIT = µA. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 0. , MAX = 0.4. , UNIT = V. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = . , MAX = 0.2 × (V+). , UNIT = . , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 0 0. , MAX = 0.4. , UNIT = . , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = . , MAX = 0.2 × (V+). , UNIT = . , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 0 12. , MAX = . , UNIT = Bit. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 10 0.25. , MAX = 15. , UNIT = ms. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 1. , MAX = . , UNIT = . , PARAMETER = . , TEST CONDITIONS = (default). , MIN TYP = 4 8. , MAX = . , UNIT = Conv/s. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 30. , MAX = 40. , UNIT = ms. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 1.4. , MAX = 3.6. , UNIT = V. , PARAMETER = . , TEST CONDITIONS = =. , MIN TYP = 3.2. , MAX = 5. , UNIT = . , PARAMETER = . , TEST CONDITIONS = =. , MIN TYP = 4.8. , MAX = 7.5. , UNIT = . , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 10. , MAX = . , UNIT =",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.5 Electrical Characteristics]\n| - |\n SCL frequency = 2.85 MHz TEMPERATURE, UNIT = . , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 3. , MAX = . , UNIT = pF. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 0.7 × (V+). , MAX = 3.6. , UNIT = V. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = -0.5. , MAX = 0.3 × (V+). , UNIT = V. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = . , MAX = 1. , UNIT = µA. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 0. , MAX = 0.4. , UNIT = V. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = . , MAX = 0.2 × (V+). , UNIT = . , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 0 0. , MAX = 0.4. , UNIT = . , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = . , MAX = 0.2 × (V+). , UNIT = . , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 0 12. , MAX = . , UNIT = Bit. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 10 0.25. , MAX = 15. , UNIT = ms. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 1. , MAX = . , UNIT = . , PARAMETER = . , TEST CONDITIONS = (default). , MIN TYP = 4 8. , MAX = . , UNIT = Conv/s. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 30. , MAX = 40. , UNIT = ms. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 1.4. , MAX = 3.6. , UNIT = V. , PARAMETER = . , TEST CONDITIONS = =. , MIN TYP = 3.2. , MAX = 5. , UNIT = . , PARAMETER = . , TEST CONDITIONS = =. , MIN TYP = 4.8. , MAX = 7.5. , UNIT = . , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 10. , MAX = . , UNIT =",
+      "has_table": true
+    },
+    {
+      "chunk_id": "3d14763f02f9a83c",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        5
+      ],
+      "section_header": "5.5 Electrical Characteristics",
+      "text": "| - |\n µA. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 40. , MAX = . , UNIT = . , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 0.15. , MAX = 0.35. , UNIT = . , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 5.5. , MAX = . , UNIT = µA. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 35. , MAX = . , UNIT = . , PARAMETER = Specified range. , TEST CONDITIONS = . , MIN TYP = -40. , MAX = 125. , UNIT = °C °C. , PARAMETER = Operating range. , TEST CONDITIONS = . , MIN TYP = -55. , MAX = 150. , UNIT = |",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.5 Electrical Characteristics]\n| - |\n µA. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 40. , MAX = . , UNIT = . , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 0.15. , MAX = 0.35. , UNIT = . , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 5.5. , MAX = . , UNIT = µA. , PARAMETER = . , TEST CONDITIONS = . , MIN TYP = 35. , MAX = . , UNIT = . , PARAMETER = Specified range. , TEST CONDITIONS = . , MIN TYP = -40. , MAX = 125. , UNIT = °C °C. , PARAMETER = Operating range. , TEST CONDITIONS = . , MIN TYP = -55. , MAX = 150. , UNIT = |",
+      "has_table": true
+    },
+    {
+      "chunk_id": "c40ff3539ec49df1",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        6
+      ],
+      "section_header": "5.6 Timing Requirements",
+      "text": "See the Timing Diagrams section for additional information.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.6 Timing Requirements]\nSee the Timing Diagrams section for additional information.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "237bf9df4b034002",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        6
+      ],
+      "section_header": "5.6 Timing Requirements",
+      "text": "| - |\n| f(SCL),  = SCL operating frequency. f(SCL),  = V+. f(SCL), FAST MODE.MIN = 0.001. f(SCL), FAST MODE.MAX = 0.4. f(SCL), HIGH-SPEED MODE.MIN = 0.001. f(SCL), HIGH-SPEED MODE.MAX = 2.85. f(SCL), UNIT. = MHz. t(BUF),  = Bus-free time between STOP and START condition. t(BUF),  = . t(BUF), FAST MODE.MIN = 600. t(BUF), FAST MODE.MAX = . t(BUF), HIGH-SPEED MODE.MIN = 160. t(BUF), HIGH-SPEED MODE.MAX = . t(BUF), UNIT. = ns. t(HDSTA),  = Hold time after repeated START condition. After this period, the first clock is generated.. t(HDSTA),  = . t(HDSTA), FAST MODE.MIN = 600. t(HDSTA), FAST MODE.MAX = . t(HDSTA), HIGH-SPEED MODE.MIN = 160. t(HDSTA), HIGH-SPEED MODE.MAX = . t(HDSTA), UNIT. = ns. t(SUSTA),  = Repeated START condition setup time. t(SUSTA),  = See Figure 6-1. t(SUSTA), FAST MODE.MIN = 600. t(SUSTA), FAST MODE.MAX = . t(SUSTA), HIGH-SPEED MODE.MIN = 160. t(SUSTA), HIGH-SPEED MODE.MAX = . t(SUSTA), UNIT. = ns. t(SUSTO),  = STOP condition setup time. t(SUSTO),  = . t(SUSTO), FAST MODE.MIN = 600. t(SUSTO), FAST MODE.MAX = . t(SUSTO), HIGH-SPEED MODE.MIN = 160. t(SUSTO), HIGH-SPEED MODE.MAX = . t(SUSTO), UNIT. = ns. t(HDDAT),  = Data hold time. t(HDDAT),  = . t(HDDAT), FAST MODE.MIN = 100. t(HDDAT),",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.6 Timing Requirements]\n| - |\n| f(SCL),  = SCL operating frequency. f(SCL),  = V+. f(SCL), FAST MODE.MIN = 0.001. f(SCL), FAST MODE.MAX = 0.4. f(SCL), HIGH-SPEED MODE.MIN = 0.001. f(SCL), HIGH-SPEED MODE.MAX = 2.85. f(SCL), UNIT. = MHz. t(BUF),  = Bus-free time between STOP and START condition. t(BUF),  = . t(BUF), FAST MODE.MIN = 600. t(BUF), FAST MODE.MAX = . t(BUF), HIGH-SPEED MODE.MIN = 160. t(BUF), HIGH-SPEED MODE.MAX = . t(BUF), UNIT. = ns. t(HDSTA),  = Hold time after repeated START condition. After this period, the first clock is generated.. t(HDSTA),  = . t(HDSTA), FAST MODE.MIN = 600. t(HDSTA), FAST MODE.MAX = . t(HDSTA), HIGH-SPEED MODE.MIN = 160. t(HDSTA), HIGH-SPEED MODE.MAX = . t(HDSTA), UNIT. = ns. t(SUSTA),  = Repeated START condition setup time. t(SUSTA),  = See Figure 6-1. t(SUSTA), FAST MODE.MIN = 600. t(SUSTA), FAST MODE.MAX = . t(SUSTA), HIGH-SPEED MODE.MIN = 160. t(SUSTA), HIGH-SPEED MODE.MAX = . t(SUSTA), UNIT. = ns. t(SUSTO),  = STOP condition setup time. t(SUSTO),  = . t(SUSTO), FAST MODE.MIN = 600. t(SUSTO), FAST MODE.MAX = . t(SUSTO), HIGH-SPEED MODE.MIN = 160. t(SUSTO), HIGH-SPEED MODE.MAX = . t(SUSTO), UNIT. = ns. t(HDDAT),  = Data hold time. t(HDDAT),  = . t(HDDAT), FAST MODE.MIN = 100. t(HDDAT),",
+      "has_table": true
+    },
+    {
+      "chunk_id": "6b9dd5c868630797",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        6
+      ],
+      "section_header": "5.6 Timing Requirements",
+      "text": "| - |\n FAST MODE.MAX = 900. t(HDDAT), HIGH-SPEED MODE.MIN = 25. t(HDDAT), HIGH-SPEED MODE.MAX = 105. t(HDDAT), UNIT. = ns. t(SUDAT),  = Data setup time. t(SUDAT),  = . t(SUDAT), FAST MODE.MIN = 100. t(SUDAT), FAST MODE.MAX = . t(SUDAT), HIGH-SPEED MODE.MIN = 25. t(SUDAT), HIGH-SPEED MODE.MAX = . t(SUDAT), UNIT. = ns. t(LOW),  = SCL clock low period. t(LOW),  = V+, See Figure 6-1. t(LOW), FAST MODE.MIN = 1300. t(LOW), FAST MODE.MAX = . t(LOW), HIGH-SPEED MODE.MIN = 210. t(LOW), HIGH-SPEED MODE.MAX = . t(LOW), UNIT. = ns. t(HIGH),  = SCL clock high period. t(HIGH),  = See Figure 6-1. t(HIGH), FAST MODE.MIN = 600. t(HIGH), FAST MODE.MAX = . t(HIGH), HIGH-SPEED MODE.MIN = 60. t(HIGH), HIGH-SPEED MODE.MAX = . t(HIGH), UNIT. = ns. tFD,  = Data fall time. tFD,  = See Figure 6-1. tFD, FAST MODE.MIN = . tFD, FAST MODE.MAX = 300. tFD, HIGH-SPEED MODE.MIN = . tFD, HIGH-SPEED MODE.MAX = 80. tFD, UNIT. = ns. ,  = . ,  = See Figure 6-1. , FAST MODE.MIN = . , FAST MODE.MAX = 300. , HIGH-SPEED MODE.MIN = . , HIGH-SPEED MODE.MAX = . , UNIT. = ns. tRD,  = Data rise time. tRD,  = SCLK ≤ 100 kHz, See Figure 6-1. tRD, FAST MODE.MIN = . tRD, FAST MODE.MAX = 1000. tRD, HIGH-SPEED MODE.MIN = . tRD, HIGH-SPEED MODE.MAX = . tRD, UNIT. = ns.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.6 Timing Requirements]\n| - |\n FAST MODE.MAX = 900. t(HDDAT), HIGH-SPEED MODE.MIN = 25. t(HDDAT), HIGH-SPEED MODE.MAX = 105. t(HDDAT), UNIT. = ns. t(SUDAT),  = Data setup time. t(SUDAT),  = . t(SUDAT), FAST MODE.MIN = 100. t(SUDAT), FAST MODE.MAX = . t(SUDAT), HIGH-SPEED MODE.MIN = 25. t(SUDAT), HIGH-SPEED MODE.MAX = . t(SUDAT), UNIT. = ns. t(LOW),  = SCL clock low period. t(LOW),  = V+, See Figure 6-1. t(LOW), FAST MODE.MIN = 1300. t(LOW), FAST MODE.MAX = . t(LOW), HIGH-SPEED MODE.MIN = 210. t(LOW), HIGH-SPEED MODE.MAX = . t(LOW), UNIT. = ns. t(HIGH),  = SCL clock high period. t(HIGH),  = See Figure 6-1. t(HIGH), FAST MODE.MIN = 600. t(HIGH), FAST MODE.MAX = . t(HIGH), HIGH-SPEED MODE.MIN = 60. t(HIGH), HIGH-SPEED MODE.MAX = . t(HIGH), UNIT. = ns. tFD,  = Data fall time. tFD,  = See Figure 6-1. tFD, FAST MODE.MIN = . tFD, FAST MODE.MAX = 300. tFD, HIGH-SPEED MODE.MIN = . tFD, HIGH-SPEED MODE.MAX = 80. tFD, UNIT. = ns. ,  = . ,  = See Figure 6-1. , FAST MODE.MIN = . , FAST MODE.MAX = 300. , HIGH-SPEED MODE.MIN = . , HIGH-SPEED MODE.MAX = . , UNIT. = ns. tRD,  = Data rise time. tRD,  = SCLK ≤ 100 kHz, See Figure 6-1. tRD, FAST MODE.MIN = . tRD, FAST MODE.MAX = 1000. tRD, HIGH-SPEED MODE.MIN = . tRD, HIGH-SPEED MODE.MAX = . tRD, UNIT. = ns.",
+      "has_table": true
+    },
+    {
+      "chunk_id": "1682185c3c18d88f",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        6
+      ],
+      "section_header": "5.6 Timing Requirements",
+      "text": "| - |\n tFC,  = Clock fall time. tFC,  = See Figure 6-1. tFC, FAST MODE.MIN = . tFC, FAST MODE.MAX = 300. tFC, HIGH-SPEED MODE.MIN = . tFC, HIGH-SPEED MODE.MAX = 40. tFC, UNIT. = ns. tRC,  = Clock rise time. tRC,  = See Figure 6-1. tRC, FAST MODE.MIN = . tRC, FAST MODE.MAX = 300. tRC, HIGH-SPEED MODE.MIN = . tRC, HIGH-SPEED MODE.MAX = 40. tRC, UNIT. = ns |",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.6 Timing Requirements]\n| - |\n tFC,  = Clock fall time. tFC,  = See Figure 6-1. tFC, FAST MODE.MIN = . tFC, FAST MODE.MAX = 300. tFC, HIGH-SPEED MODE.MIN = . tFC, HIGH-SPEED MODE.MAX = 40. tFC, UNIT. = ns. tRC,  = Clock rise time. tRC,  = See Figure 6-1. tRC, FAST MODE.MIN = . tRC, FAST MODE.MAX = 300. tRC, HIGH-SPEED MODE.MIN = . tRC, HIGH-SPEED MODE.MAX = 40. tRC, UNIT. = ns |",
+      "has_table": true
+    },
+    {
+      "chunk_id": "d7e13a9767999b14",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        7
+      ],
+      "section_header": "5.7 Typical Characteristics",
+      "text": "At TA = 25°C and V+ = 3.3 V, unless otherwise noted.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 5.7 Typical Characteristics]\nAt TA = 25°C and V+ = 3.3 V, unless otherwise noted.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "1e31e38d52388b82",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        8
+      ],
+      "section_header": "6.1 Overview",
+      "text": "The TMP102 device is a digital temperature sensor that is designed for thermal-management and thermalprotection applications. The TMP102 device is two-wire, SMBus and I 2 C interface-compatible. The device is specified over an operating temperature range of -40°C to 125°C. See Functional Block Diagram for a block diagram of the TMP102 device.\nThe TMP102 device is a temperature sensor. Thermal paths run through the package leads as well as the plastic package. The package leads provide the primary thermal path because of the lower thermal resistance of the metal.\nAn alternative version of the TMP102 device is available. The TMP112 device has highest accuracy, the same micro-package, and is pin-to-pin compatible.\nTable 6-1. Advantages of TMP112 versus TMP102\n\nTMP112, COMPATIBLE INTERFACES = I 2 C SMBus. TMP112, PACKAGE = SOT563 1.2 × 1.6 × 0.6. TMP112, SUPPLY CURRENT = 7.5 µA. TMP112, SUPPLY VOLTAGE (MIN) = 1.4 V. TMP112, SUPPLY VOLTAGE (MAX) = 3.6 V. TMP112, RESOLUTION = 12 bit 0.0625°C. TMP112, LOCAL SENSOR ACCURACY (MAX) = 0.5°C: (0°C to 65°C) 1°C: (-40°C to 125°C). TMP112, SPECIFIED CALIBRATION DRIFT SLOPE = Yes. TMP102, COMPATIBLE INTERFACES = I 2 C SMBus. TMP102, PACKAGE = SOT563 1.2 × 1.6 × 0.6. TMP102, SUPPLY CURRENT = 7.5 µA. TMP102, SUPPLY VOLTAGE (MIN) = 1.4 V. TMP102, SUPPLY VOLTAGE (MAX) = 3.6 V. TMP102, RESOLUTION = 12 bit 0.0625°C. TMP102, LOCAL SENSOR ACCURACY (MAX) = 2°C: (25°C to 85°C) 3°C: (-40°C to 125°C). TMP102, SPECIFIED CALIBRATION DRIFT SLOPE = No",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.1 Overview]\nThe TMP102 device is a digital temperature sensor that is designed for thermal-management and thermalprotection applications. The TMP102 device is two-wire, SMBus and I 2 C interface-compatible. The device is specified over an operating temperature range of -40°C to 125°C. See Functional Block Diagram for a block diagram of the TMP102 device.\nThe TMP102 device is a temperature sensor. Thermal paths run through the package leads as well as the plastic package. The package leads provide the primary thermal path because of the lower thermal resistance of the metal.\nAn alternative version of the TMP102 device is available. The TMP112 device has highest accuracy, the same micro-package, and is pin-to-pin compatible.\nTable 6-1. Advantages of TMP112 versus TMP102\n\nTMP112, COMPATIBLE INTERFACES = I 2 C SMBus. TMP112, PACKAGE = SOT563 1.2 × 1.6 × 0.6. TMP112, SUPPLY CURRENT = 7.5 µA. TMP112, SUPPLY VOLTAGE (MIN) = 1.4 V. TMP112, SUPPLY VOLTAGE (MAX) = 3.6 V. TMP112, RESOLUTION = 12 bit 0.0625°C. TMP112, LOCAL SENSOR ACCURACY (MAX) = 0.5°C: (0°C to 65°C) 1°C: (-40°C to 125°C). TMP112, SPECIFIED CALIBRATION DRIFT SLOPE = Yes. TMP102, COMPATIBLE INTERFACES = I 2 C SMBus. TMP102, PACKAGE = SOT563 1.2 × 1.6 × 0.6. TMP102, SUPPLY CURRENT = 7.5 µA. TMP102, SUPPLY VOLTAGE (MIN) = 1.4 V. TMP102, SUPPLY VOLTAGE (MAX) = 3.6 V. TMP102, RESOLUTION = 12 bit 0.0625°C. TMP102, LOCAL SENSOR ACCURACY (MAX) = 2°C: (25°C to 85°C) 3°C: (-40°C to 125°C). TMP102, SPECIFIED CALIBRATION DRIFT SLOPE = No",
+      "has_table": true
+    },
+    {
+      "chunk_id": "ae567a44a21e0583",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        8
+      ],
+      "section_header": "6.3.1 Digital Temperature Output",
+      "text": "The digital output from each temperature measurement is stored in the read-only temperature register. The temperature register of the TMP102 device is configured as a 12-bit, read-only register (configuration register EM bit = 0, see the Extended Mode (EM) section), or as a 13-bit, read-only register (configuration register EM bit = 1) that stores the output of the most recent conversion. Two bytes must be read to obtain data and are listed in Table 6-8 and Table 6-9. Byte 1 is the most significant byte (MSB), followed by byte 2, the least significant byte (LSB). The first 12 bits (13 bits in extended mode) are used to indicate temperature. The least significant byte does not have to be read if that information is not needed. The data format for temperature is summarized in Table 6-2 and Table 6-3. One LSB equals 0.0625°C. Negative numbers are represented in binary twos-complement format. Following power-up or reset, the temperature register reads 0°C until the first conversion is complete. Bit D0 of byte 2 indicates normal mode (EM bit = 0) or extended mode (EM bit = 1) , and can be used to distinguish between the two temperature register data formats. The unused bits in the temperature register always read 0.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.1 Digital Temperature Output]\nThe digital output from each temperature measurement is stored in the read-only temperature register. The temperature register of the TMP102 device is configured as a 12-bit, read-only register (configuration register EM bit = 0, see the Extended Mode (EM) section), or as a 13-bit, read-only register (configuration register EM bit = 1) that stores the output of the most recent conversion. Two bytes must be read to obtain data and are listed in Table 6-8 and Table 6-9. Byte 1 is the most significant byte (MSB), followed by byte 2, the least significant byte (LSB). The first 12 bits (13 bits in extended mode) are used to indicate temperature. The least significant byte does not have to be read if that information is not needed. The data format for temperature is summarized in Table 6-2 and Table 6-3. One LSB equals 0.0625°C. Negative numbers are represented in binary twos-complement format. Following power-up or reset, the temperature register reads 0°C until the first conversion is complete. Bit D0 of byte 2 indicates normal mode (EM bit = 0) or extended mode (EM bit = 1) , and can be used to distinguish between the two temperature register data formats. The unused bits in the temperature register always read 0.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "dd61cb4d6d8799ab",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        9
+      ],
+      "section_header": "6.3.1 Digital Temperature Output",
+      "text": "Table 6-2. 12-Bit Temperature Data Format (1)\n\n128, DIGITAL OUTPUT (BINARY) = 0111 1111 1111. 128, HEX = 7FF. 127.9375, DIGITAL OUTPUT (BINARY) = 0111 1111 1111. 127.9375, HEX = 7FF. 100, DIGITAL OUTPUT (BINARY) = 0110 0100 0000. 100, HEX = 640. 80, DIGITAL OUTPUT (BINARY) = 0101 0000 0000. 80, HEX = 500. 75, DIGITAL OUTPUT (BINARY) = 0100 1011 0000. 75, HEX = 4B0. 50, DIGITAL OUTPUT (BINARY) = 0011 0010 0000. 50, HEX = 320. 25, DIGITAL OUTPUT (BINARY) = 0001 1001 0000. 25, HEX = 190. 0.25, DIGITAL OUTPUT (BINARY) = 0000 0000 0100. 0.25, HEX = 004. 0, DIGITAL OUTPUT (BINARY) = 0000 0000 0000. 0, HEX = 000. -0.25, DIGITAL OUTPUT (BINARY) = 1111 1111 1100. -0.25, HEX = FFC. -25, DIGITAL OUTPUT (BINARY) = 1110 0111 0000. -25, HEX = E70. -55, DIGITAL OUTPUT (BINARY) = 1100 1001 0000. -55, HEX = C90\n\n(1) The resolution for the Temp ADC in Internal Temperature mode is 0.0625°C/count.\nTable 6-2 does not list all temperatures. Use the following rules to obtain the digital data format for a given temperature or the temperature for a given digital data format.\nTo convert positive temperatures to a digital data format:\n1. Divide the temperature by the resolution\n2. Convert the result to binary code with a 12-bit, left-justified format, and MSB = 0 to denote a positive sign.\nExample: (50°C) / (0.0625°C / LSB) = 800 = 320h = 0011 0010 0000\nTo convert a positive digital data format to temperature:\n1. Convert the 12-bit, left-justified binary temperature result, with the MSB = 0 to denote a positive sign, to a decimal number.\n2. Multiply the decimal number by the resolution to obtain the positive temperature.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.1 Digital Temperature Output]\nTable 6-2. 12-Bit Temperature Data Format (1)\n\n128, DIGITAL OUTPUT (BINARY) = 0111 1111 1111. 128, HEX = 7FF. 127.9375, DIGITAL OUTPUT (BINARY) = 0111 1111 1111. 127.9375, HEX = 7FF. 100, DIGITAL OUTPUT (BINARY) = 0110 0100 0000. 100, HEX = 640. 80, DIGITAL OUTPUT (BINARY) = 0101 0000 0000. 80, HEX = 500. 75, DIGITAL OUTPUT (BINARY) = 0100 1011 0000. 75, HEX = 4B0. 50, DIGITAL OUTPUT (BINARY) = 0011 0010 0000. 50, HEX = 320. 25, DIGITAL OUTPUT (BINARY) = 0001 1001 0000. 25, HEX = 190. 0.25, DIGITAL OUTPUT (BINARY) = 0000 0000 0100. 0.25, HEX = 004. 0, DIGITAL OUTPUT (BINARY) = 0000 0000 0000. 0, HEX = 000. -0.25, DIGITAL OUTPUT (BINARY) = 1111 1111 1100. -0.25, HEX = FFC. -25, DIGITAL OUTPUT (BINARY) = 1110 0111 0000. -25, HEX = E70. -55, DIGITAL OUTPUT (BINARY) = 1100 1001 0000. -55, HEX = C90\n\n(1) The resolution for the Temp ADC in Internal Temperature mode is 0.0625°C/count.\nTable 6-2 does not list all temperatures. Use the following rules to obtain the digital data format for a given temperature or the temperature for a given digital data format.\nTo convert positive temperatures to a digital data format:\n1. Divide the temperature by the resolution\n2. Convert the result to binary code with a 12-bit, left-justified format, and MSB = 0 to denote a positive sign.\nExample: (50°C) / (0.0625°C / LSB) = 800 = 320h = 0011 0010 0000\nTo convert a positive digital data format to temperature:\n1. Convert the 12-bit, left-justified binary temperature result, with the MSB = 0 to denote a positive sign, to a decimal number.\n2. Multiply the decimal number by the resolution to obtain the positive temperature.",
+      "has_table": true
+    },
+    {
+      "chunk_id": "90595c7aabd25f06",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        9
+      ],
+      "section_header": "6.3.1 Digital Temperature Output",
+      "text": "Example: 0011 0010 0000 = 320h = 800 × (0.0625°C / LSB) = 50°C\nTo convert negative temperatures to a digital data format:\n1. Divide the absolute value of the temperature by the resolution, and convert the result to binary code with a 12-bit, left-justified format.\n2. Generate the twos complement of the result by complementing the binary number and adding one. Denote a negative number with MSB = 1.\nExample: (|-25°C|) / (0.0625°C / LSB) = 400 = 190h = 0001 1001 0000\nTwo's complement format: 1110 0110 1111 + 1 = 1110 0111 0000\nTo convert a negative digital data format to temperature:\n1. Generate the twos compliment of the 12-bit, left-justified binary number of the temperature result (with MSB = 1, denoting negative temperature result) by complementing the binary number and adding one. This represents the binary number of the absolute value of the temperature.\n2. Convert to decimal number and multiply by the resolution to get the absolute temperature, then multiply by -1 for the negative sign.\nExample: 1110 0111 0000 has twos compliment of 0001 1001 0000 = 0001 1000 1111 + 1\nConvert to temperature: 0001 1001 0000 = 190h = 400; 400 × (0.0625°C / LSB) = 25°C = (|-25°C|); (|- 25°C|) × (-1) = -25°C\nTable 6-3. 13-Bit Temperature Data Format\n\n150, DIGITAL OUTPUT (BINARY) = 0 1001 0110 0000. 150, HEX = 0960",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.1 Digital Temperature Output]\nExample: 0011 0010 0000 = 320h = 800 × (0.0625°C / LSB) = 50°C\nTo convert negative temperatures to a digital data format:\n1. Divide the absolute value of the temperature by the resolution, and convert the result to binary code with a 12-bit, left-justified format.\n2. Generate the twos complement of the result by complementing the binary number and adding one. Denote a negative number with MSB = 1.\nExample: (|-25°C|) / (0.0625°C / LSB) = 400 = 190h = 0001 1001 0000\nTwo's complement format: 1110 0110 1111 + 1 = 1110 0111 0000\nTo convert a negative digital data format to temperature:\n1. Generate the twos compliment of the 12-bit, left-justified binary number of the temperature result (with MSB = 1, denoting negative temperature result) by complementing the binary number and adding one. This represents the binary number of the absolute value of the temperature.\n2. Convert to decimal number and multiply by the resolution to get the absolute temperature, then multiply by -1 for the negative sign.\nExample: 1110 0111 0000 has twos compliment of 0001 1001 0000 = 0001 1000 1111 + 1\nConvert to temperature: 0001 1001 0000 = 190h = 400; 400 × (0.0625°C / LSB) = 25°C = (|-25°C|); (|- 25°C|) × (-1) = -25°C\nTable 6-3. 13-Bit Temperature Data Format\n\n150, DIGITAL OUTPUT (BINARY) = 0 1001 0110 0000. 150, HEX = 0960",
+      "has_table": true
+    },
+    {
+      "chunk_id": "934880f7dadf1f95",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        10
+      ],
+      "section_header": "Table 6-3. 13-Bit Temperature Data Format (continued)",
+      "text": "128, DIGITAL OUTPUT (BINARY) = 0 1000 0000 0000. 128, HEX = 0800. 127.9375, DIGITAL OUTPUT (BINARY) = 0 0111 1111 1111. 127.9375, HEX = 07FF. 100, DIGITAL OUTPUT (BINARY) = 0 0110 0100 0000. 100, HEX = 0640. 80, DIGITAL OUTPUT (BINARY) = 0 0101 0000 0000. 80, HEX = 0500. 75, DIGITAL OUTPUT (BINARY) = 0 0100 1011 0000. 75, HEX = 04B0. 50, DIGITAL OUTPUT (BINARY) = 0 0011 0010 0000. 50, HEX = 0320. 25, DIGITAL OUTPUT (BINARY) = 0 0001 1001 0000. 25, HEX = 0190. 0.25, DIGITAL OUTPUT (BINARY) = 0 0000 0000 0100. 0.25, HEX = 0004. 0, DIGITAL OUTPUT (BINARY) = 0 0000 0000 0000. 0, HEX = 0000. -0.25, DIGITAL OUTPUT (BINARY) = 1 1111 1111 1100. -0.25, HEX = 1FFC. -25, DIGITAL OUTPUT (BINARY) = 1 1110 0111 0000. -25, HEX = 1E70. -55, DIGITAL OUTPUT (BINARY) = 1 1100 1001 0000. -55, HEX = 1C90",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table 6-3. 13-Bit Temperature Data Format (continued)]\n128, DIGITAL OUTPUT (BINARY) = 0 1000 0000 0000. 128, HEX = 0800. 127.9375, DIGITAL OUTPUT (BINARY) = 0 0111 1111 1111. 127.9375, HEX = 07FF. 100, DIGITAL OUTPUT (BINARY) = 0 0110 0100 0000. 100, HEX = 0640. 80, DIGITAL OUTPUT (BINARY) = 0 0101 0000 0000. 80, HEX = 0500. 75, DIGITAL OUTPUT (BINARY) = 0 0100 1011 0000. 75, HEX = 04B0. 50, DIGITAL OUTPUT (BINARY) = 0 0011 0010 0000. 50, HEX = 0320. 25, DIGITAL OUTPUT (BINARY) = 0 0001 1001 0000. 25, HEX = 0190. 0.25, DIGITAL OUTPUT (BINARY) = 0 0000 0000 0100. 0.25, HEX = 0004. 0, DIGITAL OUTPUT (BINARY) = 0 0000 0000 0000. 0, HEX = 0000. -0.25, DIGITAL OUTPUT (BINARY) = 1 1111 1111 1100. -0.25, HEX = 1FFC. -25, DIGITAL OUTPUT (BINARY) = 1 1110 0111 0000. -25, HEX = 1E70. -55, DIGITAL OUTPUT (BINARY) = 1 1100 1001 0000. -55, HEX = 1C90",
+      "has_table": true
+    },
+    {
+      "chunk_id": "c247b73def45f346",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        10
+      ],
+      "section_header": "6.3.2 Serial Interface",
+      "text": "The TMP102 device operates as a target device only on the two-wire bus and SMBus. Connections to the bus are made through the open-drain I/O lines, SDA and SCL. The SDA and SCL pins feature integrated spike suppression filters and Schmitt triggers to minimize the effects of input spikes and bus noise. The TMP102 device supports the transmission protocol for both fast (1 kHz to 400 kHz) and high-speed (1 kHz to 2.85 MHz) modes. All data bytes are transmitted MSB first.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.2 Serial Interface]\nThe TMP102 device operates as a target device only on the two-wire bus and SMBus. Connections to the bus are made through the open-drain I/O lines, SDA and SCL. The SDA and SCL pins feature integrated spike suppression filters and Schmitt triggers to minimize the effects of input spikes and bus noise. The TMP102 device supports the transmission protocol for both fast (1 kHz to 400 kHz) and high-speed (1 kHz to 2.85 MHz) modes. All data bytes are transmitted MSB first.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "9666cf99e026c840",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        10
+      ],
+      "section_header": "6.3.3 Bus Overview",
+      "text": "The device that initiates the transfer is called a controller, and the devices controlled by the controller are called targets. The bus must be controlled by a controller device that generates the serial clock (SCL), controls the bus access, and generates the START and STOP conditions.\nTo address a specific device, a START condition is initiated, indicated by pulling the data-line (SDA) from a high to low logic level when SCL is high. All targets on the bus shift in the target address byte on the rising edge of the clock, with the last bit indicating whether a read or write operation is intended. During the ninth clock pulse, the target being addressed responds to the controller by generating an acknowledge and by pulling SDA pin low.\nA data transfer is then initiated and sent over eight clock pulses followed by an acknowledge bit. During the data transfer the SDA pin must remain stable when SCL is high, because any change in SDA pin when SCL pin is high is interpreted as a START signal or STOP signal.\nWhen all data have been transferred, the controller generates a STOP condition indicated by pulling SDA pin from low to high, when the SCL pin is high.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.3 Bus Overview]\nThe device that initiates the transfer is called a controller, and the devices controlled by the controller are called targets. The bus must be controlled by a controller device that generates the serial clock (SCL), controls the bus access, and generates the START and STOP conditions.\nTo address a specific device, a START condition is initiated, indicated by pulling the data-line (SDA) from a high to low logic level when SCL is high. All targets on the bus shift in the target address byte on the rising edge of the clock, with the last bit indicating whether a read or write operation is intended. During the ninth clock pulse, the target being addressed responds to the controller by generating an acknowledge and by pulling SDA pin low.\nA data transfer is then initiated and sent over eight clock pulses followed by an acknowledge bit. During the data transfer the SDA pin must remain stable when SCL is high, because any change in SDA pin when SCL pin is high is interpreted as a START signal or STOP signal.\nWhen all data have been transferred, the controller generates a STOP condition indicated by pulling SDA pin from low to high, when the SCL pin is high.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "00b1d1905f8e3800",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        10,
+        11
+      ],
+      "section_header": "6.3.4 Serial Bus Address",
+      "text": "To communicate with the TMP102, the controller must first address target devices via a target address byte. The target address byte consists of seven address bits, and a direction bit indicating the intent of executing a read or write operation.\nThe TMP102 features an address pin to allow up to four devices to be addressed on a single bus. Table 6-4 describes the pin logic levels used to properly connect up to four devices.\n[www.ti.com](https://www.ti.com/)\nTable 6-4. Address Pin and Target Addresses\n\n1001000, A0 PIN CONNECTION = Ground. 1001001, A0 PIN CONNECTION = V+. 1001010, A0 PIN CONNECTION = SDA. 1001011, A0 PIN CONNECTION = SCL",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.4 Serial Bus Address]\nTo communicate with the TMP102, the controller must first address target devices via a target address byte. The target address byte consists of seven address bits, and a direction bit indicating the intent of executing a read or write operation.\nThe TMP102 features an address pin to allow up to four devices to be addressed on a single bus. Table 6-4 describes the pin logic levels used to properly connect up to four devices.\n[www.ti.com](https://www.ti.com/)\nTable 6-4. Address Pin and Target Addresses\n\n1001000, A0 PIN CONNECTION = Ground. 1001001, A0 PIN CONNECTION = V+. 1001010, A0 PIN CONNECTION = SDA. 1001011, A0 PIN CONNECTION = SCL",
+      "has_table": true
+    },
+    {
+      "chunk_id": "06004ab1c9a5122e",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        11
+      ],
+      "section_header": "6.3.5 Writing and Reading Operation",
+      "text": "Accessing a particular register on the TMP102 device is accomplished by writing the appropriate value to the pointer register. The value for the pointer register is the first byte transferred after the target address byte with the R/W bit low. Every write operation to the TMP102 device requires a value for the pointer register (see Figure 6-2).\nWhen reading from the TMP102 device, the last value stored in the pointer register by a write operation determines which register is read by a read operation. To change the register pointer for a read operation, a new value must be written to the pointer register. This action is accomplished by issuing a target address byte with the R/W bit low, followed by the pointer register byte. No additional data are required. The controller then generates a START condition and sends the target address byte with the R/W bit high to initiate the read command. See Figure 6-1 for details of this sequence. If repeated reads from the same register are desired, continually sending the Pointer Register bytes is not necessary because the TMP102 remembers the Pointer Register value until the device is changed by the next write operation.\nRegister bytes are sent with the most significant byte first, followed by the least significant byte.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.5 Writing and Reading Operation]\nAccessing a particular register on the TMP102 device is accomplished by writing the appropriate value to the pointer register. The value for the pointer register is the first byte transferred after the target address byte with the R/W bit low. Every write operation to the TMP102 device requires a value for the pointer register (see Figure 6-2).\nWhen reading from the TMP102 device, the last value stored in the pointer register by a write operation determines which register is read by a read operation. To change the register pointer for a read operation, a new value must be written to the pointer register. This action is accomplished by issuing a target address byte with the R/W bit low, followed by the pointer register byte. No additional data are required. The controller then generates a START condition and sends the target address byte with the R/W bit high to initiate the read command. See Figure 6-1 for details of this sequence. If repeated reads from the same register are desired, continually sending the Pointer Register bytes is not necessary because the TMP102 remembers the Pointer Register value until the device is changed by the next write operation.\nRegister bytes are sent with the most significant byte first, followed by the least significant byte.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "c5467cbe774c3ce9",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        11
+      ],
+      "section_header": "6.3.6 Target Mode Operations",
+      "text": "The TMP102 can operate as a target receiver or target transmitter. As a target device, the TMP102 never drives the SCL line.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.6 Target Mode Operations]\nThe TMP102 can operate as a target receiver or target transmitter. As a target device, the TMP102 never drives the SCL line.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "0bf6fb31d767442d",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        11
+      ],
+      "section_header": "6.3.6.1 Target Receiver Mode",
+      "text": "The first byte transmitted by the controller is the target address, with the R/W bit low. The TMP102 then acknowledges reception of a valid address. The next byte transmitted by the controller is the pointer register. The TMP102 then acknowledges reception of the pointer register byte. The next byte or bytes are written to the register addressed by the pointer register. The TMP102 acknowledges reception of each data byte. The controller can terminate data transfer by generating a START or STOP condition..",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.6.1 Target Receiver Mode]\nThe first byte transmitted by the controller is the target address, with the R/W bit low. The TMP102 then acknowledges reception of a valid address. The next byte transmitted by the controller is the pointer register. The TMP102 then acknowledges reception of the pointer register byte. The next byte or bytes are written to the register addressed by the pointer register. The TMP102 acknowledges reception of each data byte. The controller can terminate data transfer by generating a START or STOP condition..",
+      "has_table": false
+    },
+    {
+      "chunk_id": "bd34ef55b1b87dc5",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        11
+      ],
+      "section_header": "6.3.6.2 Target Transmitter Mode",
+      "text": "The first byte transmitted by the controller is the target address, with the R/ W bit high. The target acknowledges reception of a valid target address. The next byte is transmitted by the target and is the most significant byte of the register indicated by the pointer register. The controller acknowledges reception of the data byte. The next byte transmitted by the target is the least significant byte. The controller acknowledges reception of the data byte. The controller terminates data transfer by generating a Not-Acknowledge on reception of any data byte, or generating a START or STOP condition.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.6.2 Target Transmitter Mode]\nThe first byte transmitted by the controller is the target address, with the R/ W bit high. The target acknowledges reception of a valid target address. The next byte is transmitted by the target and is the most significant byte of the register indicated by the pointer register. The controller acknowledges reception of the data byte. The next byte transmitted by the target is the least significant byte. The controller acknowledges reception of the data byte. The controller terminates data transfer by generating a Not-Acknowledge on reception of any data byte, or generating a START or STOP condition.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "ef31cbf17c0f126a",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        11,
+        12
+      ],
+      "section_header": "6.3.7 SMBus Alert Function",
+      "text": "The TMP102 device supports the SMBus alert function. When the TMP102 device operates in Interrupt Mode (TM = 1), the ALERT pin can be connected as an SMBus alert signal. When a controller senses that an ALERT condition is present on the ALERT line, the controller sends an SMBus alert command (0001 1001) to the bus. If the ALERT pin is active, the device acknowledges the SMBus alert command and responds by returning the target address on the SDA line. The eighth bit (LSB) of the target address byte indicates if the ALERT condition was caused by the temperature exceeding THIGH or falling below TLOW. For POL = 0, the LSB is low if the temperature is greater than or equal to THIGH; this bit is high if the temperature is less than TLOW. The polarity of this bit is inverted if POL = 1. See Figure 6-4 for details of this sequence.\nIf multiple devices on the bus respond to the SMBus alert command, arbitration during the target address portion of the SMBus alert command determines which device clears the ALERT status. The device with the lowest\ntwo-wire address wins the arbitration. If the TMP102 device wins the arbitration, the ALERT pin inactivates at the completion of the SMBus alert command. If the TMP102 device loses the arbitration, the ALERT pin remains active.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.7 SMBus Alert Function]\nThe TMP102 device supports the SMBus alert function. When the TMP102 device operates in Interrupt Mode (TM = 1), the ALERT pin can be connected as an SMBus alert signal. When a controller senses that an ALERT condition is present on the ALERT line, the controller sends an SMBus alert command (0001 1001) to the bus. If the ALERT pin is active, the device acknowledges the SMBus alert command and responds by returning the target address on the SDA line. The eighth bit (LSB) of the target address byte indicates if the ALERT condition was caused by the temperature exceeding THIGH or falling below TLOW. For POL = 0, the LSB is low if the temperature is greater than or equal to THIGH; this bit is high if the temperature is less than TLOW. The polarity of this bit is inverted if POL = 1. See Figure 6-4 for details of this sequence.\nIf multiple devices on the bus respond to the SMBus alert command, arbitration during the target address portion of the SMBus alert command determines which device clears the ALERT status. The device with the lowest\ntwo-wire address wins the arbitration. If the TMP102 device wins the arbitration, the ALERT pin inactivates at the completion of the SMBus alert command. If the TMP102 device loses the arbitration, the ALERT pin remains active.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "b057ee74c0d0e28f",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        12
+      ],
+      "section_header": "6.3.8 General Call",
+      "text": "The TMP102 device responds to a two-wire general call address (000 0000) if the eighth bit is 0. The device acknowledges the general call address and responds to commands in the second byte. If the second byte is 0000 0110, the TMP102 device internal registers are reset to power-up values. The TMP102 device does not support the general address acquire command.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.8 General Call]\nThe TMP102 device responds to a two-wire general call address (000 0000) if the eighth bit is 0. The device acknowledges the general call address and responds to commands in the second byte. If the second byte is 0000 0110, the TMP102 device internal registers are reset to power-up values. The TMP102 device does not support the general address acquire command.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "80bfd079ec774c69",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        12
+      ],
+      "section_header": "6.3.9 High-Speed (HS) Mode",
+      "text": "For the two-wire bus to operate at frequencies above 400 kHz, the controller device must issue an HS-Mode controller code (0000 1xxx) as the first byte after a START condition to switch the bus to high-speed operation. The TMP102 device does not acknowledge this byte, but switches the input filters on SDA and SCL and the output filters on SDA to operate in HS-mode, allowing transfers of up to 2.85 MHz. After sending the HS-Mode controller code and NACK bit, user must send a repeated start before sending the target address. The bus continues to operate in HS-Mode until a STOP condition occurs on the bus. Upon receiving the STOP condition, the TMP102 device switches the input and output filters back to fast-mode operation.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.9 High-Speed (HS) Mode]\nFor the two-wire bus to operate at frequencies above 400 kHz, the controller device must issue an HS-Mode controller code (0000 1xxx) as the first byte after a START condition to switch the bus to high-speed operation. The TMP102 device does not acknowledge this byte, but switches the input filters on SDA and SCL and the output filters on SDA to operate in HS-mode, allowing transfers of up to 2.85 MHz. After sending the HS-Mode controller code and NACK bit, user must send a repeated start before sending the target address. The bus continues to operate in HS-Mode until a STOP condition occurs on the bus. Upon receiving the STOP condition, the TMP102 device switches the input and output filters back to fast-mode operation.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "9a50a4aced9704ec",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        12
+      ],
+      "section_header": "6.3.10 Timeout Function",
+      "text": "The TMP102 device resets the serial interface if SCL is held low for 30 ms (typ) between a start and stop condition. The TMP102 device releases the SDA line if the SCL pin is pulled low and waits for a start condition from the host controller. To avoid activating the time-out function, maintaining a communication speed of at least 1 kHz for SCL operating frequency is necessary..",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.10 Timeout Function]\nThe TMP102 device resets the serial interface if SCL is held low for 30 ms (typ) between a start and stop condition. The TMP102 device releases the SDA line if the SCL pin is pulled low and waits for a start condition from the host controller. To avoid activating the time-out function, maintaining a communication speed of at least 1 kHz for SCL operating frequency is necessary..",
+      "has_table": false
+    },
+    {
+      "chunk_id": "a92b845799ca2be5",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        12,
+        13,
+        14
+      ],
+      "section_header": "6.3.11 Timing Diagrams",
+      "text": "The TMP102 device is two-wire, SMBus, and I 2 C-interface compatible. Figure 6-1, Figure 6-2, Figure 6-3, and Figure 6-4 list the various operations on the TMP102 device. Parameters for Figure 6-1 are defined in the Timing Requirements table. The bus definitions are defined as follows:\nAcknowledge, 1 = Each receiving device, when addressed, is obliged to generate an acknowledge bit. A device that acknowledges must pull down the SDA line during the acknowledge clock pulse in such a way that the SDA line is stable low during the high period of the Acknowledge clock pulse. Setup and hold times must be taken into account. On a controller receive, the termination of the data transfer can be signaled by the controller generating a not- acknowledge (1) on the last byte that has been transmitted by the target.. Bus Idle, 1 = Both SDA and SCL lines remain high.. Data Transfer, 1 = The number of data bytes transferred between a START and a STOP condition is not limited and is determined by the controller device. The TMP102 device can also be used for single byte updates. To update only the MS byte, terminate the communication by issuing a START or STOP communication on the bus.. Start Data, 1 = A change in the state of the SDA line, from high to low, when the SCL line is high, defines a. Transfer, 1 = START condition. Each data transfer is initiated with a START condition.. Stop Data Transfer, 1 = A change in the state of the SDA line from low to high when the SCL line is high defines a STOP condition. Each data transfer is terminated with a repeated START or STOP condition.\nFigure 6-1. Two-Wire Timing Diagram\nNOTE: (1) The value of A0 and A1 are determined by the ADD0 pin.\nFigure 6-2. Two-Wire Timing Diagram for Write Word Format\nFigure 6-3. Two-Wire Timing Diagram for Read Word Format\nFigure 6-4. Timing Diagram for SMBus Alert",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.3.11 Timing Diagrams]\nThe TMP102 device is two-wire, SMBus, and I 2 C-interface compatible. Figure 6-1, Figure 6-2, Figure 6-3, and Figure 6-4 list the various operations on the TMP102 device. Parameters for Figure 6-1 are defined in the Timing Requirements table. The bus definitions are defined as follows:\nAcknowledge, 1 = Each receiving device, when addressed, is obliged to generate an acknowledge bit. A device that acknowledges must pull down the SDA line during the acknowledge clock pulse in such a way that the SDA line is stable low during the high period of the Acknowledge clock pulse. Setup and hold times must be taken into account. On a controller receive, the termination of the data transfer can be signaled by the controller generating a not- acknowledge (1) on the last byte that has been transmitted by the target.. Bus Idle, 1 = Both SDA and SCL lines remain high.. Data Transfer, 1 = The number of data bytes transferred between a START and a STOP condition is not limited and is determined by the controller device. The TMP102 device can also be used for single byte updates. To update only the MS byte, terminate the communication by issuing a START or STOP communication on the bus.. Start Data, 1 = A change in the state of the SDA line, from high to low, when the SCL line is high, defines a. Transfer, 1 = START condition. Each data transfer is initiated with a START condition.. Stop Data Transfer, 1 = A change in the state of the SDA line from low to high when the SCL line is high defines a STOP condition. Each data transfer is terminated with a repeated START or STOP condition.\nFigure 6-1. Two-Wire Timing Diagram\nNOTE: (1) The value of A0 and A1 are determined by the ADD0 pin.\nFigure 6-2. Two-Wire Timing Diagram for Write Word Format\nFigure 6-3. Two-Wire Timing Diagram for Read Word Format\nFigure 6-4. Timing Diagram for SMBus Alert",
+      "has_table": true
+    },
+    {
+      "chunk_id": "9a000cb2e453cb47",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        14
+      ],
+      "section_header": "6.4.1 Continuous-Conversion Mode",
+      "text": "The default mode of the TMP102 device is continuous conversion mode. During continuous-conversion mode, the ADC performs continuous temperature conversions and stores each results to the temperature register, overwriting the result from the previous conversion. The conversion rate bits, CR1 and CR0, configure the TMP102 device for conversion rates of 0.25 Hz, 1 Hz, 4 Hz, or 8 Hz. The default rate is 4 Hz. The TMP102 device has a typical conversion time of 10 ms. To achieve different conversion rates, the TMP102 device makes a conversion and then powers down to wait for the appropriate delay set by CR1 and CR0. Table 6-5 lists the settings for CR1 and CR0.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.4.1 Continuous-Conversion Mode]\nThe default mode of the TMP102 device is continuous conversion mode. During continuous-conversion mode, the ADC performs continuous temperature conversions and stores each results to the temperature register, overwriting the result from the previous conversion. The conversion rate bits, CR1 and CR0, configure the TMP102 device for conversion rates of 0.25 Hz, 1 Hz, 4 Hz, or 8 Hz. The default rate is 4 Hz. The TMP102 device has a typical conversion time of 10 ms. To achieve different conversion rates, the TMP102 device makes a conversion and then powers down to wait for the appropriate delay set by CR1 and CR0. Table 6-5 lists the settings for CR1 and CR0.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "6594069969d3fa60",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        15
+      ],
+      "section_header": "Table 6-5. Conversion Rate Settings",
+      "text": "0, CR0 = 0. 0, CONVERSION RATE = 0.25 Hz. 0, CR0 = 1. 0, CONVERSION RATE = 1 Hz. 1, CR0 = 0. 1, CONVERSION RATE = 4 Hz (default). 1, CR0 = 1. 1, CONVERSION RATE = 8 Hz\nAfter power-up or general-call reset, the TMP102 immediately starts a conversion, as shown in Figure 6-5. The first result is available after 10 ms (typical). The active quiescent current during conversion is 55 μA (typical at +27°C). The quiescent current during delay is 2.6 μA (typical at +27°C).\nFigure 6-5. Conversion Start\n- A. Delay is set by CR1 and CR0.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table 6-5. Conversion Rate Settings]\n0, CR0 = 0. 0, CONVERSION RATE = 0.25 Hz. 0, CR0 = 1. 0, CONVERSION RATE = 1 Hz. 1, CR0 = 0. 1, CONVERSION RATE = 4 Hz (default). 1, CR0 = 1. 1, CONVERSION RATE = 8 Hz\nAfter power-up or general-call reset, the TMP102 immediately starts a conversion, as shown in Figure 6-5. The first result is available after 10 ms (typical). The active quiescent current during conversion is 55 μA (typical at +27°C). The quiescent current during delay is 2.6 μA (typical at +27°C).\nFigure 6-5. Conversion Start\n- A. Delay is set by CR1 and CR0.",
+      "has_table": true
+    },
+    {
+      "chunk_id": "4c8cf140f7ed80cb",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        15
+      ],
+      "section_header": "6.4.2 Extended Mode (EM)",
+      "text": "The Extended-Mode bit configures the device for Normal mode operation (EM = 0) or Extended mode operation (EM = 1). In Normal mode, the Temperature Register and high- and low-limit registers use a 12-bit data format. Normal mode is used to make the TMP102 device compatible with the TMP75 device.\nExtended mode (EM = 1) allows measurement of temperatures above 128°C by configuring the Temperature Register, and high- and low-limit registers for 13-bit data format.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.4.2 Extended Mode (EM)]\nThe Extended-Mode bit configures the device for Normal mode operation (EM = 0) or Extended mode operation (EM = 1). In Normal mode, the Temperature Register and high- and low-limit registers use a 12-bit data format. Normal mode is used to make the TMP102 device compatible with the TMP75 device.\nExtended mode (EM = 1) allows measurement of temperatures above 128°C by configuring the Temperature Register, and high- and low-limit registers for 13-bit data format.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "e7237c5919872e8a",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        15
+      ],
+      "section_header": "6.4.3 Shutdown Mode (SD)",
+      "text": "The Shutdown-mode bit saves maximum power by shutting down all device circuitry other than the serial interface, reducing current consumption to typically less than 0.15 μA. Shutdown mode enables when the SD bit is 1; the device shuts down when current conversion is completed. When SD is equal to 0, the device maintains a continuous conversion state.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.4.3 Shutdown Mode (SD)]\nThe Shutdown-mode bit saves maximum power by shutting down all device circuitry other than the serial interface, reducing current consumption to typically less than 0.15 μA. Shutdown mode enables when the SD bit is 1; the device shuts down when current conversion is completed. When SD is equal to 0, the device maintains a continuous conversion state.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "6e83669570ca3931",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        15
+      ],
+      "section_header": "6.4.4 One-Shot/Conversion Ready (OS)",
+      "text": "The TMP102 device features a one-shot temperature measurement mode. When the device is in Shutdown Mode, writing a 1 to the OS bit starts a single temperature conversion. During the conversion, the OS bit reads '0'. The device returns to the shutdown state at the completion of the single conversion. After the conversion, the OS bit reads 1. This feature reduces power consumption in the TMP102 device when continuous temperature monitoring is not required.\nAs a result of the short conversion time, the TMP102 device achieves a higher conversion rate. A single conversion typically takes 10 ms and a read can take place in less than 20 μs. When using One-Shot Mode, 80 or more conversions per second are possible.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.4.4 One-Shot/Conversion Ready (OS)]\nThe TMP102 device features a one-shot temperature measurement mode. When the device is in Shutdown Mode, writing a 1 to the OS bit starts a single temperature conversion. During the conversion, the OS bit reads '0'. The device returns to the shutdown state at the completion of the single conversion. After the conversion, the OS bit reads 1. This feature reduces power consumption in the TMP102 device when continuous temperature monitoring is not required.\nAs a result of the short conversion time, the TMP102 device achieves a higher conversion rate. A single conversion typically takes 10 ms and a read can take place in less than 20 μs. When using One-Shot Mode, 80 or more conversions per second are possible.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "1443d01220e088fb",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        15
+      ],
+      "section_header": "6.4.5 Thermostat Mode (TM)",
+      "text": "The thermostat-mode bit indicates to the device whether to operate in comparator mode (TM = 0) or Interrupt mode (TM = 1).",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.4.5 Thermostat Mode (TM)]\nThe thermostat-mode bit indicates to the device whether to operate in comparator mode (TM = 0) or Interrupt mode (TM = 1).",
+      "has_table": false
+    },
+    {
+      "chunk_id": "15233e2feebc41a8",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        15
+      ],
+      "section_header": "6.4.5.1 Comparator Mode (TM = 0)",
+      "text": "In Comparator mode (TM = 0), the Alert pin is activated when the temperature equals or exceeds the value in the T(HIGH) register and remains active until the temperature falls below the value in the T(LOW) register. For more information on the comparator mode, see the High- and Low-Limit Registers.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.4.5.1 Comparator Mode (TM = 0)]\nIn Comparator mode (TM = 0), the Alert pin is activated when the temperature equals or exceeds the value in the T(HIGH) register and remains active until the temperature falls below the value in the T(LOW) register. For more information on the comparator mode, see the High- and Low-Limit Registers.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "087c43d633a59837",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        16
+      ],
+      "section_header": "6.4.5.2 Interrupt Mode (TM = 1)",
+      "text": "In Interrupt mode (TM = 1), the Alert pin is activated with the conditions described in High- and Low-Limit Registers. The Alert pin is cleared when the host controller reads the temperature register. For more information on the interrupt mode, see the High- and Low-Limit Registers.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.4.5.2 Interrupt Mode (TM = 1)]\nIn Interrupt mode (TM = 1), the Alert pin is activated with the conditions described in High- and Low-Limit Registers. The Alert pin is cleared when the host controller reads the temperature register. For more information on the interrupt mode, see the High- and Low-Limit Registers.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "4415d1bf6e5bfc9f",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        16
+      ],
+      "section_header": "6.5.1 Pointer Register",
+      "text": "Figure 6-6 illustrates the internal register structure of the TMP102 device. The 8-bit Pointer Register of the device is used to address a given data register. The Pointer Register uses the two least-significant bytes (LSBs) (see Table 6-15 and Table 6-16) to identify which of the data registers must respond to a read or write command. Table 6-6 identifies the bits of the Pointer Register byte. During a write command, P2 through P7 must always be '0'. Table 6-7 describes the pointer address of the registers available in the TMP102 device. The power-up reset value of P1 and P0 is 00. By default, the TMP102 device reads the temperature on power up.\nFigure 6-6. Internal Register Structure\nTable 6-6. Pointer Register Byte\n\n0, P6 = 0. 0, P5 = 0. 0, P4 = 0. 0, P3 = 0. 0, P2 = 0. 0, P1 = Register Bits. 0, P0 = Register Bits\nTable 6-7. Pointer Addresses\n\n0, P0 = 0. 0, REGISTER = Temperature Register (Read Only). 0, P0 = 1. 0, REGISTER = Configuration Register (Read/Write). 1, P0 = 0. 1, REGISTER = TLOW Register (Read/Write). 1, P0 = 1. 1, REGISTER = THIGH Register (Read/Write)",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.5.1 Pointer Register]\nFigure 6-6 illustrates the internal register structure of the TMP102 device. The 8-bit Pointer Register of the device is used to address a given data register. The Pointer Register uses the two least-significant bytes (LSBs) (see Table 6-15 and Table 6-16) to identify which of the data registers must respond to a read or write command. Table 6-6 identifies the bits of the Pointer Register byte. During a write command, P2 through P7 must always be '0'. Table 6-7 describes the pointer address of the registers available in the TMP102 device. The power-up reset value of P1 and P0 is 00. By default, the TMP102 device reads the temperature on power up.\nFigure 6-6. Internal Register Structure\nTable 6-6. Pointer Register Byte\n\n0, P6 = 0. 0, P5 = 0. 0, P4 = 0. 0, P3 = 0. 0, P2 = 0. 0, P1 = Register Bits. 0, P0 = Register Bits\nTable 6-7. Pointer Addresses\n\n0, P0 = 0. 0, REGISTER = Temperature Register (Read Only). 0, P0 = 1. 0, REGISTER = Configuration Register (Read/Write). 1, P0 = 0. 1, REGISTER = TLOW Register (Read/Write). 1, P0 = 1. 1, REGISTER = THIGH Register (Read/Write)",
+      "has_table": true
+    },
+    {
+      "chunk_id": "ff6e50bcd21dd73c",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        16
+      ],
+      "section_header": "6.5.2 Temperature Register",
+      "text": "The Temperature Register of the TMP102 is configured as a 12-bit, read-only register (Configuration Register EM bit = 0, see the Extended Mode section), or as a 13-bit, read-only register (Configuration Register EM bit = 1) that stores the output of the most recent conversion. Two bytes must be read to obtain data, and are described in Table 6-8 and Table 6-9. Note that byte 1 is the most significant byte, followed by byte 2, the least significant byte. The first 12 bits (13 bits in Extended mode) are used to indicate temperature. The least significant byte does not have to be read if that information is not needed.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.5.2 Temperature Register]\nThe Temperature Register of the TMP102 is configured as a 12-bit, read-only register (Configuration Register EM bit = 0, see the Extended Mode section), or as a 13-bit, read-only register (Configuration Register EM bit = 1) that stores the output of the most recent conversion. Two bytes must be read to obtain data, and are described in Table 6-8 and Table 6-9. Note that byte 1 is the most significant byte, followed by byte 2, the least significant byte. The first 12 bits (13 bits in Extended mode) are used to indicate temperature. The least significant byte does not have to be read if that information is not needed.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "0fb3a43a56015a50",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        17
+      ],
+      "section_header": "Table 6-8. Byte 1 of Temperature Register (1)",
+      "text": "T11, D6 = T10. T11, D5 = T9. T11, D4 = T8. T11, D3 = T7. T11, D2 = T6. T11, D1 = T5. T11, D0 = T4. (T12), D6 = (T11). (T12), D5 = (T10). (T12), D4 = (T9). (T12), D3 = (T8). (T12), D2 = (T7). (T12), D1 = (T6). (T12), D0 = (T5)\n\n(1) Extended mode 13-bit configuration shown in parenthesis.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table 6-8. Byte 1 of Temperature Register (1)]\nT11, D6 = T10. T11, D5 = T9. T11, D4 = T8. T11, D3 = T7. T11, D2 = T6. T11, D1 = T5. T11, D0 = T4. (T12), D6 = (T11). (T12), D5 = (T10). (T12), D4 = (T9). (T12), D3 = (T8). (T12), D2 = (T7). (T12), D1 = (T6). (T12), D0 = (T5)\n\n(1) Extended mode 13-bit configuration shown in parenthesis.",
+      "has_table": true
+    },
+    {
+      "chunk_id": "f54848afe543e28f",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        17
+      ],
+      "section_header": "Table 6-9. Byte 2 of Temperature Register (1)",
+      "text": "T3, D6 = T2. T3, D5 = T1. T3, D4 = T0. T3, D3 = 0. T3, D2 = 0. T3, D1 = 0. T3, D0 = 0. (T4), D6 = (T3). (T4), D5 = (T2). (T4), D4 = (T1). (T4), D3 = (T0). (T4), D2 = (0). (T4), D1 = (0). (T4), D0 = (1)\n\n(1) Extended mode 13-bit configuration shown in parenthesis.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table 6-9. Byte 2 of Temperature Register (1)]\nT3, D6 = T2. T3, D5 = T1. T3, D4 = T0. T3, D3 = 0. T3, D2 = 0. T3, D1 = 0. T3, D0 = 0. (T4), D6 = (T3). (T4), D5 = (T2). (T4), D4 = (T1). (T4), D3 = (T0). (T4), D2 = (0). (T4), D1 = (0). (T4), D0 = (1)\n\n(1) Extended mode 13-bit configuration shown in parenthesis.",
+      "has_table": true
+    },
+    {
+      "chunk_id": "1072e4b814e8357e",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        17
+      ],
+      "section_header": "6.5.3 Configuration Register",
+      "text": "The Configuration Register is a 16-bit read/write register used to store bits that control the operational modes of the temperature sensor. Read/write operations are performed MSB first. Table 6-10 and Table 6-11 list the format and the power-up or reset value of the configuration register. For compatibility, Table 6-10 and Table 6-11 correspond to the configuration register in the TMP75 device and TMP275 device (for more information see the device data sheets, SBOS288 and SBOS363, respectively). All registers are updated byte by byte.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.5.3 Configuration Register]\nThe Configuration Register is a 16-bit read/write register used to store bits that control the operational modes of the temperature sensor. Read/write operations are performed MSB first. Table 6-10 and Table 6-11 list the format and the power-up or reset value of the configuration register. For compatibility, Table 6-10 and Table 6-11 correspond to the configuration register in the TMP75 device and TMP275 device (for more information see the device data sheets, SBOS288 and SBOS363, respectively). All registers are updated byte by byte.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "632e2e2d8c3bcbb6",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        17
+      ],
+      "section_header": "Table 6-10. Byte 1 of Configuration and Power-Up or Reset Format",
+      "text": "OS, D6 = R1. OS, D5 = R0. OS, D4 = F1. OS, D3 = F0. OS, D2 = POL. OS, D1 = TM. OS, D0 = SD. 0, D6 = 1. 0, D5 = 1. 0, D4 = 0. 0, D3 = 0. 0, D2 = 0. 0, D1 = 0. 0, D0 = 0",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table 6-10. Byte 1 of Configuration and Power-Up or Reset Format]\nOS, D6 = R1. OS, D5 = R0. OS, D4 = F1. OS, D3 = F0. OS, D2 = POL. OS, D1 = TM. OS, D0 = SD. 0, D6 = 1. 0, D5 = 1. 0, D4 = 0. 0, D3 = 0. 0, D2 = 0. 0, D1 = 0. 0, D0 = 0",
+      "has_table": true
+    },
+    {
+      "chunk_id": "1c18d1f1f5c52b42",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        17
+      ],
+      "section_header": "Table 6-11. Byte 2 of Configuration and Power-Up or Reset Format",
+      "text": "CR1, D6 = CR0. CR1, D5 = AL. CR1, D4 = EM. CR1, D3 = 0. CR1, D2 = 0. CR1, D1 = 0. CR1, D0 = 0. 1, D6 = 0. 1, D5 = 1. 1, D4 = 0. 1, D3 = 0. 1, D2 = 0. 1, D1 = 0. 1, D0 = 0",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table 6-11. Byte 2 of Configuration and Power-Up or Reset Format]\nCR1, D6 = CR0. CR1, D5 = AL. CR1, D4 = EM. CR1, D3 = 0. CR1, D2 = 0. CR1, D1 = 0. CR1, D0 = 0. 1, D6 = 0. 1, D5 = 1. 1, D4 = 0. 1, D3 = 0. 1, D2 = 0. 1, D1 = 0. 1, D0 = 0",
+      "has_table": true
+    },
+    {
+      "chunk_id": "a59499f6062a3da5",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        17
+      ],
+      "section_header": "6.5.3.1 Shutdown Mode (SD)",
+      "text": "The Shutdown-mode bit saves maximum power by shutting down all device circuitry other than the serial interface, reducing current consumption to typically less than 0.5 μA. Shutdown mode enables when the SD bit is 1; the device shuts down when current conversion is completed. When SD is equal to 0, the device maintains a continuous conversion state",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.5.3.1 Shutdown Mode (SD)]\nThe Shutdown-mode bit saves maximum power by shutting down all device circuitry other than the serial interface, reducing current consumption to typically less than 0.5 μA. Shutdown mode enables when the SD bit is 1; the device shuts down when current conversion is completed. When SD is equal to 0, the device maintains a continuous conversion state",
+      "has_table": false
+    },
+    {
+      "chunk_id": "881d34a2fa4715fa",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        17
+      ],
+      "section_header": "6.5.3.2 Thermostat Mode (TM)",
+      "text": "The Thermostat mode bit indicates to the device whether to operate in Comparator mode (TM = 0) or Interrupt mode (TM = 1). For more information on comparator and interrupt modes, see the High- and Low-Limit Registers section.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.5.3.2 Thermostat Mode (TM)]\nThe Thermostat mode bit indicates to the device whether to operate in Comparator mode (TM = 0) or Interrupt mode (TM = 1). For more information on comparator and interrupt modes, see the High- and Low-Limit Registers section.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "cbdd249feded1a4f",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        17
+      ],
+      "section_header": "6.5.3.3 Polarity (POL)",
+      "text": "The polarity bit allows the user to adjust the polarity of the ALERT pin output. If the POL bit is set to 0 (default), the ALERT pin becomes active low. When the POL bit is set to 1, the ALERT pin becomes active high and the state of the ALERT pin is inverted. The operation of the ALERT pin in various modes is illustrated in Figure 6-7.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.5.3.3 Polarity (POL)]\nThe polarity bit allows the user to adjust the polarity of the ALERT pin output. If the POL bit is set to 0 (default), the ALERT pin becomes active low. When the POL bit is set to 1, the ALERT pin becomes active high and the state of the ALERT pin is inverted. The operation of the ALERT pin in various modes is illustrated in Figure 6-7.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "efbb2cd79703ea5e",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        18
+      ],
+      "section_header": "6.5.3.4 Fault Queue (F1/F0)",
+      "text": "A fault condition exists when the measured temperature exceeds the user-defined limits set in the THIGH and TLOW registers. Additionally, the number of fault conditions required to generate an alert can be programmed using the fault queue. The fault queue is provided to prevent a false alert as a result of environmental noise. The fault queue requires consecutive fault measurements to trigger the alert function. Table 6-12 defines the number of measured faults that can be programmed to trigger an alert condition in the device. For THIGH and TLOW register format and byte order, see the High- and Low-Limit Registers section.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.5.3.4 Fault Queue (F1/F0)]\nA fault condition exists when the measured temperature exceeds the user-defined limits set in the THIGH and TLOW registers. Additionally, the number of fault conditions required to generate an alert can be programmed using the fault queue. The fault queue is provided to prevent a false alert as a result of environmental noise. The fault queue requires consecutive fault measurements to trigger the alert function. Table 6-12 defines the number of measured faults that can be programmed to trigger an alert condition in the device. For THIGH and TLOW register format and byte order, see the High- and Low-Limit Registers section.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "647eb18e15fcd554",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        18
+      ],
+      "section_header": "Table 6-12. TMP102 Fault Settings",
+      "text": "0, F0 = 0. 0, CONSECUTIVE FAULTS = 1. 0, F0 = 1. 0, CONSECUTIVE FAULTS = 2. 1, F0 = 0. 1, CONSECUTIVE FAULTS = 4. 1, F0 = 1. 1, CONSECUTIVE FAULTS = 6",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table 6-12. TMP102 Fault Settings]\n0, F0 = 0. 0, CONSECUTIVE FAULTS = 1. 0, F0 = 1. 0, CONSECUTIVE FAULTS = 2. 1, F0 = 0. 1, CONSECUTIVE FAULTS = 4. 1, F0 = 1. 1, CONSECUTIVE FAULTS = 6",
+      "has_table": true
+    },
+    {
+      "chunk_id": "c6fdb82aa140e7d1",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        18
+      ],
+      "section_header": "6.5.3.5 Converter Resolution (R1/R0)",
+      "text": "The converter resolution bits, R1 and R0, are read-only bits. The TMP102 converter resolution is set at device start-up to 11 which sets the temperature register to a 12 bit-resolution.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.5.3.5 Converter Resolution (R1/R0)]\nThe converter resolution bits, R1 and R0, are read-only bits. The TMP102 converter resolution is set at device start-up to 11 which sets the temperature register to a 12 bit-resolution.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "bf93b17d557c68ab",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        18
+      ],
+      "section_header": "6.5.3.6 One-Shot (OS)",
+      "text": "When the device is in Shutdown Mode, writing a 1 to the OS bit starts a single temperature conversion. During the conversion, the OS bit reads '0'. The device returns to the shutdown state at the completion of the single conversion. For more information on the one-shot conversion mode, see the One-Shot/Conversion Ready (OS) section.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.5.3.6 One-Shot (OS)]\nWhen the device is in Shutdown Mode, writing a 1 to the OS bit starts a single temperature conversion. During the conversion, the OS bit reads '0'. The device returns to the shutdown state at the completion of the single conversion. For more information on the one-shot conversion mode, see the One-Shot/Conversion Ready (OS) section.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "2a535de47df03f8b",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        18
+      ],
+      "section_header": "6.5.3.7 EM Bit",
+      "text": "The Extended-Mode bit configures the device for Normal Mode operation (EM = 0) or Extended Mode operation (EM = 1). In normal mode, the temperature register, high-limit register, and low-limit register use a 12-bit data format. For more information on the extended mode, see the Extended Mode (EM) section.\nFigure 6-7. Output Transfer Function Diagrams",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.5.3.7 EM Bit]\nThe Extended-Mode bit configures the device for Normal Mode operation (EM = 0) or Extended Mode operation (EM = 1). In normal mode, the temperature register, high-limit register, and low-limit register use a 12-bit data format. For more information on the extended mode, see the Extended Mode (EM) section.\nFigure 6-7. Output Transfer Function Diagrams",
+      "has_table": false
+    },
+    {
+      "chunk_id": "a60848d32f976a40",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        19
+      ],
+      "section_header": "6.5.3.8 Alert (AL Bit)",
+      "text": "The AL bit is a read-only function. Reading the AL bit provides information about the comparator mode status. The state of the POL bit inverts the polarity of data returned from the AL bit. When the POL bit equals 0, the AL bit reads as 1 until the temperature equals or exceeds T(HIGH) for the programmed number of consecutive faults, causing the AL bit to read as 0. The AL bit continues to read as 0 until the temperature falls below T(LOW) for the programmed number of consecutive faults, when the AL bit again reads as 1. The status of the TM bit does not affect the status of the AL bit.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.5.3.8 Alert (AL Bit)]\nThe AL bit is a read-only function. Reading the AL bit provides information about the comparator mode status. The state of the POL bit inverts the polarity of data returned from the AL bit. When the POL bit equals 0, the AL bit reads as 1 until the temperature equals or exceeds T(HIGH) for the programmed number of consecutive faults, causing the AL bit to read as 0. The AL bit continues to read as 0 until the temperature falls below T(LOW) for the programmed number of consecutive faults, when the AL bit again reads as 1. The status of the TM bit does not affect the status of the AL bit.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "22dcd4c583aa48be",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        19
+      ],
+      "section_header": "6.5.3.9 Conversion Rate (CR)",
+      "text": "The conversion rate bits, CR1 and CR0, configure the TMP102 device for conversion rates of 0.25 Hz, 1 Hz, 4 Hz, or 8 Hz. The default rate is 4 Hz. For more information on the conversion rate bits, see Table 6-5.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.5.3.9 Conversion Rate (CR)]\nThe conversion rate bits, CR1 and CR0, configure the TMP102 device for conversion rates of 0.25 Hz, 1 Hz, 4 Hz, or 8 Hz. The default rate is 4 Hz. For more information on the conversion rate bits, see Table 6-5.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "42870f41283176b1",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        19
+      ],
+      "section_header": "6.5.4 High- and Low-Limit Registers",
+      "text": "The temperature limits are stored in the T(LOW) and T(HIGH) registers in the same format as the temperature result, and the values are compared to the temperature result on every conversion. The outcome of the comparison drives the behavior of the ALERT pin, which operates as a comparator output or an interrupt, and is set by the TM bit in the configuration register.\nIn Comparator mode (TM = 0), the ALERT pin becomes active when the temperature equals or exceeds the value in THIGH and generates a consecutive number of faults according to fault bits F1 and F0. The ALERT pin remains active until the temperature falls below the indicated TLOW value for the same number of faults.\nIn Interrupt mode (TM = 1), the ALERT pin becomes active when the temperature equals or exceeds the value in T(HIGH) for a consecutive number of fault conditions (as shown in Table 6-5). The ALERT pin remains active until a read operation of any register occurs, or the device successfully responds to the SMBus Alert Response address. The ALERT pin will also be cleared if the device is placed in Shutdown mode. When the ALERT pin is cleared, it becomes active again only when temperature falls below T(LOW), and remains active until cleared by a read operation of any register or a successful response to the SMBus Alert Response address. When the ALERT pin is cleared, the above cycle repeats, with the ALERT pin becoming active when the temperature equals or exceeds T(HIGH). The ALERT pin can also be cleared by resetting the device with the General Call Reset command. This action also clears the state of the internal registers in the device, returning the device to Comparator mode (TM = 0).\nBoth operational modes are represented in Figure 6-7. Table 6-13 through Table 6-16 describe the format for the THIGH and TLOW registers. Note that the most significant byte is sent first, followed by the least significant byte. Power-up reset values for THIGH and TLOW are: THIGH = 80°C and TLOW = 75°C. The format of the data for THIGH and TLOW is the same as for the Temperature Register.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 6.5.4 High- and Low-Limit Registers]\nThe temperature limits are stored in the T(LOW) and T(HIGH) registers in the same format as the temperature result, and the values are compared to the temperature result on every conversion. The outcome of the comparison drives the behavior of the ALERT pin, which operates as a comparator output or an interrupt, and is set by the TM bit in the configuration register.\nIn Comparator mode (TM = 0), the ALERT pin becomes active when the temperature equals or exceeds the value in THIGH and generates a consecutive number of faults according to fault bits F1 and F0. The ALERT pin remains active until the temperature falls below the indicated TLOW value for the same number of faults.\nIn Interrupt mode (TM = 1), the ALERT pin becomes active when the temperature equals or exceeds the value in T(HIGH) for a consecutive number of fault conditions (as shown in Table 6-5). The ALERT pin remains active until a read operation of any register occurs, or the device successfully responds to the SMBus Alert Response address. The ALERT pin will also be cleared if the device is placed in Shutdown mode. When the ALERT pin is cleared, it becomes active again only when temperature falls below T(LOW), and remains active until cleared by a read operation of any register or a successful response to the SMBus Alert Response address. When the ALERT pin is cleared, the above cycle repeats, with the ALERT pin becoming active when the temperature equals or exceeds T(HIGH). The ALERT pin can also be cleared by resetting the device with the General Call Reset command. This action also clears the state of the internal registers in the device, returning the device to Comparator mode (TM = 0).\nBoth operational modes are represented in Figure 6-7. Table 6-13 through Table 6-16 describe the format for the THIGH and TLOW registers. Note that the most significant byte is sent first, followed by the least significant byte. Power-up reset values for THIGH and TLOW are: THIGH = 80°C and TLOW = 75°C. The format of the data for THIGH and TLOW is the same as for the Temperature Register.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "3629897be08790ff",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        19
+      ],
+      "section_header": "Table 6-13. Byte 1 Temperature RegisterHIGH (1)",
+      "text": "H11, D6 = H10. H11, D5 = H9. H11, D4 = H8. H11, D3 = H7. H11, D2 = H6. H11, D1 = H5. H11, D0 = H4. (H12), D6 = (H11). (H12), D5 = (H10). (H12), D4 = (H9). (H12), D3 = (H8). (H12), D2 = (H7). (H12), D1 = (H6). (H12), D0 = (H5)\n- (1) Extended mode 13-bit configuration shown in parenthesis.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table 6-13. Byte 1 Temperature RegisterHIGH (1)]\nH11, D6 = H10. H11, D5 = H9. H11, D4 = H8. H11, D3 = H7. H11, D2 = H6. H11, D1 = H5. H11, D0 = H4. (H12), D6 = (H11). (H12), D5 = (H10). (H12), D4 = (H9). (H12), D3 = (H8). (H12), D2 = (H7). (H12), D1 = (H6). (H12), D0 = (H5)\n- (1) Extended mode 13-bit configuration shown in parenthesis.",
+      "has_table": true
+    },
+    {
+      "chunk_id": "4c2d609928a5136e",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        19
+      ],
+      "section_header": "Table 6-14. Byte 2 Temperature RegisterHIGH",
+      "text": "H3, D6 = H2. H3, D5 = H1. H3, D4 = H0. H3, D3 = 0. H3, D2 = 0. H3, D1 = 0. H3, D0 = 0. (H4), D6 = (H3). (H4), D5 = (H2). (H4), D4 = (H1). (H4), D3 = (H0). (H4), D2 = (0). (H4), D1 = (0). (H4), D0 = (0)",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table 6-14. Byte 2 Temperature RegisterHIGH]\nH3, D6 = H2. H3, D5 = H1. H3, D4 = H0. H3, D3 = 0. H3, D2 = 0. H3, D1 = 0. H3, D0 = 0. (H4), D6 = (H3). (H4), D5 = (H2). (H4), D4 = (H1). (H4), D3 = (H0). (H4), D2 = (0). (H4), D1 = (0). (H4), D0 = (0)",
+      "has_table": true
+    },
+    {
+      "chunk_id": "cabdee12ced27b4d",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        19
+      ],
+      "section_header": "Table 6-15. Byte 1 Temperature RegisterLOW (1)",
+      "text": "L11, D6 = L10. L11, D5 = L9. L11, D4 = L8. L11, D3 = L7. L11, D2 = L6. L11, D1 = L5. L11, D0 = L4. (L12), D6 = (L11). (L12), D5 = (L10). (L12), D4 = (L9). (L12), D3 = (L8). (L12), D2 = (L7). (L12), D1 = (L6). (L12), D0 = (L5)\n- (1) Extended mode 13-bit configuration shown in parenthesis.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table 6-15. Byte 1 Temperature RegisterLOW (1)]\nL11, D6 = L10. L11, D5 = L9. L11, D4 = L8. L11, D3 = L7. L11, D2 = L6. L11, D1 = L5. L11, D0 = L4. (L12), D6 = (L11). (L12), D5 = (L10). (L12), D4 = (L9). (L12), D3 = (L8). (L12), D2 = (L7). (L12), D1 = (L6). (L12), D0 = (L5)\n- (1) Extended mode 13-bit configuration shown in parenthesis.",
+      "has_table": true
+    },
+    {
+      "chunk_id": "605e46a1bfd4837a",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        20
+      ],
+      "section_header": "Table 6-16. Byte 2 Temperature RegisterLOW",
+      "text": "L3, D6 = L2. L3, D5 = L1. L3, D4 = L0. L3, D3 = 0. L3, D2 = 0. L3, D1 = 0. L3, D0 = 0. (L4), D6 = (L3). (L4), D5 = (L2). (L4), D4 = (L1). (L4), D3 = (L0). (L4), D2 = (0). (L4), D1 = (0). (L4), D0 = (0)",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Table 6-16. Byte 2 Temperature RegisterLOW]\nL3, D6 = L2. L3, D5 = L1. L3, D4 = L0. L3, D3 = 0. L3, D2 = 0. L3, D1 = 0. L3, D0 = 0. (L4), D6 = (L3). (L4), D5 = (L2). (L4), D4 = (L1). (L4), D3 = (L0). (L4), D2 = (0). (L4), D1 = (0). (L4), D0 = (0)",
+      "has_table": true
+    },
+    {
+      "chunk_id": "6f44a10ab8c3a726",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        20
+      ],
+      "section_header": "Note",
+      "text": "Information in the following applications sections is not part of the TI component specification, and TI does not warrant its accuracy or completeness. TI's customers are responsible for determining suitability of components for their purposes, as well as validating and testing their design implementation to confirm system functionality.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: Note]\nInformation in the following applications sections is not part of the TI component specification, and TI does not warrant its accuracy or completeness. TI's customers are responsible for determining suitability of components for their purposes, as well as validating and testing their design implementation to confirm system functionality.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "65c40cb83b9a767c",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        20
+      ],
+      "section_header": "7.1 Application Information",
+      "text": "The TMP102 device is used to measure the PCB temperature of the board location where the device is mounted. The programmable address options allow up to four locations on the board to be monitored on a single serial bus.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 7.1 Application Information]\nThe TMP102 device is used to measure the PCB temperature of the board location where the device is mounted. The programmable address options allow up to four locations on the board to be monitored on a single serial bus.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "3de1977c208be94c",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        20
+      ],
+      "section_header": "7.2.1 Design Requirements",
+      "text": "The TMP102 device requires pullup resistors on the SCL, SDA, and ALERT pins. The recommended value for the pullup resistors is 5-kΩ. In some applications the pullup resistor can be lower or higher than 5 kΩ but must not exceed 3 mA of current on any of those pins. A 0.01-μF bypass capacitor on the supply is recommended as shown in Figure 7-1. The SCL and SDA lines can be pulled up to a supply that is equal to or higher than V+ through the pullup resistors. To configure one of four different addresses on the bus, connect the ADD0 pin to either the GND, V+, SDA, or SCL pin.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 7.2.1 Design Requirements]\nThe TMP102 device requires pullup resistors on the SCL, SDA, and ALERT pins. The recommended value for the pullup resistors is 5-kΩ. In some applications the pullup resistor can be lower or higher than 5 kΩ but must not exceed 3 mA of current on any of those pins. A 0.01-μF bypass capacitor on the supply is recommended as shown in Figure 7-1. The SCL and SDA lines can be pulled up to a supply that is equal to or higher than V+ through the pullup resistors. To configure one of four different addresses on the bus, connect the ADD0 pin to either the GND, V+, SDA, or SCL pin.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "5f16192454c831f8",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        20,
+        21
+      ],
+      "section_header": "7.2.2 Detailed Design Procedure",
+      "text": "Place the TMP102 device in close proximity to the heat source that must be monitored, with a proper layout for good thermal coupling. This placement verifies that temperature changes are captured within the shortest\nFigure 7-1. Typical Connections\npossible time interval. To maintain accuracy in applications that require air or surface temperature measurement, care must be taken to isolate the package and leads from ambient air temperature. A thermally-conductive adhesive is helpful in achieving accurate surface temperature measurement.\nThe TMP102 device is a very low-power device and generates very low noise on the supply bus. Applying an RC filter to the V+ pin of the TMP102 device can further reduce any noise that the TMP102 device can propagate to other components. R(F) in Figure 7-2 must be less than 5 kΩ and C(F) must be greater than 10 nF.\nFigure 7-2. Noise Reduction Techniques",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 7.2.2 Detailed Design Procedure]\nPlace the TMP102 device in close proximity to the heat source that must be monitored, with a proper layout for good thermal coupling. This placement verifies that temperature changes are captured within the shortest\nFigure 7-1. Typical Connections\npossible time interval. To maintain accuracy in applications that require air or surface temperature measurement, care must be taken to isolate the package and leads from ambient air temperature. A thermally-conductive adhesive is helpful in achieving accurate surface temperature measurement.\nThe TMP102 device is a very low-power device and generates very low noise on the supply bus. Applying an RC filter to the V+ pin of the TMP102 device can further reduce any noise that the TMP102 device can propagate to other components. R(F) in Figure 7-2 must be less than 5 kΩ and C(F) must be greater than 10 nF.\nFigure 7-2. Noise Reduction Techniques",
+      "has_table": false
+    },
+    {
+      "chunk_id": "e798e85688aa2957",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        21
+      ],
+      "section_header": "7.2.3 Application Curve",
+      "text": "Figure 7-3 shows the step response of the TMP102 device to a submersion in an oil bath of 100°C from room temperature (27°C). The time-constant, or the time for the output to reach 63% of the input step, is 0.8 s. The time-constant result depends on the printed circuit board (PCB) that the TMP102 device is mounted. For this test, the TMP102 device was soldered to a two-layer PCB that measured 0.375 inch × 0.437 inch.\nspace\nFigure 7-3. Temperature Step Response",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 7.2.3 Application Curve]\nFigure 7-3 shows the step response of the TMP102 device to a submersion in an oil bath of 100°C from room temperature (27°C). The time-constant, or the time for the output to reach 63% of the input step, is 0.8 s. The time-constant result depends on the printed circuit board (PCB) that the TMP102 device is mounted. For this test, the TMP102 device was soldered to a two-layer PCB that measured 0.375 inch × 0.437 inch.\nspace\nFigure 7-3. Temperature Step Response",
+      "has_table": false
+    },
+    {
+      "chunk_id": "21eb47ef253f87ac",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        21,
+        22
+      ],
+      "section_header": "7.3 Power Supply Recommendations",
+      "text": "The TMP102 device operates with power supply in the range of 1.4 to 3.6 V. The device is optimized for operation at 3.3-V supply but can measure temperature accurately in the full supply range.\nA power-supply bypass capacitor is required for proper operation. Place this capacitor as close as possible to the supply and ground pins of the device. A typical value for this supply bypass capacitor is 0.01 μF. Applications\nwith noisy or high-impedance power supplies can require additional decoupling capacitors to reject power-supply noise.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 7.3 Power Supply Recommendations]\nThe TMP102 device operates with power supply in the range of 1.4 to 3.6 V. The device is optimized for operation at 3.3-V supply but can measure temperature accurately in the full supply range.\nA power-supply bypass capacitor is required for proper operation. Place this capacitor as close as possible to the supply and ground pins of the device. A typical value for this supply bypass capacitor is 0.01 μF. Applications\nwith noisy or high-impedance power supplies can require additional decoupling capacitors to reject power-supply noise.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "193dc53424263b90",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        22
+      ],
+      "section_header": "7.4.1 Layout Guidelines",
+      "text": "Place the power-supply bypass capacitor as close as possible to the supply and ground pins. The recommended value of this bypass capacitor is 0.01 μF. Additional decoupling capacitance can be added to compensate for noisy or high-impedance power supplies. Pull up the open-drain output pins (SDA , SCL and ALERT) through 5-kΩ pullup resistors.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 7.4.1 Layout Guidelines]\nPlace the power-supply bypass capacitor as close as possible to the supply and ground pins. The recommended value of this bypass capacitor is 0.01 μF. Additional decoupling capacitance can be added to compensate for noisy or high-impedance power supplies. Pull up the open-drain output pins (SDA , SCL and ALERT) through 5-kΩ pullup resistors.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "e18fdc017152d08f",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        22,
+        23
+      ],
+      "section_header": "7.4.2 Layout Example",
+      "text": "Figure 7-4. TMP102 Layout Example\n[www.ti.com](https://www.ti.com/)",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 7.4.2 Layout Example]\nFigure 7-4. TMP102 Layout Example\n[www.ti.com](https://www.ti.com/)",
+      "has_table": false
+    },
+    {
+      "chunk_id": "eb5292500a338c10",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        23
+      ],
+      "section_header": "8.1.1 Related Documentation",
+      "text": "For related documentation see the following:\n- Texas Instruments, TMPx75 Temperature Sensor With I2C and SMBus Interface in Industry Standard LM75 Form Factor and Pinout, data sheet\n- Texas Instruments, TMP275 ±0.5°C Temperature Sensor With I 2C and SMBus Interface in Industry Standard LM75 Form Factor and Pinout, data sheet\n- Texas Instruments, Capacitive Touch Operated Automotive LED Dome Light with Haptics Feedback, Design Guide",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 8.1.1 Related Documentation]\nFor related documentation see the following:\n- Texas Instruments, TMPx75 Temperature Sensor With I2C and SMBus Interface in Industry Standard LM75 Form Factor and Pinout, data sheet\n- Texas Instruments, TMP275 ±0.5°C Temperature Sensor With I 2C and SMBus Interface in Industry Standard LM75 Form Factor and Pinout, data sheet\n- Texas Instruments, Capacitive Touch Operated Automotive LED Dome Light with Haptics Feedback, Design Guide",
+      "has_table": false
+    },
+    {
+      "chunk_id": "ff4798e31e47fcad",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        23
+      ],
+      "section_header": "8.2 Receiving Notification of Documentation Updates",
+      "text": "To receive notification of documentation updates, navigate to the device product folder on ti.com. Click on Notifications to register and receive a weekly digest of any product information that has changed. For change details, review the revision history included in any revised document.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 8.2 Receiving Notification of Documentation Updates]\nTo receive notification of documentation updates, navigate to the device product folder on ti.com. Click on Notifications to register and receive a weekly digest of any product information that has changed. For change details, review the revision history included in any revised document.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "f8fb1221a7646ffe",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        23
+      ],
+      "section_header": "8.3 Support Resources",
+      "text": "TI E2E™ support forums are an engineer's go-to source for fast, verified answers and design help - straight from the experts. Search existing answers or ask your own question to get the quick design help you need.\nLinked content is provided \"AS IS\" by the respective contributors. They do not constitute TI specifications and do not necessarily reflect TI's views; see TI's Terms of Use.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 8.3 Support Resources]\nTI E2E™ support forums are an engineer's go-to source for fast, verified answers and design help - straight from the experts. Search existing answers or ask your own question to get the quick design help you need.\nLinked content is provided \"AS IS\" by the respective contributors. They do not constitute TI specifications and do not necessarily reflect TI's views; see TI's Terms of Use.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "8ba2531fd60bc7c6",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        23
+      ],
+      "section_header": "8.4 Trademarks",
+      "text": "SMBus™ is a trademark of Intel, Inc.\nTI E2E™ is a trademark of Texas Instruments.\nAll trademarks are the property of their respective owners.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 8.4 Trademarks]\nSMBus™ is a trademark of Intel, Inc.\nTI E2E™ is a trademark of Texas Instruments.\nAll trademarks are the property of their respective owners.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "bb11a6ca65051a7f",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        23
+      ],
+      "section_header": "8.5 Electrostatic Discharge Caution",
+      "text": "This integrated circuit can be damaged by ESD. Texas Instruments recommends that all integrated circuits be handled with appropriate precautions. Failure to observe proper handling and installation procedures can cause damage.\nESD damage can range from subtle performance degradation to complete device failure. Precision integrated circuits may be more susceptible to damage because very small parametric changes could cause the device not to meet its published specifications.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 8.5 Electrostatic Discharge Caution]\nThis integrated circuit can be damaged by ESD. Texas Instruments recommends that all integrated circuits be handled with appropriate precautions. Failure to observe proper handling and installation procedures can cause damage.\nESD damage can range from subtle performance degradation to complete device failure. Precision integrated circuits may be more susceptible to damage because very small parametric changes could cause the device not to meet its published specifications.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "f090f7955401d8bb",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        23
+      ],
+      "section_header": "8.6 Glossary",
+      "text": "TI Glossary This glossary lists and explains terms, acronyms, and definitions.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 8.6 Glossary]\nTI Glossary This glossary lists and explains terms, acronyms, and definitions.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "1bc1825347e8174e",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        23
+      ],
+      "section_header": "9 Revision History",
+      "text": "NOTE: Page numbers for previous revisions may differ from page numbers in the current version.\n| - |\n| · Updated the numbering format for tables, figures, and cross-references throughout the document ................ 1, Page = target where I 2 C is mentioned. · Changed all instances of legacy terminology to controller and, Page = .........................1. · Changed the \"Conversion time\" throughout the document................................................................................, Page = 1. · Changed the active, shutdown, average, and delay quiescent current, Page = throughout the document.....................1. · Changed the SCL pin description in Pin Functions table..................................................................................., Page = 3. · Removed machine model (MM) from ESD Ratings section............................................................................... 4, Page = . · Changed DRL package Thermal Information",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 9 Revision History]\nNOTE: Page numbers for previous revisions may differ from page numbers in the current version.\n| - |\n| · Updated the numbering format for tables, figures, and cross-references throughout the document ................ 1, Page = target where I 2 C is mentioned. · Changed all instances of legacy terminology to controller and, Page = .........................1. · Changed the \"Conversion time\" throughout the document................................................................................, Page = 1. · Changed the active, shutdown, average, and delay quiescent current, Page = throughout the document.....................1. · Changed the SCL pin description in Pin Functions table..................................................................................., Page = 3. · Removed machine model (MM) from ESD Ratings section............................................................................... 4, Page = . · Changed DRL package Thermal Information",
+      "has_table": false
+    },
+    {
+      "chunk_id": "80b25389cabf8364",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        23
+      ],
+      "section_header": "9 Revision History",
+      "text": "| - |\n section.........................................................................................4, Page = . · Changed \"Conversion time\" in Electrical Characteristics table.........................................................................., Page = 5. · Added Average quiescent current at 1Hz conversion mode in Electrical, Page = Characteristics table......................... 5. · Changed Average quiescent current at 4Hz conversion mode in Electrical Characteristics table..................... 5, Page = |",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 9 Revision History]\n| - |\n section.........................................................................................4, Page = . · Changed \"Conversion time\" in Electrical Characteristics table.........................................................................., Page = 5. · Added Average quiescent current at 1Hz conversion mode in Electrical, Page = Characteristics table......................... 5. · Changed Average quiescent current at 4Hz conversion mode in Electrical Characteristics table..................... 5, Page = |",
+      "has_table": false
+    },
+    {
+      "chunk_id": "946b66959a2be77d",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        24
+      ],
+      "section_header": "TMP102",
+      "text": "| - |\n| · Changed Average quiescent current when, 1 = serial bus active, SCL frequency = 400 kHz in Electrical table........................................................................................................................................... 5. Characteristics, 1 = . · Changed Average quiescent current when serial bus active, SCL, 1 = frequency = 2.85MHz in Electrical table........................................................................................................................................... 5. Characteristics · Changed the frequency from 3.4 to 2.85 MHz in the POWER, 1 = SUPPLY section of the Electrical Characteristics. · Changed shutdown current for both serial bus inactive and active,, 1 =",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: TMP102]\n| - |\n| · Changed Average quiescent current when, 1 = serial bus active, SCL frequency = 400 kHz in Electrical table........................................................................................................................................... 5. Characteristics, 1 = . · Changed Average quiescent current when serial bus active, SCL, 1 = frequency = 2.85MHz in Electrical table........................................................................................................................................... 5. Characteristics · Changed the frequency from 3.4 to 2.85 MHz in the POWER, 1 = SUPPLY section of the Electrical Characteristics. · Changed shutdown current for both serial bus inactive and active,, 1 =",
+      "has_table": false
+    },
+    {
+      "chunk_id": "d4653c58bab405f0",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        24
+      ],
+      "section_header": "TMP102",
+      "text": "| - |\n table....................................................................................................................................................................5 SCL frequency = 400 kHz in Electrical table........................................................................................................................................... 5 2.85 MHz in Electrical. Characteristics, 1 = . · Changed shutdown current when serial bus active, SCL frequency, 1 = = Characteristics",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: TMP102]\n| - |\n table....................................................................................................................................................................5 SCL frequency = 400 kHz in Electrical table........................................................................................................................................... 5 2.85 MHz in Electrical. Characteristics, 1 = . · Changed shutdown current when serial bus active, SCL frequency, 1 = = Characteristics",
+      "has_table": false
+    },
+    {
+      "chunk_id": "87f7c8dec096073f",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        24
+      ],
+      "section_header": "TMP102",
+      "text": "| - |\n table....................................................................................................................................................................5. , 1 = Conversion Time. · Changed Average Quiescent Current vs Temperature, Shutdown, 1 = Current vs Temperature,. vs Temperature, and Quiescent Current vs Bus Frequency graphs, 1 = in the Typical Characteristics section........7 section....................................................................................................16. Changed the Interrupt Mode (TM=1), 1 = . ·, 1 = . Changes from Revision G (September 2018) to Revision H (December 2018) Page Changed Absolute Maximum Ratings for voltage at SCL, SDA and ADD0 pin..................................................4, 1 = Changes from Revision G (September 2018) to Revision H (December 2018) Page Changed Absolute Maximum Ratings for voltage at SCL, SDA and ADD0",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: TMP102]\n| - |\n table....................................................................................................................................................................5. , 1 = Conversion Time. · Changed Average Quiescent Current vs Temperature, Shutdown, 1 = Current vs Temperature,. vs Temperature, and Quiescent Current vs Bus Frequency graphs, 1 = in the Typical Characteristics section........7 section....................................................................................................16. Changed the Interrupt Mode (TM=1), 1 = . ·, 1 = . Changes from Revision G (September 2018) to Revision H (December 2018) Page Changed Absolute Maximum Ratings for voltage at SCL, SDA and ADD0 pin..................................................4, 1 = Changes from Revision G (September 2018) to Revision H (December 2018) Page Changed Absolute Maximum Ratings for voltage at SCL, SDA and ADD0",
+      "has_table": false
+    },
+    {
+      "chunk_id": "ad221124d8cdeda6",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        24
+      ],
+      "section_header": "TMP102",
+      "text": "| - |\n pin..................................................4. · · Changed Absolute Maximum Ratings for voltage at ALERT, 1 = pin........................................................................4. Changes from Revision F (September 2018) to Revision G, 1 = (November 2018) Page 4V..................................................................................4. · Changed input voltage maximum value from: 3.6V to: · Changed output voltage maximum value from: 3.6V to: ((V+) +, 1 = 0.5) and ≤ 4V..................................................4. · Changed Junction-to-ambient thermal resistance from 200 °C/W, 1 = to 210.3 °C/W..............................................4. · Changed Junction-to-case (top) thermal resistance from 73.7, 1 = °C/W to 105.0 °C/W..........................................4. · Changed Junction-to-board thermal resistance from 34.4 °C/W to",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: TMP102]\n| - |\n pin..................................................4. · · Changed Absolute Maximum Ratings for voltage at ALERT, 1 = pin........................................................................4. Changes from Revision F (September 2018) to Revision G, 1 = (November 2018) Page 4V..................................................................................4. · Changed input voltage maximum value from: 3.6V to: · Changed output voltage maximum value from: 3.6V to: ((V+) +, 1 = 0.5) and ≤ 4V..................................................4. · Changed Junction-to-ambient thermal resistance from 200 °C/W, 1 = to 210.3 °C/W..............................................4. · Changed Junction-to-case (top) thermal resistance from 73.7, 1 = °C/W to 105.0 °C/W..........................................4. · Changed Junction-to-board thermal resistance from 34.4 °C/W to",
+      "has_table": false
+    },
+    {
+      "chunk_id": "1e0307f9efc8c559",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        24
+      ],
+      "section_header": "TMP102",
+      "text": "| - |\n 87.5 °C/W...................................................4, 1 = . · Changed Junction-to-top characterization parameter from 3.1, 1 = °C/W to 6.1 °C/W..............................................4. · Changed Junction-to-board characterization parameter from 34.2, 1 = °C/W to 87.0 °C/W..................................... 4. · Added the Receiving Notification of Documentation Updates, 1 = section..............................................................23. Changes, 1 = Page. from Revision E (April 2015) to Revision F (December 2015), 1 = . · Added TI Design · Added NIST Features bullet, 1 = ................................................................................................................................................1.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: TMP102]\n| - |\n 87.5 °C/W...................................................4, 1 = . · Changed Junction-to-top characterization parameter from 3.1, 1 = °C/W to 6.1 °C/W..............................................4. · Changed Junction-to-board characterization parameter from 34.2, 1 = °C/W to 87.0 °C/W..................................... 4. · Added the Receiving Notification of Documentation Updates, 1 = section..............................................................23. Changes, 1 = Page. from Revision E (April 2015) to Revision F (December 2015), 1 = . · Added TI Design · Added NIST Features bullet, 1 = ................................................................................................................................................1.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "9704a543ffd916ee",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        24
+      ],
+      "section_header": "TMP102",
+      "text": "| - |\n .............................................................................................................................. · Added last paragraph of Description section, 1 = 1 .....................................................................................................1. Changes from Revision D (September 2014) to Revision E (December 2014), 1 = Page. ·, 1 = . Changed the Temperature Error vs Temperature graph in the Typical Characteristics section..........................7, 1 = . · Changed the Temperature Error at 25°C graph in the Typical Characteristics section......................................, 1 = 7. Changes from Revision C (October 2012) to Revision D (September 2014) Page · Added Handling Rating table, Feature Description section, Device Functional Modes, Application and Implementation section, Power Supply Recommendations section, Layout section, Device and Documentation Support section, and Mechanical, Packaging, and Orderable Information section...................4 · Changed parameters in Timing Requirements., 1 =",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: TMP102]\n| - |\n .............................................................................................................................. · Added last paragraph of Description section, 1 = 1 .....................................................................................................1. Changes from Revision D (September 2014) to Revision E (December 2014), 1 = Page. ·, 1 = . Changed the Temperature Error vs Temperature graph in the Typical Characteristics section..........................7, 1 = . · Changed the Temperature Error at 25°C graph in the Typical Characteristics section......................................, 1 = 7. Changes from Revision C (October 2012) to Revision D (September 2014) Page · Added Handling Rating table, Feature Description section, Device Functional Modes, Application and Implementation section, Power Supply Recommendations section, Layout section, Device and Documentation Support section, and Mechanical, Packaging, and Orderable Information section...................4 · Changed parameters in Timing Requirements., 1 =",
+      "has_table": false
+    },
+    {
+      "chunk_id": "6aa556016e591874",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        24,
+        25
+      ],
+      "section_header": "TMP102",
+      "text": "| - |\n .................................................................................................6 |\n\n· Changed DRL package, Page = Thermal Information section.........................................................................................4. · Changed \"Conversion time\" in Electrical Characteristics, Page = table.......................................................................... 5. · Changed values for Data Hold Time parameter in, Page = Timing Requirements .......................................................12",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: TMP102]\n| - |\n .................................................................................................6 |\n\n· Changed DRL package, Page = Thermal Information section.........................................................................................4. · Changed \"Conversion time\" in Electrical Characteristics, Page = table.......................................................................... 5. · Changed values for Data Hold Time parameter in, Page = Timing Requirements .......................................................12",
+      "has_table": false
+    },
+    {
+      "chunk_id": "d747e549ef762f96",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        25,
+        26
+      ],
+      "section_header": "10 Mechanical, Packaging, and Orderable Information",
+      "text": "The following pages include mechanical, packaging, and orderable information. This information is the most current data available for the designated devices. This data is subject to change without notice and revision of this document. For browser-based versions of this data sheet, refer to the left-hand navigation.\nwww.ti.com",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: 10 Mechanical, Packaging, and Orderable Information]\nThe following pages include mechanical, packaging, and orderable information. This information is the most current data available for the designated devices. This data is subject to change without notice and revision of this document. For browser-based versions of this data sheet, refer to the left-hand navigation.\nwww.ti.com",
+      "has_table": false
+    },
+    {
+      "chunk_id": "0f459091e626d784",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        26
+      ],
+      "section_header": "PACKAGING INFORMATION",
+      "text": "| - |\n| TMP102AIDRLR, Status (1) = Active. TMP102AIDRLR, Material type (2) = Production. TMP102AIDRLR, Package |\n| (1) Status: For more details on status, see our product life cycle. |\n| (2) Material type: When designated, preproduction parts are prototypes/experimental devices, and are not yet approved or released for full production. Testing and final process, including without limitation quality assurance, reliability performance testing, and/or process qualification, may not yet be complete, and this item is subject to further changes or possible discontinuation. If available for ordering, purchases will be subject to an additional waiver at checkout, and are intended for early internal evaluation purposes only. These items are sold without warranties of any kind. |\n| (3) RoHS values: Yes, No, RoHS Exempt. See the TI RoHS Statement for additional information and value definition. |\n\n\n- (4) Lead finish/Ball material: Parts may have multiple material finish options. Finish options are separated by a vertical ruled line. Lead finish/Ball material values may wrap to two lines if the finish value exceeds the maximum column width.\n(5) MSL rating/Peak reflow: The moisture sensitivity level ratings and peak solder (reflow) temperatures. In the event that a part has multiple moisture sensitivity ratings, only the lowest level per JEDEC standards is shown. Refer to the shipping label for the actual reflow temperature that will be used to mount the part to the printed circuit board.\n(6) Part marking: There may be an additional marking, which relates to the logo, the lot trace code information, or the environmental category of the part.\nMultiple part markings will be inside parentheses. Only one part marking contained in parentheses and separated by a \"~\" will appear on a part. If a line is indented then it is a continuation of the previous line and the two combined represent the entire part marking for that device.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: PACKAGING INFORMATION]\n| - |\n| TMP102AIDRLR, Status (1) = Active. TMP102AIDRLR, Material type (2) = Production. TMP102AIDRLR, Package |\n| (1) Status: For more details on status, see our product life cycle. |\n| (2) Material type: When designated, preproduction parts are prototypes/experimental devices, and are not yet approved or released for full production. Testing and final process, including without limitation quality assurance, reliability performance testing, and/or process qualification, may not yet be complete, and this item is subject to further changes or possible discontinuation. If available for ordering, purchases will be subject to an additional waiver at checkout, and are intended for early internal evaluation purposes only. These items are sold without warranties of any kind. |\n| (3) RoHS values: Yes, No, RoHS Exempt. See the TI RoHS Statement for additional information and value definition. |\n\n\n- (4) Lead finish/Ball material: Parts may have multiple material finish options. Finish options are separated by a vertical ruled line. Lead finish/Ball material values may wrap to two lines if the finish value exceeds the maximum column width.\n(5) MSL rating/Peak reflow: The moisture sensitivity level ratings and peak solder (reflow) temperatures. In the event that a part has multiple moisture sensitivity ratings, only the lowest level per JEDEC standards is shown. Refer to the shipping label for the actual reflow temperature that will be used to mount the part to the printed circuit board.\n(6) Part marking: There may be an additional marking, which relates to the logo, the lot trace code information, or the environmental category of the part.\nMultiple part markings will be inside parentheses. Only one part marking contained in parentheses and separated by a \"~\" will appear on a part. If a line is indented then it is a continuation of the previous line and the two combined represent the entire part marking for that device.",
+      "has_table": true
+    },
+    {
+      "chunk_id": "3bf20e393e3ca0f6",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        26
+      ],
+      "section_header": "PACKAGING INFORMATION",
+      "text": "Important Information and Disclaimer:The information provided on this page represents TI's knowledge and belief as of the date that it is provided. TI bases its knowledge and belief on information provided by third parties, and makes no representation or warranty as to the accuracy of such information. Efforts are underway to better integrate information from third parties. TI has taken and continues to take reasonable steps to provide representative and accurate information but may not have conducted destructive testing or chemical analysis on incoming materials and chemicals. TI and TI suppliers consider certain information to be proprietary, and thus CAS numbers and other limited information may not be available for release.\nIn no event shall TI's liability arising out of such information exceed the total purchase price of the TI part(s) at issue in this document sold by TI to Customer on an annual basis.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: PACKAGING INFORMATION]\nImportant Information and Disclaimer:The information provided on this page represents TI's knowledge and belief as of the date that it is provided. TI bases its knowledge and belief on information provided by third parties, and makes no representation or warranty as to the accuracy of such information. Efforts are underway to better integrate information from third parties. TI has taken and continues to take reasonable steps to provide representative and accurate information but may not have conducted destructive testing or chemical analysis on incoming materials and chemicals. TI and TI suppliers consider certain information to be proprietary, and thus CAS numbers and other limited information may not be available for release.\nIn no event shall TI's liability arising out of such information exceed the total purchase price of the TI part(s) at issue in this document sold by TI to Customer on an annual basis.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "1ac5f2accf068cf6",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        26,
+        27
+      ],
+      "section_header": "OTHER QUALIFIED VERSIONS OF TMP102 :",
+      "text": "- Automotive : TMP102-Q1\nwww.ti.com",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: OTHER QUALIFIED VERSIONS OF TMP102 :]\n- Automotive : TMP102-Q1\nwww.ti.com",
+      "has_table": false
+    },
+    {
+      "chunk_id": "84e71709f0006845",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        27,
+        28
+      ],
+      "section_header": "PACKAGE OPTION ADDENDUM",
+      "text": "13-Apr-2026\nNOTE: Qualified Version Definitions:\n- Automotive - Q100 devices qualified for high-reliability automotive applications targeting zero defects\nwww.ti.com",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: PACKAGE OPTION ADDENDUM]\n13-Apr-2026\nNOTE: Qualified Version Definitions:\n- Automotive - Q100 devices qualified for high-reliability automotive applications targeting zero defects\nwww.ti.com",
+      "has_table": false
+    },
+    {
+      "chunk_id": "b1b622a8ad5034cc",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        28
+      ],
+      "section_header": "PACKAGE MATERIALS INFORMATION",
+      "text": "14-Apr-2026",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: PACKAGE MATERIALS INFORMATION]\n14-Apr-2026",
+      "has_table": false
+    },
+    {
+      "chunk_id": "c135c624104a7dc7",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        28
+      ],
+      "section_header": "TAPE AND REEL INFORMATION",
+      "text": "Reel Width (W1)",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: TAPE AND REEL INFORMATION]\nReel Width (W1)",
+      "has_table": false
+    },
+    {
+      "chunk_id": "190a35a4d8f6d90e",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        28,
+        29
+      ],
+      "section_header": "*All dimensions are nominal",
+      "text": "TMP102AIDRLR, Package Type = SOT-5X3. TMP102AIDRLR, Package Drawing = DRL. TMP102AIDRLR, Pins = 6. TMP102AIDRLR, SPQ = 4000. TMP102AIDRLR, Reel Diameter (mm) = 180.0. TMP102AIDRLR, Reel Width W1 (mm) = 8.4. TMP102AIDRLR, A0 (mm) = 2.0. TMP102AIDRLR, B0 (mm) = 1.8. TMP102AIDRLR, K0 (mm) = 0.75. TMP102AIDRLR, P1 (mm) = 4.0. TMP102AIDRLR, W (mm) = 8.0. TMP102AIDRLR, Pin1 Quadrant = Q3. TMP102AIDRLR, Package Type = SOT-5X3. TMP102AIDRLR, Package Drawing = DRL. TMP102AIDRLR, Pins = 6. TMP102AIDRLR, SPQ = 4000. TMP102AIDRLR, Reel Diameter (mm) = 180.0. TMP102AIDRLR, Reel Width W1 (mm) = 8.4. TMP102AIDRLR, A0 (mm) = 1.98. TMP102AIDRLR, B0 (mm) = 1.78. TMP102AIDRLR, K0 (mm) = 0.69. TMP102AIDRLR, P1 (mm) = 4.0. TMP102AIDRLR, W (mm) = 8.0. TMP102AIDRLR, Pin1 Quadrant = Q3\nwww.ti.com",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: *All dimensions are nominal]\nTMP102AIDRLR, Package Type = SOT-5X3. TMP102AIDRLR, Package Drawing = DRL. TMP102AIDRLR, Pins = 6. TMP102AIDRLR, SPQ = 4000. TMP102AIDRLR, Reel Diameter (mm) = 180.0. TMP102AIDRLR, Reel Width W1 (mm) = 8.4. TMP102AIDRLR, A0 (mm) = 2.0. TMP102AIDRLR, B0 (mm) = 1.8. TMP102AIDRLR, K0 (mm) = 0.75. TMP102AIDRLR, P1 (mm) = 4.0. TMP102AIDRLR, W (mm) = 8.0. TMP102AIDRLR, Pin1 Quadrant = Q3. TMP102AIDRLR, Package Type = SOT-5X3. TMP102AIDRLR, Package Drawing = DRL. TMP102AIDRLR, Pins = 6. TMP102AIDRLR, SPQ = 4000. TMP102AIDRLR, Reel Diameter (mm) = 180.0. TMP102AIDRLR, Reel Width W1 (mm) = 8.4. TMP102AIDRLR, A0 (mm) = 1.98. TMP102AIDRLR, B0 (mm) = 1.78. TMP102AIDRLR, K0 (mm) = 0.69. TMP102AIDRLR, P1 (mm) = 4.0. TMP102AIDRLR, W (mm) = 8.0. TMP102AIDRLR, Pin1 Quadrant = Q3\nwww.ti.com",
+      "has_table": true
+    },
+    {
+      "chunk_id": "32670431d27f19d6",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        29,
+        30
+      ],
+      "section_header": "PACKAGE MATERIALS INFORMATION",
+      "text": "14-Apr-2026\n*All dimensions are nominal\n\nTMP102AIDRLR, Package Type = SOT-5X3. TMP102AIDRLR, Package Drawing = DRL. TMP102AIDRLR, Pins = 6. TMP102AIDRLR, SPQ = 4000. TMP102AIDRLR, Length (mm) = 210.0. TMP102AIDRLR, Width (mm) = 185.0. TMP102AIDRLR, Height (mm) = 35.0. TMP102AIDRLR, Package Type = SOT-5X3. TMP102AIDRLR, Package Drawing = DRL. TMP102AIDRLR, Pins = 6. TMP102AIDRLR, SPQ = 4000. TMP102AIDRLR, Length (mm) = 202.0. TMP102AIDRLR, Width (mm) = 201.0. TMP102AIDRLR, Height (mm) = 28.0\nSCALE 8.000",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: PACKAGE MATERIALS INFORMATION]\n14-Apr-2026\n*All dimensions are nominal\n\nTMP102AIDRLR, Package Type = SOT-5X3. TMP102AIDRLR, Package Drawing = DRL. TMP102AIDRLR, Pins = 6. TMP102AIDRLR, SPQ = 4000. TMP102AIDRLR, Length (mm) = 210.0. TMP102AIDRLR, Width (mm) = 185.0. TMP102AIDRLR, Height (mm) = 35.0. TMP102AIDRLR, Package Type = SOT-5X3. TMP102AIDRLR, Package Drawing = DRL. TMP102AIDRLR, Pins = 6. TMP102AIDRLR, SPQ = 4000. TMP102AIDRLR, Length (mm) = 202.0. TMP102AIDRLR, Width (mm) = 201.0. TMP102AIDRLR, Height (mm) = 28.0\nSCALE 8.000",
+      "has_table": true
+    },
+    {
+      "chunk_id": "a0716919eb86ce71",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        30
+      ],
+      "section_header": "SOT - 0.6 mm max height",
+      "text": "PLASTIC SMALL OUTLINE",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: SOT - 0.6 mm max height]\nPLASTIC SMALL OUTLINE",
+      "has_table": false
+    },
+    {
+      "chunk_id": "75dc1fe8d3b850ad",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        30,
+        31
+      ],
+      "section_header": "NOTES:",
+      "text": "1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing per ASME Y14.5M.\n2. This drawing is subject to change without notice.\n3. This dimension does not include mold flash, protrusions, or gate burrs. Mold flash, protrusions, or gate burrs shall not exceed 0.15 mm per side.\n4. Reference JEDEC registration MO-293 Variation UAAD\nPLASTIC SMALL OUTLINE\nNOTES: (continued)\n5. Publication IPC-7351 may have alternate designs.\n6. Solder mask tolerances between and around signal pads can vary based on board fabrication site.\n7. Land pattern design aligns to IPC-610, Bottom Termination Component (BTC) solder joint inspection criteria.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: NOTES:]\n1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing per ASME Y14.5M.\n2. This drawing is subject to change without notice.\n3. This dimension does not include mold flash, protrusions, or gate burrs. Mold flash, protrusions, or gate burrs shall not exceed 0.15 mm per side.\n4. Reference JEDEC registration MO-293 Variation UAAD\nPLASTIC SMALL OUTLINE\nNOTES: (continued)\n5. Publication IPC-7351 may have alternate designs.\n6. Solder mask tolerances between and around signal pads can vary based on board fabrication site.\n7. Land pattern design aligns to IPC-610, Bottom Termination Component (BTC) solder joint inspection criteria.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "c173e898beda6ce1",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        32
+      ],
+      "section_header": "SOT - 0.6 mm max height",
+      "text": "PLASTIC SMALL OUTLINE\nSOLDER PASTE EXAMPLE\nBASED ON 0.1 mm THICK STENCIL\nSCALE:30X\n4223266/F 11/2024\nNOTES: (continued)\n8. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate design recommendations.\n9. Board assembly site may have different recommendations for stencil design.",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: SOT - 0.6 mm max height]\nPLASTIC SMALL OUTLINE\nSOLDER PASTE EXAMPLE\nBASED ON 0.1 mm THICK STENCIL\nSCALE:30X\n4223266/F 11/2024\nNOTES: (continued)\n8. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate design recommendations.\n9. Board assembly site may have different recommendations for stencil design.",
+      "has_table": false
+    },
+    {
+      "chunk_id": "55c2def230679e41",
+      "doc_id": "tmp102_temp_sensor_datasheet",
+      "source_file": "tmp102_temp_sensor_datasheet.pdf",
+      "page_numbers": [
+        33
+      ],
+      "section_header": "IMPORTANT NOTICE AND DISCLAIMER",
+      "text": "TI PROVIDES TECHNICAL AND RELIABILITY DATA (INCLUDING DATASHEETS), DESIGN RESOURCES (INCLUDING REFERENCE DESIGNS), APPLICATION OR OTHER DESIGN ADVICE, WEB TOOLS, SAFETY INFORMATION, AND OTHER RESOURCES \"AS IS\" AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING WITHOUT LIMITATION ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT OF THIRD PARTY INTELLECTUAL PROPERTY RIGHTS.\nThese resources are intended for skilled developers designing with TI products. You are solely responsible for (1) selecting the appropriate TI products for your application, (2) designing, validating and testing your application, and (3) ensuring your application meets applicable standards, and any other safety, security, regulatory or other requirements.\nThese resources are subject to change without notice. TI grants you permission to use these resources only for development of an application that uses the TI products described in the resource. Other reproduction and display of these resources is prohibited. No license is granted to any other TI intellectual property right or to any third party intellectual property right. TI disclaims responsibility for, and you fully indemnify TI and its representatives against any claims, damages, costs, losses, and liabilities arising out of your use of these resources.\nTI's products are provided subject to TI's Terms of Sale, TI's General Quality Guidelines, or other applicable terms available either on ti.com or provided in conjunction with such TI products. TI's provision of these resources does not expand or otherwise alter TI's applicable warranties or warranty disclaimers for TI products. Unless TI explicitly designates a product as custom or customer-specified, TI products are standard, catalog, general purpose devices.\nTI objects to and rejects any additional or different terms you may propose.\nIMPORTANT NOTICE\nCopyright © 2026, Texas Instruments Incorporated Last updated 10/2025",
+      "contextualized_text": "[Doc: tmp102_temp_sensor_datasheet | Section: IMPORTANT NOTICE AND DISCLAIMER]\nTI PROVIDES TECHNICAL AND RELIABILITY DATA (INCLUDING DATASHEETS), DESIGN RESOURCES (INCLUDING REFERENCE DESIGNS), APPLICATION OR OTHER DESIGN ADVICE, WEB TOOLS, SAFETY INFORMATION, AND OTHER RESOURCES \"AS IS\" AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING WITHOUT LIMITATION ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT OF THIRD PARTY INTELLECTUAL PROPERTY RIGHTS.\nThese resources are intended for skilled developers designing with TI products. You are solely responsible for (1) selecting the appropriate TI products for your application, (2) designing, validating and testing your application, and (3) ensuring your application meets applicable standards, and any other safety, security, regulatory or other requirements.\nThese resources are subject to change without notice. TI grants you permission to use these resources only for development of an application that uses the TI products described in the resource. Other reproduction and display of these resources is prohibited. No license is granted to any other TI intellectual property right or to any third party intellectual property right. TI disclaims responsibility for, and you fully indemnify TI and its representatives against any claims, damages, costs, losses, and liabilities arising out of your use of these resources.\nTI's products are provided subject to TI's Terms of Sale, TI's General Quality Guidelines, or other applicable terms available either on ti.com or provided in conjunction with such TI products. TI's provision of these resources does not expand or otherwise alter TI's applicable warranties or warranty disclaimers for TI products. Unless TI explicitly designates a product as custom or customer-specified, TI products are standard, catalog, general purpose devices.\nTI objects to and rejects any additional or different terms you may propose.\nIMPORTANT NOTICE\nCopyright © 2026, Texas Instruments Incorporated Last updated 10/2025",
+      "has_table": false
+    }
+  ]
+}

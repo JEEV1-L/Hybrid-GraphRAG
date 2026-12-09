@@ -1,0 +1,491 @@
+{
+  "doc_id": "tmp102_temp_sensor_datasheet",
+  "entities": [
+    {
+      "entity_id": "TMP102_TEMP_SENSOR",
+      "name": "tmp102_temp_sensor",
+      "entity_type": "Component",
+      "description": "Primary hardware component documented in tmp102_temp_sensor_datasheet."
+    },
+    {
+      "entity_id": "1_4V",
+      "name": "1.4V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1.4V."
+    },
+    {
+      "entity_id": "3_6V",
+      "name": "3.6V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 3.6V."
+    },
+    {
+      "entity_id": "ADC",
+      "name": "ADC",
+      "entity_type": "Peripheral",
+      "description": "Peripheral ADC referenced in tmp102_temp_sensor_datasheet."
+    },
+    {
+      "entity_id": "1_4_V",
+      "name": "1.4 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1.4 V."
+    },
+    {
+      "entity_id": "3_6_V",
+      "name": "3.6 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 3.6 V."
+    },
+    {
+      "entity_id": "2_V",
+      "name": "2 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 2 V."
+    },
+    {
+      "entity_id": "3_MA",
+      "name": "3 mA",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 3 mA."
+    },
+    {
+      "entity_id": "2_85_MHZ",
+      "name": "2.85 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 2.85 MHz."
+    },
+    {
+      "entity_id": "3_3_V",
+      "name": "3.3 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 3.3 V."
+    },
+    {
+      "entity_id": "CAN",
+      "name": "can",
+      "entity_type": "Peripheral",
+      "description": "Peripheral can referenced in tmp102_temp_sensor_datasheet."
+    },
+    {
+      "entity_id": "I2C",
+      "name": "I2C",
+      "entity_type": "Peripheral",
+      "description": "Peripheral I2C referenced in tmp102_temp_sensor_datasheet."
+    },
+    {
+      "entity_id": "2_85MHZ",
+      "name": "2.85MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 2.85MHz."
+    },
+    {
+      "entity_id": "4V",
+      "name": "4V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 4V."
+    }
+  ],
+  "triples": [
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_4V",
+      "evidence": "ive (maximum) - 0.35μA shutdown (maximum) - Supply range: 1.4V to 3.6V - Resolution: 12 bits - Digital output: SMBus, tw",
+      "chunk_id": "69e8d7781f9236a6",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_6V",
+      "evidence": "imum) - 0.35μA shutdown (maximum) - Supply range: 1.4V to 3.6V - Resolution: 12 bits - Digital output: SMBus, two-wire,",
+      "chunk_id": "69e8d7781f9236a6",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "okup tables to derive the temperature. The on-chip 12-bit ADC offers resolutions down to 0.0625°C. The 1.6mm × 1.6mm SO",
+      "chunk_id": "1952b6b8d915acfa",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_4V",
+      "evidence": "device is specified to operate over supply voltages from 1.4V to 3.6V with the maximum quiescent current of 7.5µA over",
+      "chunk_id": "1952b6b8d915acfa",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_6V",
+      "evidence": "is specified to operate over supply voltages from 1.4V to 3.6V with the maximum quiescent current of 7.5µA over the full",
+      "chunk_id": "1952b6b8d915acfa",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_4_V",
+      "evidence": "= V+. 5, TYPE (1) = I. 5, DESCRIPTION = Supply voltage, 1.4 V to 3.6 V. 6, PIN.NAME = SDA. 6, TYPE (1) = I/O. 6, DESCR",
+      "chunk_id": "31a4129b2be4c0dd",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_6_V",
+      "evidence": "TYPE (1) = I. 5, DESCRIPTION = Supply voltage, 1.4 V to 3.6 V. 6, PIN.NAME = SDA. 6, TYPE (1) = I/O. 6, DESCRIPTION =",
+      "chunk_id": "31a4129b2be4c0dd",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_6_V",
+      "evidence": "At TA = 25°C and V+ = 1.4 to 3.6 V, unless otherwise noted.",
+      "chunk_id": "a8e8bb6aa0bc824e",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_6V",
+      "evidence": "ogic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL =",
+      "chunk_id": "eb6b661bff64adc0",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_V",
+      "evidence": "IN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3",
+      "chunk_id": "eb6b661bff64adc0",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_MA",
+      "evidence": "rrent 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V,",
+      "chunk_id": "eb6b661bff64adc0",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_85_MHZ",
+      "evidence": "frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus act",
+      "chunk_id": "eb6b661bff64adc0",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_85_MHZ",
+      "evidence": "frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus act",
+      "chunk_id": "7f38a8b24597f7d6",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_6V",
+      "evidence": "ogic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL =",
+      "chunk_id": "7f38a8b24597f7d6",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_V",
+      "evidence": "IN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3",
+      "chunk_id": "7f38a8b24597f7d6",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_MA",
+      "evidence": "rrent 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V,",
+      "chunk_id": "7f38a8b24597f7d6",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_85_MHZ",
+      "evidence": "frequency = 400 kHz Serial bus active, SCL frequency = 2.85 MHz ISD Shutdown current Serial bus inactive Serial bus act",
+      "chunk_id": "edb08b26839bf18b",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_6V",
+      "evidence": "ogic high VIL Input logic low IIN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL =",
+      "chunk_id": "edb08b26839bf18b",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_V",
+      "evidence": "IN Input current 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3",
+      "chunk_id": "edb08b26839bf18b",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_MA",
+      "evidence": "rrent 0 < VIN < 3.6V VOL Output logic SDA V+ > 2 V, IOL = 3 mA V+ < 2 V, IOL = 3 mA ALERT V+ > 2 V, IOL = 3 mA V+ < 2 V,",
+      "chunk_id": "edb08b26839bf18b",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_85_MHZ",
+      "evidence": "| - | SCL frequency = 2.85 MHz TEMPERATURE, UNIT = . , PARAMETER = . , TEST CONDITIONS",
+      "chunk_id": "ecb784d6dc6b2071",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "At TA = 25°C and V+ = 3.3 V, unless otherwise noted.",
+      "chunk_id": "d7e13a9767999b14",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_4_V",
+      "evidence": "SUPPLY CURRENT = 7.5 µA. TMP112, SUPPLY VOLTAGE (MIN) = 1.4 V. TMP112, SUPPLY VOLTAGE (MAX) = 3.6 V. TMP112, RESOLUTIO",
+      "chunk_id": "1e31e38d52388b82",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_6_V",
+      "evidence": "LY VOLTAGE (MIN) = 1.4 V. TMP112, SUPPLY VOLTAGE (MAX) = 3.6 V. TMP112, RESOLUTION = 12 bit 0.0625°C. TMP112, LOCAL SEN",
+      "chunk_id": "1e31e38d52388b82",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "mal mode (EM bit = 0) or extended mode (EM bit = 1) , and can be used to distinguish between the two temperature regist",
+      "chunk_id": "ae567a44a21e0583",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "001 0000. -55, HEX = C90 (1) The resolution for the Temp ADC in Internal Temperature mode is 0.0625°C/count. Table 6-2",
+      "chunk_id": "dd61cb4d6d8799ab",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_85_MHZ",
+      "evidence": "r both fast (1 kHz to 400 kHz) and high-speed (1 kHz to 2.85 MHz) modes. All data bytes are transmitted MSB first.",
+      "chunk_id": "c247b73def45f346",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "The TMP102 can operate as a target receiver or target transmitter. As a",
+      "chunk_id": "c5467cbe774c3ce9",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "acknowledges reception of each data byte. The controller can terminate data transfer by generating a START or STOP con",
+      "chunk_id": "0bf6fb31d767442d",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "device operates in Interrupt Mode (TM = 1), the ALERT pin can be connected as an SMBus alert signal. When a controller",
+      "chunk_id": "ef31cbf17c0f126a",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_85_MHZ",
+      "evidence": "SDA to operate in HS-mode, allowing transfers of up to 2.85 MHz. After sending the HS-Mode controller code and NACK bit",
+      "chunk_id": "80bfd079ec774c69",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "controller receive, the termination of the data transfer can be signaled by the controller generating a not- acknowled",
+      "chunk_id": "a92b845799ca2be5",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "s conversion mode. During continuous-conversion mode, the ADC performs continuous temperature conversions and stores ea",
+      "chunk_id": "9a000cb2e453cb47",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ate. A single conversion typically takes 10 ms and a read can take place in less than 20 μs. When using One-Shot Mode,",
+      "chunk_id": "6e83669570ca3931",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "number of fault conditions required to generate an alert can be programmed using the fault queue. The fault queue is p",
+      "chunk_id": "efbb2cd79703ea5e",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "the temperature equals or exceeds T(HIGH). The ALERT pin can also be cleared by resetting the device with the General",
+      "chunk_id": "42870f41283176b1",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "sistors is 5-kΩ. In some applications the pullup resistor can be lower or higher than 5 kΩ but must not exceed 3 mA of",
+      "chunk_id": "3de1977c208be94c",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "CAN",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_MA",
+      "evidence": "stor can be lower or higher than 5 kΩ but must not exceed 3 mA of current on any of those pins. A 0.01-μF bypass capacit",
+      "chunk_id": "3de1977c208be94c",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "Applying an RC filter to the V+ pin of the TMP102 device can further reduce any noise that the TMP102 device can propa",
+      "chunk_id": "5f16192454c831f8",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "The device is optimized for operation at 3.3-V supply but can measure temperature accurately in the full supply range.",
+      "chunk_id": "21eb47ef253f87ac",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "CAN",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_6_V",
+      "evidence": "device operates with power supply in the range of 1.4 to 3.6 V. The device is optimized for operation at 3.3-V supply b",
+      "chunk_id": "21eb47ef253f87ac",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "s capacitor is 0.01 μF. Additional decoupling capacitance can be added to compensate for noisy or high-impedance power",
+      "chunk_id": "193dc53424263b90",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "I2C",
+      "evidence": "wing: - Texas Instruments, TMPx75 Temperature Sensor With I2C and SMBus Interface in Industry Standard LM75 Form Factor",
+      "chunk_id": "eb5292500a338c10",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "This integrated circuit can be damaged by ESD. Texas Instruments recommends that all",
+      "chunk_id": "bb11a6ca65051a7f",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_85MHZ",
+      "evidence": "nt current when serial bus active, SCL, 1 = frequency = 2.85MHz in Electrical table....................................",
+      "chunk_id": "946b66959a2be77d",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_85_MHZ",
+      "evidence": "5. Characteristics · Changed the frequency from 3.4 to 2.85 MHz in the POWER, 1 = SUPPLY section of the Electrical Char",
+      "chunk_id": "946b66959a2be77d",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_85_MHZ",
+      "evidence": "..................................................... 5 2.85 MHz in Electrical. Characteristics, 1 = . · Changed shutdow",
+      "chunk_id": "d4653c58bab405f0",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "4V",
+      "evidence": "F (September 2018) to Revision G, 1 = (November 2018) Page 4V...........................................................",
+      "chunk_id": "ad221124d8cdeda6",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_6V",
+      "evidence": "...........4. · Changed input voltage maximum value from: 3.6V to: · Changed output voltage maximum value from: 3.6V to:",
+      "chunk_id": "ad221124d8cdeda6",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    },
+    {
+      "subject_id": "TMP102_TEMP_SENSOR",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "6. Solder mask tolerances between and around signal pads can vary based on board fabrication site. 7. Land pattern des",
+      "chunk_id": "75dc1fe8d3b850ad",
+      "doc_id": "tmp102_temp_sensor_datasheet"
+    }
+  ]
+}

@@ -1,0 +1,4517 @@
+{
+  "doc_id": "esp32_s3_datasheet",
+  "entities": [
+    {
+      "entity_id": "ESP32_S3",
+      "name": "esp32_s3",
+      "entity_type": "Component",
+      "description": "Primary hardware component documented in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "2_4_GHZ",
+      "name": "2.4 GHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 2.4 GHz."
+    },
+    {
+      "entity_id": "1_8_V",
+      "name": "1.8 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1.8 V."
+    },
+    {
+      "entity_id": "3_3_V",
+      "name": "3.3 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 3.3 V."
+    },
+    {
+      "entity_id": "20_MHZ",
+      "name": "20 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 20 MHz."
+    },
+    {
+      "entity_id": "40_MHZ",
+      "name": "40 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 40 MHz."
+    },
+    {
+      "entity_id": "DMA",
+      "name": "DMA",
+      "entity_type": "Peripheral",
+      "description": "Peripheral DMA referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "SPI",
+      "name": "SPI",
+      "entity_type": "Peripheral",
+      "description": "Peripheral SPI referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "240_MHZ",
+      "name": "240 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 240 MHz."
+    },
+    {
+      "entity_id": "384_KB",
+      "name": "384 KB",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 384 KB."
+    },
+    {
+      "entity_id": "512_KB",
+      "name": "512 KB",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 512 KB."
+    },
+    {
+      "entity_id": "16_KB",
+      "name": "16 KB",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 16 KB."
+    },
+    {
+      "entity_id": "UART",
+      "name": "UART",
+      "entity_type": "Peripheral",
+      "description": "Peripheral UART referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "I2C",
+      "name": "I2C",
+      "entity_type": "Peripheral",
+      "description": "Peripheral I2C referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "CAN",
+      "name": "CAN",
+      "entity_type": "Peripheral",
+      "description": "Peripheral CAN referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "USB",
+      "name": "USB",
+      "entity_type": "Peripheral",
+      "description": "Peripheral USB referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "JTAG",
+      "name": "JTAG",
+      "entity_type": "Peripheral",
+      "description": "Peripheral JTAG referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "PWM",
+      "name": "PWM",
+      "entity_type": "Peripheral",
+      "description": "Peripheral PWM referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "ADC",
+      "name": "ADC",
+      "entity_type": "Peripheral",
+      "description": "Peripheral ADC referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "8_MB",
+      "name": "8 MB",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 8 MB."
+    },
+    {
+      "entity_id": "2_MB",
+      "name": "2 MB",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 2 MB."
+    },
+    {
+      "entity_id": "16_MB",
+      "name": "16 MB",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 16 MB."
+    },
+    {
+      "entity_id": "4_MB",
+      "name": "4 MB",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 4 MB."
+    },
+    {
+      "entity_id": "80_MHZ",
+      "name": "80 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 80 MHz."
+    },
+    {
+      "entity_id": "120_MHZ",
+      "name": "120 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 120 MHz."
+    },
+    {
+      "entity_id": "GPIO0",
+      "name": "GPIO0",
+      "entity_type": "Pin",
+      "description": "Pin GPIO0 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO1",
+      "name": "GPIO1",
+      "entity_type": "Pin",
+      "description": "Pin GPIO1 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO2",
+      "name": "GPIO2",
+      "entity_type": "Pin",
+      "description": "Pin GPIO2 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO3",
+      "name": "GPIO3",
+      "entity_type": "Pin",
+      "description": "Pin GPIO3 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO4",
+      "name": "GPIO4",
+      "entity_type": "Pin",
+      "description": "Pin GPIO4 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO5",
+      "name": "GPIO5",
+      "entity_type": "Pin",
+      "description": "Pin GPIO5 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO6",
+      "name": "GPIO6",
+      "entity_type": "Pin",
+      "description": "Pin GPIO6 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO7",
+      "name": "GPIO7",
+      "entity_type": "Pin",
+      "description": "Pin GPIO7 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO8",
+      "name": "GPIO8",
+      "entity_type": "Pin",
+      "description": "Pin GPIO8 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO9",
+      "name": "GPIO9",
+      "entity_type": "Pin",
+      "description": "Pin GPIO9 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO10",
+      "name": "GPIO10",
+      "entity_type": "Pin",
+      "description": "Pin GPIO10 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO11",
+      "name": "GPIO11",
+      "entity_type": "Pin",
+      "description": "Pin GPIO11 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO12",
+      "name": "GPIO12",
+      "entity_type": "Pin",
+      "description": "Pin GPIO12 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO13",
+      "name": "GPIO13",
+      "entity_type": "Pin",
+      "description": "Pin GPIO13 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO14",
+      "name": "GPIO14",
+      "entity_type": "Pin",
+      "description": "Pin GPIO14 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO17",
+      "name": "GPIO17",
+      "entity_type": "Pin",
+      "description": "Pin GPIO17 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO18",
+      "name": "GPIO18",
+      "entity_type": "Pin",
+      "description": "Pin GPIO18 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO19",
+      "name": "GPIO19",
+      "entity_type": "Pin",
+      "description": "Pin GPIO19 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO20",
+      "name": "GPIO20",
+      "entity_type": "Pin",
+      "description": "Pin GPIO20 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO21",
+      "name": "GPIO21",
+      "entity_type": "Pin",
+      "description": "Pin GPIO21 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO33",
+      "name": "GPIO33",
+      "entity_type": "Pin",
+      "description": "Pin GPIO33 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO34",
+      "name": "GPIO34",
+      "entity_type": "Pin",
+      "description": "Pin GPIO34 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO35",
+      "name": "GPIO35",
+      "entity_type": "Pin",
+      "description": "Pin GPIO35 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO36",
+      "name": "GPIO36",
+      "entity_type": "Pin",
+      "description": "Pin GPIO36 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO37",
+      "name": "GPIO37",
+      "entity_type": "Pin",
+      "description": "Pin GPIO37 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO38",
+      "name": "GPIO38",
+      "entity_type": "Pin",
+      "description": "Pin GPIO38 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO45",
+      "name": "GPIO45",
+      "entity_type": "Pin",
+      "description": "Pin GPIO45 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO46",
+      "name": "GPIO46",
+      "entity_type": "Pin",
+      "description": "Pin GPIO46 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO47",
+      "name": "GPIO47",
+      "entity_type": "Pin",
+      "description": "Pin GPIO47 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO48",
+      "name": "GPIO48",
+      "entity_type": "Pin",
+      "description": "Pin GPIO48 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "10_MA",
+      "name": "10 mA",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 10 mA."
+    },
+    {
+      "entity_id": "40_MA",
+      "name": "40 mA",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 40 mA."
+    },
+    {
+      "entity_id": "20_MA",
+      "name": "20 mA",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 20 mA."
+    },
+    {
+      "entity_id": "UART0",
+      "name": "UART0",
+      "entity_type": "Peripheral",
+      "description": "Peripheral UART0 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "SPI0",
+      "name": "SPI0",
+      "entity_type": "Peripheral",
+      "description": "Peripheral SPI0 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "SPI_2",
+      "name": "SPI2",
+      "entity_type": "Peripheral",
+      "description": "Peripheral SPI2 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO15",
+      "name": "GPIO15",
+      "entity_type": "Pin",
+      "description": "Pin GPIO15 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO16",
+      "name": "GPIO16",
+      "entity_type": "Pin",
+      "description": "Pin GPIO16 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO26",
+      "name": "GPIO26",
+      "entity_type": "Pin",
+      "description": "Pin GPIO26 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO27",
+      "name": "GPIO27",
+      "entity_type": "Pin",
+      "description": "Pin GPIO27 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO28",
+      "name": "GPIO28",
+      "entity_type": "Pin",
+      "description": "Pin GPIO28 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO29",
+      "name": "GPIO29",
+      "entity_type": "Pin",
+      "description": "Pin GPIO29 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO30",
+      "name": "GPIO30",
+      "entity_type": "Pin",
+      "description": "Pin GPIO30 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO31",
+      "name": "GPIO31",
+      "entity_type": "Pin",
+      "description": "Pin GPIO31 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO32",
+      "name": "GPIO32",
+      "entity_type": "Pin",
+      "description": "Pin GPIO32 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO39",
+      "name": "GPIO39",
+      "entity_type": "Pin",
+      "description": "Pin GPIO39 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO40",
+      "name": "GPIO40",
+      "entity_type": "Pin",
+      "description": "Pin GPIO40 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO41",
+      "name": "GPIO41",
+      "entity_type": "Pin",
+      "description": "Pin GPIO41 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO42",
+      "name": "GPIO42",
+      "entity_type": "Pin",
+      "description": "Pin GPIO42 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO43",
+      "name": "GPIO43",
+      "entity_type": "Pin",
+      "description": "Pin GPIO43 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "GPIO44",
+      "name": "GPIO44",
+      "entity_type": "Pin",
+      "description": "Pin GPIO44 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "I2C0",
+      "name": "I2C0",
+      "entity_type": "Peripheral",
+      "description": "Peripheral I2C0 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "ADC1",
+      "name": "ADC1",
+      "entity_type": "Peripheral",
+      "description": "Peripheral ADC1 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "UART2",
+      "name": "UART2",
+      "entity_type": "Peripheral",
+      "description": "Peripheral UART2 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "UART1",
+      "name": "UART1",
+      "entity_type": "Peripheral",
+      "description": "Peripheral UART1 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "1_1_V",
+      "name": "1.1 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1.1 V."
+    },
+    {
+      "entity_id": "1_8V",
+      "name": "1.8V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1.8V."
+    },
+    {
+      "entity_id": "SPI_3",
+      "name": "SPI3",
+      "entity_type": "Peripheral",
+      "description": "Peripheral SPI3 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "8_KB",
+      "name": "8 KB",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 8 KB."
+    },
+    {
+      "entity_id": "32_MB",
+      "name": "32 MB",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 32 MB."
+    },
+    {
+      "entity_id": "64_KB",
+      "name": "64 KB",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 64 KB."
+    },
+    {
+      "entity_id": "32_KB",
+      "name": "32 KB",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 32 KB."
+    },
+    {
+      "entity_id": "17_5_MHZ",
+      "name": "17.5 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 17.5 MHz."
+    },
+    {
+      "entity_id": "16_MHZ",
+      "name": "16 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 16 MHz."
+    },
+    {
+      "entity_id": "SPI1",
+      "name": "SPI1",
+      "entity_type": "Peripheral",
+      "description": "Peripheral SPI1 referenced in esp32_s3_datasheet."
+    },
+    {
+      "entity_id": "60_MHZ",
+      "name": "60 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 60 MHz."
+    },
+    {
+      "entity_id": "500_MA",
+      "name": "500 mA",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 500 mA."
+    },
+    {
+      "entity_id": "2_64_V",
+      "name": "2.64 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 2.64 V."
+    },
+    {
+      "entity_id": "0_495_V",
+      "name": "0.495 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 0.495 V."
+    },
+    {
+      "entity_id": "4_KB",
+      "name": "4 KB",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 4 KB."
+    },
+    {
+      "entity_id": "2000_V",
+      "name": "2000 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 2000 V."
+    },
+    {
+      "entity_id": "1000_V",
+      "name": "1000 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1000 V."
+    },
+    {
+      "entity_id": "200_MA",
+      "name": "200 mA",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 200 mA."
+    },
+    {
+      "entity_id": "500_V",
+      "name": "500 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 500 V."
+    },
+    {
+      "entity_id": "250_V",
+      "name": "250 V",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 250 V."
+    },
+    {
+      "entity_id": "2484_MHZ",
+      "name": "2484 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 2484 MHz."
+    },
+    {
+      "entity_id": "2_MHZ",
+      "name": "2 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 2 MHz."
+    },
+    {
+      "entity_id": "3_MHZ",
+      "name": "3 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 3 MHz."
+    },
+    {
+      "entity_id": "1_MHZ",
+      "name": "1 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 1 MHz."
+    },
+    {
+      "entity_id": "30_MHZ",
+      "name": "30 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 30 MHz."
+    },
+    {
+      "entity_id": "2000_MHZ",
+      "name": "2000 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 2000 MHz."
+    },
+    {
+      "entity_id": "2003_MHZ",
+      "name": "2003 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 2003 MHz."
+    },
+    {
+      "entity_id": "2399_MHZ",
+      "name": "2399 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 2399 MHz."
+    },
+    {
+      "entity_id": "2997_MHZ",
+      "name": "2997 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 2997 MHz."
+    },
+    {
+      "entity_id": "3000_MHZ",
+      "name": "3000 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 3000 MHz."
+    },
+    {
+      "entity_id": "12_75_GHZ",
+      "name": "12.75 GHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 12.75 GHz."
+    },
+    {
+      "entity_id": "4_MHZ",
+      "name": "4 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 4 MHz."
+    },
+    {
+      "entity_id": "6_MHZ",
+      "name": "6 MHz",
+      "entity_type": "ElectricalSpec",
+      "description": "Electrical specification 6 MHz."
+    }
+  ],
+  "triples": [
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_4_GHZ",
+      "evidence": "Xtensa ® 32-bit LX7 dual-core microprocessor 2.4 GHz Wi-Fi (IEEE 802.11b/g/n) and Bluetooth ® 5 (LE) Optiona",
+      "chunk_id": "e7e622ba7a34b799",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_8_V",
+      "evidence": "Wi-Fi (IEEE 802.11b/g/n) and Bluetooth ® 5 (LE) Optional 1.8 V or 3.3 V flash and PSRAM in the chip's package 45 GPIOs",
+      "chunk_id": "e7e622ba7a34b799",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "EE 802.11b/g/n) and Bluetooth ® 5 (LE) Optional 1.8 V or 3.3 V flash and PSRAM in the chip's package 45 GPIOs QFN56 (7×",
+      "chunk_id": "e7e622ba7a34b799",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_4_GHZ",
+      "evidence": "-power MCU-based system on a chip (SoC) with integrated 2.4 GHz Wi-Fi and Bluetooth ® Low Energy (Bluetooth LE). It con",
+      "chunk_id": "896c7460f359b68c",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "20_MHZ",
+      "evidence": "- Complies with IEEE 802.11b/g/n - Supports 20 MHz and 40 MHz bandwidth in 2.4 GHz band - 1T1R mode with da",
+      "chunk_id": "693f24af62eb682c",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "40_MHZ",
+      "evidence": "- Complies with IEEE 802.11b/g/n - Supports 20 MHz and 40 MHz bandwidth in 2.4 GHz band - 1T1R mode with data rate up",
+      "chunk_id": "693f24af62eb682c",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_4_GHZ",
+      "evidence": "E 802.11b/g/n - Supports 20 MHz and 40 MHz bandwidth in 2.4 GHz band - 1T1R mode with data rate up to 150 Mbps - Wi-Fi",
+      "chunk_id": "693f24af62eb682c",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "DMA",
+      "evidence": "- ULP-RISC-V coprocessor - ULP-FSM coprocessor - General DMA controller, with 5 transmit channels and 5 receive channe",
+      "chunk_id": "1606db656cc27bb5",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "6-bit eFuse memory, up to 1792 bits for users - Supported SPI protocols: SPI, Dual SPI, Quad SPI, Octal SPI, QPI and OP",
+      "chunk_id": "1606db656cc27bb5",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "240_MHZ",
+      "evidence": "ual-core 32-bit LX7 microprocessor - Clock speed: up to 240 MHz - CoreMark ® score: - Two cores at 240 MHz: 1329.92 Cor",
+      "chunk_id": "1606db656cc27bb5",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "DMA",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "384_KB",
+      "evidence": "ansmit channels and 5 receive channels - L1 cache - ROM: 384 KB - SRAM: 512 KB - SRAM in RTC: 16 KB - 4096-bit eFuse mem",
+      "chunk_id": "1606db656cc27bb5",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "512_KB",
+      "evidence": "and 5 receive channels - L1 cache - ROM: 384 KB - SRAM: 512 KB - SRAM in RTC: 16 KB - 4096-bit eFuse memory, up to 1792",
+      "chunk_id": "1606db656cc27bb5",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "16_KB",
+      "evidence": "s - L1 cache - ROM: 384 KB - SRAM: 512 KB - SRAM in RTC: 16 KB - 4096-bit eFuse memory, up to 1792 bits for users - Sup",
+      "chunk_id": "1606db656cc27bb5",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART",
+      "evidence": "d PSRAM are integrated - Connectivity interfaces: - Three UART interfaces - Two I2C interfaces - Two I2S interfaces - LC",
+      "chunk_id": "afc53dbe546fffe7",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "I2C",
+      "evidence": "- Connectivity interfaces: - Three UART interfaces - Two I2C interfaces - Two I2S interfaces - LCD interface - 8-bit ~",
+      "chunk_id": "afc53dbe546fffe7",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "LCD interface - 8-bit ~ 16-bit DVP camera interface - Two SPI ports for communication with flash and RAM - Two general-",
+      "chunk_id": "afc53dbe546fffe7",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "I ports - TWAI ® controller, compatible with ISO 11898-1 (CAN Specification 2.0) - Full-speed USB OTG - USB Serial/JTAG",
+      "chunk_id": "afc53dbe546fffe7",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "ble with ISO 11898-1 (CAN Specification 2.0) - Full-speed USB OTG - USB Serial/JTAG controller - SD/MMC host controller",
+      "chunk_id": "afc53dbe546fffe7",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "(CAN Specification 2.0) - Full-speed USB OTG - USB Serial/JTAG controller - SD/MMC host controller with 2 slots - LED PW",
+      "chunk_id": "afc53dbe546fffe7",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "PWM",
+      "evidence": "AG controller - SD/MMC host controller with 2 slots - LED PWM controller, up to 8 channels - Two Motor Control PWM (MCP",
+      "chunk_id": "afc53dbe546fffe7",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "ow-power IoT Data Loggers - Cameras for Video Streaming - USB Devices - Speech Recognition - Image Recognition - Wi-Fi",
+      "chunk_id": "957a955cc826914a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "es Printing Control. 3.3, 2 = 34. 3.4, Product Overview = JTAG Signal Source Control. 3.4, 2 = 34. 4, Product Overview =",
+      "chunk_id": "8bd877fbbab99878",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART",
+      "evidence": "face. 4.2.1 Connectivity Interface, 2 = 51. , 1 = 4.2.1.1 UART Controller. , 2 = 51. , 1 = 4.2.1.2 I2C Interface. , 2 =",
+      "chunk_id": "1d02344b9e9b09aa",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "I2C",
+      "evidence": "1. , 1 = 4.2.1.1 UART Controller. , 2 = 51. , 1 = 4.2.1.2 I2C Interface. , 2 = 51. , 1 = 4.2.1.3 I2S Interface. , 2 = 5",
+      "chunk_id": "1d02344b9e9b09aa",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "ler. , 2 = 52. , 1 = 4.2.1.5 Serial Peripheral Interface (SPI). , 2 = 53. , 1 = 4.2.1.6 Two-Wire Automotive Interface (",
+      "chunk_id": "1d02344b9e9b09aa",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "e Automotive Interface (TWAI ® ). , 2 = 54. , 1 = 4.2.1.7 USB 2.0 OTG Full-Speed Interface. , 2 = 55. , 1 = 4.2.1.8 USB",
+      "chunk_id": "1d02344b9e9b09aa",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "Full-Speed Interface. , 2 = 55. , 1 = 4.2.1.8 USB Serial/JTAG Controller. , 2 = 56. , 1 = 4.2.1.9 SD/MMC Host Controlle",
+      "chunk_id": "1d02344b9e9b09aa",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "PWM",
+      "evidence": "C Host Controller. , 2 = 56. , 1 = 4.2.1.10 Motor Control PWM (MCPWM). , 2 = 57. , 1 = 4.2.1.11 Remote Control Peripher",
+      "chunk_id": "1d02344b9e9b09aa",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "PCNT). , 2 = . 4.2.2 Analog Signal Processing 4.2.2.1 SAR ADC, 1 = 4.2.2 Analog Signal Processing 4.2.2.1 SAR ADC. 4.2.",
+      "chunk_id": "1d02344b9e9b09aa",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_4_GHZ",
+      "evidence": "adio. , 2 = 4.3.1 Radio. , 3 = 61. , 1 = 4.3.1.1. , 2 = 2.4 GHz Receiver. , 3 = 61. , 1 = 4.3.1.2. , 2 = 2.4 GHz Transm",
+      "chunk_id": "476f9eff8715625f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "5 °C). 5.4 DC Characteristics (3.3 V, 25 °C), 3 = 65. 5.5 ADC Characteristics 5.6 Current Consumption, 1 = 5.5 ADC Char",
+      "chunk_id": "afb6672e8191e430",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "Output Characteristics, 3 = 65. 5.4 DC Characteristics (3.3 V, 25 °C), 1 = 5.4 DC Characteristics (3.3 V, 25 °C). 5.4",
+      "chunk_id": "afb6672e8191e430",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ADC",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "racteristics (3.3 V, 25 °C), 1 = 5.4 DC Characteristics (3.3 V, 25 °C). 5.4 DC Characteristics (3.3 V, 25 °C), 2 = 5.4",
+      "chunk_id": "afb6672e8191e430",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": ". 3-4, 1 = VDD_SPI Voltage Control. 3-4, 2 = 34. 3-5, 1 = JTAG Signal Source Control. 3-5, 2 = 35. 4-1, 1 = Components a",
+      "chunk_id": "5829570446f14366",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "aracteristics. 5-3, 2 = 65. 5-4, 1 = DC Characteristics (3.3 V, 25",
+      "chunk_id": "5829570446f14366",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "| - | °C). 5-4, 2 = 65. 5-5, 1 = ADC Characteristics. 5-5, 2 = 66. 5-6, 1 = ADC Calibration Re",
+      "chunk_id": "f542df50c5c9f770",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ADC",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_4_GHZ",
+      "evidence": "s. 5-6, 2 = 66. 5-7, 1 = Current Consumption for Wi-Fi (2.4 GHz) in Active Mode. 5-7, 2 = 66. 5-8, 1 = Current Consumpt",
+      "chunk_id": "f542df50c5c9f770",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "= v0.1/v0.2. ESP32-S3FN8, In-Package Flash 2 = 8 MB (Quad SPI) 5. ESP32-S3FN8, In-Package PSRAM = -. ESP32-S3FN8, Ambie",
+      "chunk_id": "767e45f5156d1cac",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "nt Temp. 3 = -40 ∼ 105 °C. ESP32-S3, VDD_SPI Voltage 4 = 3.3 V/1.8 V. ESP32-S3, Chip Revision = v0.1/v0.2. ESP32-S3FN8,",
+      "chunk_id": "767e45f5156d1cac",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_8_V",
+      "evidence": "p. 3 = -40 ∼ 105 °C. ESP32-S3, VDD_SPI Voltage 4 = 3.3 V/1.8 V. ESP32-S3, Chip Revision = v0.1/v0.2. ESP32-S3FN8, In-Pa",
+      "chunk_id": "767e45f5156d1cac",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "8_MB",
+      "evidence": "p Revision = v0.1/v0.2. ESP32-S3FN8, In-Package Flash 2 = 8 MB (Quad SPI) 5. ESP32-S3FN8, In-Package PSRAM = -. ESP32-S3",
+      "chunk_id": "767e45f5156d1cac",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_MB",
+      "evidence": ", In-Package Flash 2 = -. ESP32-S3RH2, In-Package PSRAM = 2 MB (Quad SPI). ESP32-S3RH2, Ambient Temp. 3 = -40 ∼ 105 °C.",
+      "chunk_id": "767e45f5156d1cac",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "16_MB",
+      "evidence": "In-Package Flash 2 = -. ESP32-S3R16V, In-Package PSRAM = 16 MB (Octal SPI). ESP32-S3R16V, Ambient Temp. 3 = -40 ∼ 65 °C",
+      "chunk_id": "767e45f5156d1cac",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "on = v0.2. ESP32-S3FH4R2, In-Package Flash 2 = 4 MB (Quad SPI). ESP32-S3FH4R2, In-Package PSRAM = 2 MB (Quad SPI). ESP3",
+      "chunk_id": "37954f0f1e0cb76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_8_V",
+      "evidence": "| - | VDD_SPI Voltage 4 = 1.8 V. ESP32-S3R16V, Chip Revision = v0.2. ESP32-S3FH4R2, In-P",
+      "chunk_id": "37954f0f1e0cb76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "4_MB",
+      "evidence": "Chip Revision = v0.2. ESP32-S3FH4R2, In-Package Flash 2 = 4 MB (Quad SPI). ESP32-S3FH4R2, In-Package PSRAM = 2 MB (Quad",
+      "chunk_id": "37954f0f1e0cb76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_MB",
+      "evidence": "sh 2 = 4 MB (Quad SPI). ESP32-S3FH4R2, In-Package PSRAM = 2 MB (Quad SPI). ESP32-S3FH4R2, Ambient Temp. 3 = -40 ∼ 85 °C.",
+      "chunk_id": "37954f0f1e0cb76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "emp. 3 = -40 ∼ 85 °C. ESP32-S3FH4R2, VDD_SPI Voltage 4 = 3.3 V. ESP32-S3FH4R2, Chip Revision = v0.1/v0.2. ESP32-S3R8V (",
+      "chunk_id": "37954f0f1e0cb76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "8_MB",
+      "evidence": "ackage Flash 2 = -. ESP32-S3R8V (EOL), In-Package PSRAM = 8 MB (Octal SPI). ESP32-S3R8V (EOL), Ambient Temp. 3 = -40 ∼ 6",
+      "chunk_id": "37954f0f1e0cb76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "see also Section 4.1.2.1 Internal Memory. By default, the SPI flash on the chip operates at a maximum clock frequency o",
+      "chunk_id": "1a25e5f6950cbbb9",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ECC function is enabled, the maximum ambient temperature can be improved to 85 °C, while the usable size of PSRAM will",
+      "chunk_id": "1a25e5f6950cbbb9",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "80_MHZ",
+      "evidence": "ash on the chip operates at a maximum clock frequency of 80 MHz and does not support the auto suspend feature. If you ha",
+      "chunk_id": "1a25e5f6950cbbb9",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "120_MHZ",
+      "evidence": "ave a requirement for a higher flash clock frequency of 120 MHz or if you need the flash auto suspend feature, please c",
+      "chunk_id": "1a25e5f6950cbbb9",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "to certain on-chip peripherals. During run-time, the user can configure which peripheral from a predefined set to conne",
+      "chunk_id": "9fd9e39e732a705f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO0",
+      "evidence": "MUX = . 4, Pin Function Sets 1.Analog = . 5, Pin Name = GPIO0. 5, Pin Type = IO. 5, Pin Providing Power 2-5 = VDD3P3_R",
+      "chunk_id": "4157b379ca08b77e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO1",
+      "evidence": "IO MUX. 5, Pin Function Sets 1.Analog = . 6, Pin Name = GPIO1. 6, Pin Type = IO. 6, Pin Providing Power 2-5 = VDD3P3_R",
+      "chunk_id": "4157b379ca08b77e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO2",
+      "evidence": "X. 6, Pin Function Sets 1.Analog = Analog. 7, Pin Name = GPIO2. 7, Pin Type = IO. 7, Pin Providing Power 2-5 = VDD3P3_R",
+      "chunk_id": "015452f69350c40a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO3",
+      "evidence": "X. 7, Pin Function Sets 1.Analog = Analog. 8, Pin Name = GPIO3. 8, Pin Type = IO. 8, Pin Providing Power 2-5 = VDD3P3_R",
+      "chunk_id": "015452f69350c40a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO4",
+      "evidence": "X. 8, Pin Function Sets 1.Analog = Analog. 9, Pin Name = GPIO4. 9, Pin Type = IO. 9, Pin Providing Power 2-5 = VDD3P3_R",
+      "chunk_id": "015452f69350c40a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO5",
+      "evidence": ". 9, Pin Function Sets 1.Analog = Analog. 10, Pin Name = GPIO5. 10, Pin Type = IO. 10, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "015452f69350c40a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO6",
+      "evidence": "10, Pin Function Sets 1.Analog = Analog. 11, Pin Name = GPIO6. 11, Pin Type = IO. 11, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "015452f69350c40a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO7",
+      "evidence": "11, Pin Function Sets 1.Analog = Analog. 12, Pin Name = GPIO7. 12, Pin Type = IO. 12, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "43b76c2c0ff3239e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO8",
+      "evidence": "12, Pin Function Sets 1.Analog = Analog. 13, Pin Name = GPIO8. 13, Pin Type = IO. 13, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "43b76c2c0ff3239e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO9",
+      "evidence": "13, Pin Function Sets 1.Analog = Analog. 14, Pin Name = GPIO9. 14, Pin Type = IO. 14, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "43b76c2c0ff3239e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO10",
+      "evidence": "14, Pin Function Sets 1.Analog = Analog. 15, Pin Name = GPIO10. 15, Pin Type = IO. 15, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "43b76c2c0ff3239e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO11",
+      "evidence": "15, Pin Function Sets 1.Analog = Analog. 16, Pin Name = GPIO11. 16, Pin Type = IO. 16, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "43b76c2c0ff3239e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO12",
+      "evidence": "16, Pin Function Sets 1.Analog = Analog. 17, Pin Name = GPIO12. 17, Pin Type = IO. 17, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "83a8cd522c851173",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO13",
+      "evidence": "17, Pin Function Sets 1.Analog = Analog. 18, Pin Name = GPIO13. 18, Pin Type = IO. 18, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "83a8cd522c851173",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO14",
+      "evidence": "| - | | 19, Pin Name = GPIO14. 19, Pin Type = IO. 19, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "c6152a2c158ebd21",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO17",
+      "evidence": "ction Sets 1 RTC IO MUX Analog. = Analog. 23, Pin Name = GPIO17. 23, Pin Type = IO. 23, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "c6152a2c158ebd21",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO18",
+      "evidence": "ction Sets 1 RTC IO MUX Analog. = Analog. 24, Pin Name = GPIO18. 24, Pin Type = IO. 24, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "63c0905d08db37fe",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO19",
+      "evidence": "ction Sets 1 RTC IO MUX Analog. = Analog. 25, Pin Name = GPIO19. 25, Pin Type = IO. 25, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "63c0905d08db37fe",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO20",
+      "evidence": "ction Sets 1 RTC IO MUX Analog. = Analog. 26, Pin Name = GPIO20. 26, Pin Type = IO. 26, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "63c0905d08db37fe",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO21",
+      "evidence": "ction Sets 1 RTC IO MUX Analog. = Analog. 27, Pin Name = GPIO21. 27, Pin Type = IO. 27, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "63c0905d08db37fe",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO33",
+      "evidence": "in Function Sets 1 RTC IO MUX Analog. = . 38, Pin Name = GPIO33. 38, Pin Type = IO. 38, Pin Providing Power 2-5 = VDD_SP",
+      "chunk_id": "e3fe91b16aba08fd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO34",
+      "evidence": "in Function Sets 1 RTC IO MUX Analog. = . 39, Pin Name = GPIO34. 39, Pin Type = IO. 39, Pin Providing Power 2-5 = VDD_SP",
+      "chunk_id": "e3fe91b16aba08fd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO35",
+      "evidence": "in Function Sets 1 RTC IO MUX Analog. = . 40, Pin Name = GPIO35. 40, Pin Type = IO. 40, Pin Providing Power 2-5 = VDD_SP",
+      "chunk_id": "e3fe91b16aba08fd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO36",
+      "evidence": "in Function Sets 1 RTC IO MUX Analog. = . 41, Pin Name = GPIO36. 41, Pin Type = IO. 41, Pin Providing Power 2-5 = VDD_SP",
+      "chunk_id": "e3fe91b16aba08fd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO37",
+      "evidence": "in Function Sets 1 RTC IO MUX Analog. = . 42, Pin Name = GPIO37. 42, Pin Type = IO. 42, Pin Providing Power 2-5 = VDD_SP",
+      "chunk_id": "5b2a8971f4dde996",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO38",
+      "evidence": "in Function Sets 1 RTC IO MUX Analog. = . 43, Pin Name = GPIO38. 43, Pin Type = IO. 43, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "5b2a8971f4dde996",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO45",
+      "evidence": "in Function Sets 1 RTC IO MUX Analog. = . 51, Pin Name = GPIO45. 51, Pin",
+      "chunk_id": "0f8b835cb8288261",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO46",
+      "evidence": "in Function Sets 1 RTC IO MUX Analog. = . 52, Pin Name = GPIO46. 52, Pin Type = IO. 52, Pin Providing Power 2-5 = VDD3P3",
+      "chunk_id": "10fc257de8f93354",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "echnical Reference Manual > Chapter eFuse Controller) and can be configured via the - IO_MUX_PAD_POWER_CTRL bit (see ES",
+      "chunk_id": "26d4f3c96a12d76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO47",
+      "evidence": "8 V, the working voltage for pins SPICLK_N and SPICLK_P (GPIO47 and GPIO48) would also be 1.8 V, which is different from",
+      "chunk_id": "26d4f3c96a12d76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO48",
+      "evidence": "rking voltage for pins SPICLK_N and SPICLK_P (GPIO47 and GPIO48) would also be 1.8 V, which is different from other GPIO",
+      "chunk_id": "26d4f3c96a12d76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO17",
+      "evidence": "e default drive strengths for each pin are as follows: - GPIO17 and GPIO18: 10 mA - GPIO19 and GPIO20: 40 mA 6. Column P",
+      "chunk_id": "26d4f3c96a12d76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO18",
+      "evidence": "rive strengths for each pin are as follows: - GPIO17 and GPIO18: 10 mA - GPIO19 and GPIO20: 40 mA 6. Column Pin Settings",
+      "chunk_id": "26d4f3c96a12d76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO19",
+      "evidence": "or each pin are as follows: - GPIO17 and GPIO18: 10 mA - GPIO19 and GPIO20: 40 mA 6. Column Pin Settings shows predefine",
+      "chunk_id": "26d4f3c96a12d76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO20",
+      "evidence": "are as follows: - GPIO17 and GPIO18: 10 mA - GPIO19 and GPIO20: 40 mA 6. Column Pin Settings shows predefined settings",
+      "chunk_id": "26d4f3c96a12d76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "WPD - internal weak pull-down resistor enabled - USB_PU - USB pull-up resistor enabled - By default, the USB function i",
+      "chunk_id": "26d4f3c96a12d76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "ESP32-S3 Technical Reference Manual > Chapter USB Serial/JTAG Controller). - When the USB function is disabled, USB pin",
+      "chunk_id": "26d4f3c96a12d76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "GPIO47",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_8_V",
+      "evidence": "SP32-S3R16V chip, as the VDD_SPI voltage has been set to 1.8 V, the working voltage for pins SPICLK_N and SPICLK_P (GPI",
+      "chunk_id": "26d4f3c96a12d76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "GPIO48",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_8_V",
+      "evidence": "SPICLK_N and SPICLK_P (GPIO47 and GPIO48) would also be 1.8 V, which is different from other GPIOs. 5. The default dri",
+      "chunk_id": "26d4f3c96a12d76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "GPIO18",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "10_MA",
+      "evidence": "engths for each pin are as follows: - GPIO17 and GPIO18: 10 mA - GPIO19 and GPIO20: 40 mA 6. Column Pin Settings shows",
+      "chunk_id": "26d4f3c96a12d76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "GPIO20",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "40_MA",
+      "evidence": "follows: - GPIO17 and GPIO18: 10 mA - GPIO19 and GPIO20: 40 mA 6. Column Pin Settings shows predefined settings at rese",
+      "chunk_id": "26d4f3c96a12d76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "20_MA",
+      "evidence": "y default (configurable by IO_MUX_FUN_ - All other pins: 20 mA WPU/WPD). For details, see ESP32-S3 Technical Reference",
+      "chunk_id": "26d4f3c96a12d76e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO1",
+      "evidence": "| - | | Table 2-2. Power-Up Glitches on Pins | | GPIO1, Glitch 1 = Low-level glitch. GPIO1, Typical Time Period",
+      "chunk_id": "f57b927531db96fc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO2",
+      "evidence": "Low-level glitch. GPIO1, Typical Time Period (µs) = 60. GPIO2, Glitch 1 = Low-level glitch. GPIO2, Typical Time Period",
+      "chunk_id": "f57b927531db96fc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO3",
+      "evidence": "Low-level glitch. GPIO2, Typical Time Period (µs) = 60. GPIO3, Glitch 1 = Low-level glitch. GPIO3, Typical Time Period",
+      "chunk_id": "f57b927531db96fc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO4",
+      "evidence": "Low-level glitch. GPIO3, Typical Time Period (µs) = 60. GPIO4, Glitch 1 = Low-level glitch. GPIO4, Typical Time Period",
+      "chunk_id": "f57b927531db96fc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO5",
+      "evidence": "Low-level glitch. GPIO4, Typical Time Period (µs) = 60. GPIO5, Glitch 1 = Low-level glitch. GPIO5, Typical Time Period",
+      "chunk_id": "f57b927531db96fc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO6",
+      "evidence": "Low-level glitch. GPIO5, Typical Time Period (µs) = 60. GPIO6, Glitch 1 = Low-level glitch. GPIO6, Typical Time Period",
+      "chunk_id": "f57b927531db96fc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO7",
+      "evidence": "Low-level glitch. GPIO6, Typical Time Period (µs) = 60. GPIO7, Glitch 1 = Low-level glitch. GPIO7, Typical Time Period",
+      "chunk_id": "f57b927531db96fc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO8",
+      "evidence": "Low-level glitch. GPIO7, Typical Time Period (µs) = 60. GPIO8, Glitch 1 = Low-level glitch. GPIO8, Typical Time Period",
+      "chunk_id": "f57b927531db96fc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO9",
+      "evidence": "Low-level glitch. GPIO8, Typical Time Period (µs) = 60. GPIO9, Glitch 1 = Low-level glitch. GPIO9, Typical Time Period",
+      "chunk_id": "f57b927531db96fc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO10",
+      "evidence": "Low-level glitch. GPIO9, Typical Time Period (µs) = 60. GPIO10, Glitch 1 = Low-level glitch. GPIO10, Typical Time Perio",
+      "chunk_id": "f57b927531db96fc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO11",
+      "evidence": "Low-level glitch. GPIO10, Typical Time Period (µs) = 60. GPIO11, Glitch 1 = Low-level glitch. GPIO11, Typical Time Perio",
+      "chunk_id": "f57b927531db96fc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO12",
+      "evidence": "Low-level glitch. GPIO11, Typical Time Period (µs) = 60. GPIO12, Glitch 1 = Low-level glitch. GPIO12, Typical Time Perio",
+      "chunk_id": "f57b927531db96fc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO13",
+      "evidence": "Low-level glitch. GPIO12, Typical Time Period (µs) = 60. GPIO13, Glitch 1 = Low-level glitch. GPIO13, Typical Time Perio",
+      "chunk_id": "f57b927531db96fc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO14",
+      "evidence": "Low-level glitch. GPIO13, Typical Time Period (µs) = 60. GPIO14, Glitch 1 = Low-level glitch. GPIO14, Typical Time Perio",
+      "chunk_id": "f57b927531db96fc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO17",
+      "evidence": "| - | Typical Time Period (µs) = 60. GPIO17, Glitch 1 = Low-level glitch. GPIO17, Typical Time Perio",
+      "chunk_id": "aa8b43882f589205",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO19",
+      "evidence": "nt'd on next page Table 2-2 - cont'd from previous page GPIO19, Glitch 1 = Low-level glitch. GPIO19, Typical Time Perio",
+      "chunk_id": "aa8b43882f589205",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO18",
+      "evidence": "1 = Low-level glitch. GPIO19, Typical Time Period (µs) = GPIO18 60. GPIO19, Glitch 1 = High-level glitch. GPIO19, Typica",
+      "chunk_id": "aa8b43882f589205",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO20",
+      "evidence": "= High-level glitch 2. , Typical Time Period (µs) = 60. GPIO20, Glitch 1 = Pull-down glitch. GPIO20, Typical Time Perio",
+      "chunk_id": "aa8b43882f589205",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "GPIO19",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "me period. Please refer to Table 5-4 DC Characteristics (3.3 V, 25 °C) for detailed parameters about low/high-level and",
+      "chunk_id": "aa8b43882f589205",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ted to a single input/output pin. Each IO pin of ESP32-S3 can be connected to one of the five signals (IO MUX functions",
+      "chunk_id": "b4bc0cb866894733",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO0",
+      "evidence": "sets of signals: - Some are routed via the GPIO Matrix (GPIO0, GPIO1, etc.), which incorporates internal signal routin",
+      "chunk_id": "b4bc0cb866894733",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO1",
+      "evidence": "f signals: - Some are routed via the GPIO Matrix (GPIO0, GPIO1, etc.), which incorporates internal signal routing circu",
+      "chunk_id": "b4bc0cb866894733",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART0",
+      "evidence": "from certain peripherals (U0TXD, MTCK, etc.), including UART0/1, JTAG, SPI0/1, and SPI2 - see Table 2-3 Peripheral Sig",
+      "chunk_id": "b4bc0cb866894733",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "rtain peripherals (U0TXD, MTCK, etc.), including UART0/1, JTAG, SPI0/1, and SPI2 - see Table 2-3 Peripheral Signals Rout",
+      "chunk_id": "b4bc0cb866894733",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI0",
+      "evidence": "peripherals (U0TXD, MTCK, etc.), including UART0/1, JTAG, SPI0/1, and SPI2 - see Table 2-3 Peripheral Signals Routed via",
+      "chunk_id": "b4bc0cb866894733",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI_2",
+      "evidence": "(U0TXD, MTCK, etc.), including UART0/1, JTAG, SPI0/1, and SPI2 - see Table 2-3 Peripheral Signals Routed via IO MUX.",
+      "chunk_id": "b4bc0cb866894733",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART0",
+      "evidence": "nd Clear to send. U…TXD U…RXD U…RTS U…CTS, Description = UART0/1 interface. MTCK MTDO MTDI, Signal = Test clock Test Da",
+      "chunk_id": "76c8bab0647ac638",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "Out Test Data In Test Mode. MTCK MTDO MTDI, Description = JTAG interface for debugging. MTMS SPIQ SPID SPIHD, Signal = S",
+      "chunk_id": "76c8bab0647ac638",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI0",
+      "evidence": "Write protect Clock. MTMS SPIQ SPID SPIHD, Description = SPI0/1 interface (powered by VDD_SPI) for connection to in-pac",
+      "chunk_id": "76c8bab0647ac638",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "nnection to in-package or off-package flash/PSRAM via the SPI bus. It supports 1-, 2-, 4-line SPI modes. See also Secti",
+      "chunk_id": "76c8bab0647ac638",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI0",
+      "evidence": "UBSPICS… SUBSPICLK_N_DIFF SUBSPICLK_P_DIFF, Description = SPI0/1 interface (powered by VDD3P3_RTC or VDD3V3_CPU) for con",
+      "chunk_id": "dd562fc56f8052f6",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "lash/PSRAM via the SUBSPI bus. It supports 1-, 2-, 4-line SPI modes Differential clock negative/positive for the SUBSPI",
+      "chunk_id": "dd562fc56f8052f6",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI_2",
+      "evidence": "SPIQ, Signal = Master in, slave out. FSPIQ, Description = SPI2 interface for fast SPI connection. It supports 1-, 2-, 4-",
+      "chunk_id": "dd562fc56f8052f6",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO0",
+      "evidence": "| - | | Table 2-4. IO MUX Functions | | 5, GPIO 2 = GPIO0. 5, IO MUX Function 1, 2, 3.F0 = GPIO0. 5, IO MUX Functi",
+      "chunk_id": "e77aef0fa454062c",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO1",
+      "evidence": "3.F4 = . 5, IO MUX Function 1, 2, 3.Type = . 6, GPIO 2 = GPIO1. 6, IO MUX Function 1, 2, 3.F0 = GPIO1. 6, IO MUX Functi",
+      "chunk_id": "e77aef0fa454062c",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO2",
+      "evidence": "3.F4 = . 6, IO MUX Function 1, 2, 3.Type = . 7, GPIO 2 = GPIO2. 7, IO MUX Function 1, 2, 3.F0 = GPIO2. 7, IO MUX Functi",
+      "chunk_id": "e77aef0fa454062c",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO3",
+      "evidence": "| - | IO MUX Function 1, 2, 3.Type = . 8, GPIO 2 = GPIO3. 8, IO MUX Function 1, 2, 3.F0 = GPIO3. 8, IO MUX Functi",
+      "chunk_id": "0ec43175761dccdf",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO4",
+      "evidence": "3.F4 = . 8, IO MUX Function 1, 2, 3.Type = . 9, GPIO 2 = GPIO4. 9, IO MUX Function 1, 2, 3.F0 = GPIO4. 9, IO MUX Functi",
+      "chunk_id": "0ec43175761dccdf",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO5",
+      "evidence": ".F4 = . 9, IO MUX Function 1, 2, 3.Type = . 10, GPIO 2 = GPIO5. 10, IO MUX Function 1, 2, 3.F0 = GPIO5. 10, IO MUX Func",
+      "chunk_id": "0ec43175761dccdf",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO6",
+      "evidence": "| - | 10, IO MUX Function 1, 2, 3.Type = . 11, GPIO 2 = GPIO6. 11, IO MUX Function 1, 2, 3.F0 = GPIO6. 11, IO MUX Func",
+      "chunk_id": "22776b76a23ec047",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO7",
+      "evidence": "F4 = . 11, IO MUX Function 1, 2, 3.Type = . 12, GPIO 2 = GPIO7. 12, IO MUX Function 1, 2, 3.F0 = GPIO7. 12, IO MUX Func",
+      "chunk_id": "22776b76a23ec047",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO8",
+      "evidence": "F4 = . 12, IO MUX Function 1, 2, 3.Type = . 13, GPIO 2 = GPIO8. 13, IO MUX Function 1, 2, 3.F0 = GPIO8. 13, IO MUX Func",
+      "chunk_id": "22776b76a23ec047",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO9",
+      "evidence": "F4 = . 13, IO MUX Function 1, 2, 3.Type = . 14, GPIO 2 = GPIO9. 14, IO MUX Function 1, 2, 3.F0 = GPIO9. 14, IO MUX Func",
+      "chunk_id": "a1536404c8977cc2",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO10",
+      "evidence": "14, IO MUX Function 1, 2, 3.Type = I1/O/T. 15, GPIO 2 = GPIO10. 15, IO MUX Function 1, 2, 3.F0 = GPIO10. 15, IO MUX Fun",
+      "chunk_id": "a1536404c8977cc2",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO11",
+      "evidence": "15, IO MUX Function 1, 2, 3.Type = I1/O/T. 16, GPIO 2 = GPIO11. 16, IO MUX Function 1, 2, 3.F0 = GPIO11. 16, IO MUX Fun",
+      "chunk_id": "a1536404c8977cc2",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO12",
+      "evidence": "16, IO MUX Function 1, 2, 3.Type = I1/O/T. 17, GPIO 2 = GPIO12. 17, IO MUX Function 1, 2, 3.F0 = GPIO12. 17, IO MUX Fun",
+      "chunk_id": "7e0d3b688b90bf94",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO13",
+      "evidence": "17, IO MUX Function 1, 2, 3.Type = I1/O/T. 18, GPIO 2 = GPIO13. 18, IO MUX Function 1, 2, 3.F0 = GPIO13. 18, IO MUX Fun",
+      "chunk_id": "7e0d3b688b90bf94",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO14",
+      "evidence": "18, IO MUX Function 1, 2, 3.Type = I1/O/T. 19, GPIO 2 = GPIO14. 19, IO",
+      "chunk_id": "7e0d3b688b90bf94",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO14",
+      "evidence": "| - | MUX Function 1, 2, 3.F0 = GPIO14. 19, IO MUX Function 1, 2, 3.Type 3 = I/O/T. 19, IO MUX",
+      "chunk_id": "7584c7530e2e67de",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO15",
+      "evidence": "19, IO MUX Function 1, 2, 3.Type = I1/O/T. 21, GPIO 2 = GPIO15. 21, IO MUX Function 1, 2, 3.F0 = GPIO15. 21, IO MUX Fun",
+      "chunk_id": "7584c7530e2e67de",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO16",
+      "evidence": "F4 = . 21, IO MUX Function 1, 2, 3.Type = . 22, GPIO 2 = GPIO16. 22, IO MUX Function 1, 2, 3.F0 = GPIO16. 22, IO MUX Fun",
+      "chunk_id": "7584c7530e2e67de",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO17",
+      "evidence": "F4 = . 22, IO MUX Function 1, 2, 3.Type = . 23, GPIO 2 = GPIO17. 23, IO MUX Function 1, 2, 3.F0 = GPIO17. 23, IO MUX Fun",
+      "chunk_id": "bc72d6f263a4f224",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO18",
+      "evidence": "F4 = . 23, IO MUX Function 1, 2, 3.Type = . 24, GPIO 2 = GPIO18. 24, IO MUX Function 1, 2, 3.F0 = GPIO18. 24, IO MUX Fun",
+      "chunk_id": "bc72d6f263a4f224",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO19",
+      "evidence": "F4 = . 24, IO MUX Function 1, 2, 3.Type = . 25, GPIO 2 = GPIO19. 25, IO MUX Function 1, 2, 3.F0 = GPIO19. 25, IO MUX Fun",
+      "chunk_id": "bc72d6f263a4f224",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO20",
+      "evidence": "F4 = . 25, IO MUX Function 1, 2, 3.Type = . 26, GPIO 2 = GPIO20. 26, IO MUX Function 1, 2, 3.F0 = GPIO20. 26, IO MUX Fun",
+      "chunk_id": "e45394efa937f544",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO21",
+      "evidence": "F4 = . 26, IO MUX Function 1, 2, 3.Type = . 27, GPIO 2 = GPIO21. 27, IO MUX Function 1, 2, 3.F0 = GPIO21. 27, IO MUX Fun",
+      "chunk_id": "e45394efa937f544",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO26",
+      "evidence": "F4 = . 27, IO MUX Function 1, 2, 3.Type = . 28, GPIO 2 = GPIO26. 28, IO MUX Function 1, 2, 3.F0 = SPICS1. 28, IO MUX Fun",
+      "chunk_id": "e45394efa937f544",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO27",
+      "evidence": "F4 = . 28, IO MUX Function 1, 2, 3.Type = . 30, GPIO 2 = GPIO27. 30, IO MUX Function 1, 2, 3.F0 = SPIHD. 30, IO MUX Func",
+      "chunk_id": "97d9f6e611e5856d",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO28",
+      "evidence": "F4 = . 30, IO MUX Function 1, 2, 3.Type = . 31, GPIO 2 = GPIO28. 31, IO MUX Function 1, 2, 3.F0 = SPIWP. 31, IO MUX Func",
+      "chunk_id": "97d9f6e611e5856d",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO29",
+      "evidence": "F4 = . 31, IO MUX Function 1, 2, 3.Type = . 32, GPIO 2 = GPIO29. 32, IO MUX Function 1, 2, 3.F0 = SPICS0. 32, IO MUX Fun",
+      "chunk_id": "97d9f6e611e5856d",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO30",
+      "evidence": "F4 = . 32, IO MUX Function 1, 2, 3.Type = . 33, GPIO 2 = GPIO30. 33, IO MUX Function 1, 2, 3.F0 = . 33, IO MUX Function",
+      "chunk_id": "6e249f9cc6b0bb7a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO29",
+      "evidence": "tion 1, 2, 3.Type 3 = . 33, IO MUX Function 1, 2, 3.F1 = GPIO29. 33, IO MUX Function 1, 2, 3.Type F2 = . 33, IO MUX Func",
+      "chunk_id": "6e249f9cc6b0bb7a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO31",
+      "evidence": "F4 = . 33, IO MUX Function 1, 2, 3.Type = . 34, GPIO 2 = GPIO31. 34, IO MUX Function 1, 2, 3.F0 = SPICLK SPIQ. 34, IO MU",
+      "chunk_id": "6e249f9cc6b0bb7a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO32",
+      "evidence": "| - | | 35, GPIO 2 = GPIO32. 35, IO MUX Function 1, 2, 3.F0 = SPID. 35, IO MUX Funct",
+      "chunk_id": "ed20697e587c9890",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO48",
+      "evidence": "F4 = . 35, IO MUX Function 1, 2, 3.Type = . 36, GPIO 2 = GPIO48. 36, IO MUX Function 1, 2, 3.F0 = SPICLK_N_DIFF. 36, IO",
+      "chunk_id": "ed20697e587c9890",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO47",
+      "evidence": "F4 = . 36, IO MUX Function 1, 2, 3.Type = . 37, GPIO 2 = GPIO47. 37, IO MUX Function 1, 2, 3.F0 = SPICLK_P_DIFF. 37, IO",
+      "chunk_id": "ed20697e587c9890",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO33",
+      "evidence": "F4 = . 37, IO MUX Function 1, 2, 3.Type = . 38, GPIO 2 = GPIO33. 38, IO MUX Function 1, 2, 3.F0 = GPIO33. 38, IO MUX Fun",
+      "chunk_id": "77ce5d2b471e68d0",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO34",
+      "evidence": "38, IO MUX Function 1, 2, 3.Type = I1/O/T. 39, GPIO 2 = GPIO34. 39, IO MUX Function 1, 2, 3.F0 = GPIO34. 39, IO MUX Fun",
+      "chunk_id": "77ce5d2b471e68d0",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO35",
+      "evidence": "39, IO MUX Function 1, 2, 3.Type = I1/O/T. 40, GPIO 2 = GPIO35. 40, IO MUX",
+      "chunk_id": "77ce5d2b471e68d0",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO35",
+      "evidence": "| - | Function 1, 2, 3.F0 = GPIO35. 40, IO MUX Function 1, 2, 3.Type 3 = I/O/T. 40, IO MUX",
+      "chunk_id": "bd84ef906bf89ee9",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO36",
+      "evidence": "40, IO MUX Function 1, 2, 3.Type = I1/O/T. 41, GPIO 2 = GPIO36. 41, IO MUX Function 1, 2, 3.F0 = GPIO36. 41, IO MUX Fun",
+      "chunk_id": "bd84ef906bf89ee9",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO37",
+      "evidence": "41, IO MUX Function 1, 2, 3.Type = I1/O/T. 42, GPIO 2 = GPIO37. 42, IO MUX Function 1, 2, 3.F0 = GPIO37. 42, IO MUX Fun",
+      "chunk_id": "bd84ef906bf89ee9",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO38",
+      "evidence": "42, IO MUX Function 1, 2, 3.Type = I0/O/T. 43, GPIO 2 = GPIO38. 43, IO MUX Function 1, 2, 3.F0 = GPIO38. 43, IO MUX Fun",
+      "chunk_id": "03a49bb2bd8d5b86",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO39",
+      "evidence": "F4 = . 43, IO MUX Function 1, 2, 3.Type = . 44, GPIO 2 = GPIO39. 44, IO MUX Function 1, 2, 3.F0 = MTCK. 44, IO MUX Funct",
+      "chunk_id": "03a49bb2bd8d5b86",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO40",
+      "evidence": "| - | = GPIO40. 45, IO MUX Function 1, 2, 3.F0 = MTDO. 45, IO MUX Funct",
+      "chunk_id": "83709438a401bc9e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO41",
+      "evidence": "F4 = . 45, IO MUX Function 1, 2, 3.Type = . 47, GPIO 2 = GPIO41. 47, IO MUX Function 1, 2, 3.F0 = MTDI. 47, IO MUX Funct",
+      "chunk_id": "83709438a401bc9e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO42",
+      "evidence": "F4 = . 47, IO MUX Function 1, 2, 3.Type = . 48, GPIO 2 = GPIO42. 48, IO MUX Function 1, 2, 3.F0 = MTMS. 48, IO MUX Funct",
+      "chunk_id": "83709438a401bc9e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO43",
+      "evidence": "F4 = . 48, IO MUX Function 1, 2, 3.Type = . 49, GPIO 2 = GPIO43. 49, IO MUX Function 1, 2, 3.F0 = U0TXD. 49, IO MUX Func",
+      "chunk_id": "ab94f1c2bce393ea",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO44",
+      "evidence": "F4 = . 49, IO MUX Function 1, 2, 3.Type = . 50, GPIO 2 = GPIO44. 50, IO MUX Function 1, 2, 3.F0 = U0RXD. 50, IO MUX Func",
+      "chunk_id": "ab94f1c2bce393ea",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO45",
+      "evidence": "F4 = . 50, IO MUX Function 1, 2, 3.Type = . 51, GPIO 2 = GPIO45. 51, IO MUX Function 1, 2, 3.F0 = GPIO45. 51, IO MUX Fun",
+      "chunk_id": "ab94f1c2bce393ea",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO46",
+      "evidence": "F4 = . 51, IO MUX Function 1, 2, 3.Type = . 52, GPIO 2 = GPIO46. 52, IO MUX Function 1, 2, 3.F0 = GPIO46. 52, IO MUX Fun",
+      "chunk_id": "493cfaaa9f421f85",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "to the RTC system and powered by VDD3P3_RTC. RTC IO pins can be assigned to RTC functions. They can - Either work as R",
+      "chunk_id": "8e317f35fa01c2dc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "I2C0",
+      "evidence": "Serial data. sar_i2c_scl… sar_i2c_sda…, Description = RTC I2C0/1 interface Table 2-6 RTC Functions shows the RTC functio",
+      "chunk_id": "8e317f35fa01c2dc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "so have analog functions, for analog peripherals (such as ADC) in any power mode. Internal analog signals are routed to",
+      "chunk_id": "05956410f3e2fb6a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC1",
+      "evidence": "Description = Touch sensor interface. ADC…_CH…, Signal = ADC1/2 channel … signal. ADC…_CH…, Description = ADC1/2 interf",
+      "chunk_id": "05956410f3e2fb6a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "_D+, Signal = Data - Data +. USB_D- USB_D+, Description = USB OTG and USB Serial/JTAG function Table 2-8 Analog Functio",
+      "chunk_id": "05956410f3e2fb6a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "ta +. USB_D- USB_D+, Description = USB OTG and USB Serial/JTAG function Table 2-8 Analog Functions shows the analog func",
+      "chunk_id": "05956410f3e2fb6a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "O pin functions. However, the IO pins are multiplexed and can be configured for different purposes based on the require",
+      "chunk_id": "810e663444816135",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "pin functions. - USB_D+/- - by default, connected to the USB Serial/JTAG Controller. To function as GPIOs, these pins",
+      "chunk_id": "810e663444816135",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "ons. - USB_D+/- - by default, connected to the USB Serial/JTAG Controller. To function as GPIOs, these pins need to be r",
+      "chunk_id": "810e663444816135",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART0",
+      "evidence": "tead. See also Section 3.4 JTAG Signal Source Control. - UART0 interface - often used for debugging. See Table 2-4 IO M",
+      "chunk_id": "810e663444816135",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "d for debugging. See Table 2-4 IO MUX Functions. - 8-line SPI interface - no restrictions, unless the chip is connected",
+      "chunk_id": "810e663444816135",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "Table 2-9 Peripheral Pin Assignment highlights which pins can be assigned to each peripheral interface according to the",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART2",
+      "evidence": "ipheral interface does not have priority 1 pins, such as UART2, it can be assigned to any GPIO pins from priority 2 to",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO0",
+      "evidence": "in Section 2.3.4 Restrictions for GPIOs and RTC_GPIOs: * GPIO0, GPIO3, GPIO45, GPIO46 : Strapping pins. * GPIO19, GPIO2",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO3",
+      "evidence": "ion 2.3.4 Restrictions for GPIOs and RTC_GPIOs: * GPIO0, GPIO3, GPIO45, GPIO46 : Strapping pins. * GPIO19, GPIO20 : USB",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO45",
+      "evidence": ".4 Restrictions for GPIOs and RTC_GPIOs: * GPIO0, GPIO3, GPIO45, GPIO46 : Strapping pins. * GPIO19, GPIO20 : USB Serial/",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO46",
+      "evidence": "ictions for GPIOs and RTC_GPIOs: * GPIO0, GPIO3, GPIO45, GPIO46 : Strapping pins. * GPIO19, GPIO20 : USB Serial/JTAG int",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO19",
+      "evidence": "PIOs: * GPIO0, GPIO3, GPIO45, GPIO46 : Strapping pins. * GPIO19, GPIO20 : USB Serial/JTAG interface. * GPIO39, GPIO40, G",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO20",
+      "evidence": "GPIO0, GPIO3, GPIO45, GPIO46 : Strapping pins. * GPIO19, GPIO20 : USB Serial/JTAG interface. * GPIO39, GPIO40, GPIO41, G",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "PIO3, GPIO45, GPIO46 : Strapping pins. * GPIO19, GPIO20 : USB Serial/JTAG interface. * GPIO39, GPIO40, GPIO41, GPIO42 :",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "5, GPIO46 : Strapping pins. * GPIO19, GPIO20 : USB Serial/JTAG interface. * GPIO39, GPIO40, GPIO41, GPIO42 : JTAG interf",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO39",
+      "evidence": "ng pins. * GPIO19, GPIO20 : USB Serial/JTAG interface. * GPIO39, GPIO40, GPIO41, GPIO42 : JTAG interface. * GPIO43, GPIO",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO40",
+      "evidence": "* GPIO19, GPIO20 : USB Serial/JTAG interface. * GPIO39, GPIO40, GPIO41, GPIO42 : JTAG interface. * GPIO43, GPIO44 : UAR",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO41",
+      "evidence": "9, GPIO20 : USB Serial/JTAG interface. * GPIO39, GPIO40, GPIO41, GPIO42 : JTAG interface. * GPIO43, GPIO44 : UART0 inter",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO42",
+      "evidence": "0 : USB Serial/JTAG interface. * GPIO39, GPIO40, GPIO41, GPIO42 : JTAG interface. * GPIO43, GPIO44 : UART0 interface. *",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO43",
+      "evidence": "ce. * GPIO39, GPIO40, GPIO41, GPIO42 : JTAG interface. * GPIO43, GPIO44 : UART0 interface. * GPIO33, GPIO34, GPIO35, GPI",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO44",
+      "evidence": "IO39, GPIO40, GPIO41, GPIO42 : JTAG interface. * GPIO43, GPIO44 : UART0 interface. * GPIO33, GPIO34, GPIO35, GPIO36, GPI",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART0",
+      "evidence": "O40, GPIO41, GPIO42 : JTAG interface. * GPIO43, GPIO44 : UART0 interface. * GPIO33, GPIO34, GPIO35, GPIO36, GPIO37 : Th",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO33",
+      "evidence": ": JTAG interface. * GPIO43, GPIO44 : UART0 interface. * GPIO33, GPIO34, GPIO35, GPIO36, GPIO37 : The higher 4 bits data",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO34",
+      "evidence": "interface. * GPIO43, GPIO44 : UART0 interface. * GPIO33, GPIO34, GPIO35, GPIO36, GPIO37 : The higher 4 bits data line in",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO35",
+      "evidence": "e. * GPIO43, GPIO44 : UART0 interface. * GPIO33, GPIO34, GPIO35, GPIO36, GPIO37 : The higher 4 bits data line interface",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO36",
+      "evidence": "O43, GPIO44 : UART0 interface. * GPIO33, GPIO34, GPIO35, GPIO36, GPIO37 : The higher 4 bits data line interface and DQS",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO37",
+      "evidence": "O44 : UART0 interface. * GPIO33, GPIO34, GPIO35, GPIO36, GPIO37 : The higher 4 bits data line interface and DQS interfac",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI0",
+      "evidence": "gher 4 bits data line interface and DQS interface for the SPI0/1 interface in 8-line SPI mode, and can be GPIO pins if t",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "face and DQS interface for the SPI0/1 interface in 8-line SPI mode, and can be GPIO pins if the chip is not connected t",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO26",
+      "evidence": "in Section 2.3.4 Restrictions for GPIOs and RTC_GPIOs: * GPIO26, GPIO27, GPIO28, GPIO29, GPIO30, GPIO31, GPIO32 : SPI0/1",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO27",
+      "evidence": "on 2.3.4 Restrictions for GPIOs and RTC_GPIOs: * GPIO26, GPIO27, GPIO28, GPIO29, GPIO30, GPIO31, GPIO32 : SPI0/1 interfa",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO28",
+      "evidence": "Restrictions for GPIOs and RTC_GPIOs: * GPIO26, GPIO27, GPIO28, GPIO29, GPIO30, GPIO31, GPIO32 : SPI0/1 interface conne",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO29",
+      "evidence": "tions for GPIOs and RTC_GPIOs: * GPIO26, GPIO27, GPIO28, GPIO29, GPIO30, GPIO31, GPIO32 : SPI0/1 interface connected to",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO30",
+      "evidence": "r GPIOs and RTC_GPIOs: * GPIO26, GPIO27, GPIO28, GPIO29, GPIO30, GPIO31, GPIO32 : SPI0/1 interface connected to the in-p",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO31",
+      "evidence": "and RTC_GPIOs: * GPIO26, GPIO27, GPIO28, GPIO29, GPIO30, GPIO31, GPIO32 : SPI0/1 interface connected to the in-package f",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO32",
+      "evidence": "GPIOs: * GPIO26, GPIO27, GPIO28, GPIO29, GPIO30, GPIO31, GPIO32 : SPI0/1 interface connected to the in-package flash and",
+      "chunk_id": "f8031992ea77ef0b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "C Functions. - For details about which peripheral signals can be assigned to GPIO pins, please refer to ESP32-S3 Techni",
+      "chunk_id": "4532919cf4abdbc9",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART0",
+      "evidence": "2 Signals of UART0, UART1, SPI0/1, and SPI2 interfaces can be mapped to any",
+      "chunk_id": "c0fbe02660ae91c8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART1",
+      "evidence": "2 Signals of UART0, UART1, SPI0/1, and SPI2 interfaces can be mapped to any GPIO p",
+      "chunk_id": "c0fbe02660ae91c8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI0",
+      "evidence": "2 Signals of UART0, UART1, SPI0/1, and SPI2 interfaces can be mapped to any GPIO pins thr",
+      "chunk_id": "c0fbe02660ae91c8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI_2",
+      "evidence": "2 Signals of UART0, UART1, SPI0/1, and SPI2 interfaces can be mapped to any GPIO pins through the GPI",
+      "chunk_id": "c0fbe02660ae91c8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "2 Signals of UART0, UART1, SPI0/1, and SPI2 interfaces can be mapped to any GPIO pins through the GPIO Matrix, regar",
+      "chunk_id": "c0fbe02660ae91c8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "ff-package flash/PSRAM. 29, Power Supply 1, 2.IO Pins 5 = SPI IO. 46, Pin Name = VDD3P3_CPU. 46, Direction = Input. 46,",
+      "chunk_id": "98505afb19604fbd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ower domain. Flash, Output = 1.8 V. Flash, Power Supply = Can be configured to power in-package flash/PSRAM or off-pack",
+      "chunk_id": "adaf577410f36d85",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_1_V",
+      "evidence": "ators. Table 2-12. Voltage Regulators Digital, Output = 1.1 V. Digital, Power Supply = Digital power domain. Low-power",
+      "chunk_id": "adaf577410f36d85",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "CAN",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_1_V",
+      "evidence": "Power Supply = Digital power domain. Low-power, Output = 1.1 V. Low-power, Power Supply = RTC power domain. Flash, Outp",
+      "chunk_id": "adaf577410f36d85",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "CAN",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_8_V",
+      "evidence": "-power, Power Supply = RTC power domain. Flash, Output = 1.8 V. Flash, Power Supply = Can be configured to power in-pac",
+      "chunk_id": "adaf577410f36d85",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "the pin mapping between the chip and flash/PSRAM for all SPI modes. For chip variants with in-package flash/PSRAM (see",
+      "chunk_id": "2ad865f3dc489b09",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "s allocated for communication with in-package flash/PSRAM can be identified depending on the SPI mode used. For off-pac",
+      "chunk_id": "2ad865f3dc489b09",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "nd Flash or PSRAM | | 28, Pin Name = SPICS1 2. 28, Single SPI.Flash = . 28, Single SPI.PSRAM = CE#. 28, Dual SPI.Flash",
+      "chunk_id": "332631775c9b1fcd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "| - | SPI.PSRAM = CLK. 33, Dual SPI.Flash = CLK. 33, Dual SPI.PSRAM",
+      "chunk_id": "7c9dfb596be9e85c",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO33",
+      "evidence": "ash = DQ0. 35, Octal SPI/OPI.PSRAM = DQ0. 38, Pin Name = GPIO33. 38, Single SPI.Flash = . 38, Single SPI.PSRAM = . 38, D",
+      "chunk_id": "7c9dfb596be9e85c",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO34",
+      "evidence": "ash = DQ4. 38, Octal SPI/OPI.PSRAM = DQ4. 39, Pin Name = GPIO34. 39, Single SPI.Flash = . 39, Single SPI.PSRAM = . 39, D",
+      "chunk_id": "7c9dfb596be9e85c",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "| - | SPI/QPI.PSRAM = . 39, Octal SPI/OPI.Flash = DQ5. 39, Octal SP",
+      "chunk_id": "6f2f4c70072211bd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO35",
+      "evidence": "ash = DQ5. 39, Octal SPI/OPI.PSRAM = DQ5. 40, Pin Name = GPIO35. 40, Single SPI.Flash = . 40, Single SPI.PSRAM = . 40, D",
+      "chunk_id": "6f2f4c70072211bd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO36",
+      "evidence": "ash = DQ6. 40, Octal SPI/OPI.PSRAM = DQ6. 41, Pin Name = GPIO36. 41, Single SPI.Flash = . 41, Single SPI.PSRAM = . 41, D",
+      "chunk_id": "6f2f4c70072211bd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO37",
+      "evidence": "ash = DQ7. 41, Octal SPI/OPI.PSRAM = DQ7. 42, Pin Name = GPIO37. 42, Single SPI.Flash = . 42, Single SPI.PSRAM = . 42, D",
+      "chunk_id": "6f2f4c70072211bd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO0",
+      "evidence": "ontroller interaction. - Chip boot mode - Strapping pin: GPIO0 and GPIO46 - VDD_SPI voltage - ROM message printing - JT",
+      "chunk_id": "fb15e008a38a82d8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO46",
+      "evidence": "interaction. - Chip boot mode - Strapping pin: GPIO0 and GPIO46 - VDD_SPI voltage - ROM message printing - JTAG signal s",
+      "chunk_id": "fb15e008a38a82d8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "IO0 and GPIO46 - VDD_SPI voltage - ROM message printing - JTAG signal source - Strapping pin: GPIO3 - eFuse parameter: E",
+      "chunk_id": "fb15e008a38a82d8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO3",
+      "evidence": "M message printing - JTAG signal source - Strapping pin: GPIO3 - eFuse parameter: EFUSE_DIS_PAD_JTAG, EFUSE_DIS_USB_JTA",
+      "chunk_id": "fb15e008a38a82d8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO45",
+      "evidence": "_DIS_USB_JTAG, and EFUSE_STRAP_JTAG_SEL - Strapping pin: GPIO45 - eFuse parameter: EFUSE_VDD_SPI_FORCE and EFUSE_VDD_SPI",
+      "chunk_id": "fb15e008a38a82d8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "eFuse is one-time programmable, once programmed to 1, it can never be reverted to 0. For how to program eFuse paramete",
+      "chunk_id": "fb15e008a38a82d8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO0",
+      "evidence": "GPIO0 and GPIO46 control the boot mode after the reset is rele",
+      "chunk_id": "fe3b520a6a985801",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO46",
+      "evidence": "GPIO0 and GPIO46 control the boot mode after the reset is released. See T",
+      "chunk_id": "fe3b520a6a985801",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "hip Boot Mode Control. Table 3-3. Chip Boot Mode Control SPI boot mode, GPIO0 = 1. SPI boot mode, GPIO46 = Any value.",
+      "chunk_id": "fe3b520a6a985801",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "load Boot mode supports the following download methods: - USB Download Boot: - USB-Serial-JTAG Download Boot - USB-OTG",
+      "chunk_id": "fe3b520a6a985801",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "owing download methods: - USB Download Boot: - USB-Serial-JTAG Download Boot - USB-OTG Download Boot - UART Download Boo",
+      "chunk_id": "fe3b520a6a985801",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART",
+      "evidence": "- USB-Serial-JTAG Download Boot - USB-OTG Download Boot - UART Download Boot In addition to SPI Boot and Joint Download",
+      "chunk_id": "fe3b520a6a985801",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ired VDD_SPI voltage for the chips of the ESP32-S3 Series can be found in Table 1-1 ESP32-S3 Series Comparison. The VDD",
+      "chunk_id": "f95344304ea22c53",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO45",
+      "evidence": "ulator The voltage is determined by EFUSE_VDD_SPI_FORCE, GPIO45, and EFUSE_VDD_SPI_TIEH. Table 3-4. VDD_SPI Voltage Cont",
+      "chunk_id": "f95344304ea22c53",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "CAN",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "ries Comparison. The VDD_SPI voltage can be: - (Default) 3.3 V supplied by VDD3P3_RTC via RSP I - 1.8V supplied by the",
+      "chunk_id": "f95344304ea22c53",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "CAN",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_8V",
+      "evidence": "be: - (Default) 3.3 V supplied by VDD3P3_RTC via RSP I - 1.8V supplied by the Flash Voltage Regulator The voltage is de",
+      "chunk_id": "f95344304ea22c53",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "GPIO45",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "VDD_SPI Voltage Control VDD3P3_RTC via RSP I, Voltage = 3.3 V. VDD3P3_RTC via RSP I, EFUSE_VDD_SPI_FORCE = 0. VDD3P3_R",
+      "chunk_id": "f95344304ea22c53",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "GPIO45",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_8_V",
+      "evidence": "USE_VDD_SPI_TIEH = 1. Flash Voltage Regulator, Voltage = 1.8 V. Flash Voltage Regulator, EFUSE_VDD_SPI_FORCE = 0. Flash",
+      "chunk_id": "f95344304ea22c53",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "During the boot process, the messages by the ROM code can be printed to: - (Default) UART0 and USB Serial/JTAG cont",
+      "chunk_id": "f622d916484e0e4d",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART0",
+      "evidence": "messages by the ROM code can be printed to: - (Default) UART0 and USB Serial/JTAG controller - USB Serial/JTAG control",
+      "chunk_id": "f622d916484e0e4d",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "by the ROM code can be printed to: - (Default) UART0 and USB Serial/JTAG controller - USB Serial/JTAG controller - UAR",
+      "chunk_id": "f622d916484e0e4d",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "code can be printed to: - (Default) UART0 and USB Serial/JTAG controller - USB Serial/JTAG controller - UART0 The ROM m",
+      "chunk_id": "f622d916484e0e4d",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART",
+      "evidence": "rial/JTAG controller - UART0 The ROM messages printing to UART or USB Serial/JTAG controller can be respectively disable",
+      "chunk_id": "f622d916484e0e4d",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO3",
+      "evidence": "The strapping pin GPIO3 can be used to control the source of JTAG signals during",
+      "chunk_id": "cd2b74de002a8c61",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "The strapping pin GPIO3 can be used to control the source of JTAG signals during the",
+      "chunk_id": "cd2b74de002a8c61",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "strapping pin GPIO3 can be used to control the source of JTAG signals during the early boot process. This pin does not",
+      "chunk_id": "cd2b74de002a8c61",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "Table 3-5. JTAG Signal Source Control USB Serieal/JTAG Controller, EFUSE",
+      "chunk_id": "cddacb5b62aafaa1",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "Table 3-5. JTAG Signal Source Control USB Serieal/JTAG Controller, EFUSE_DIS_PAD_JTAG = 0. USB Seri",
+      "chunk_id": "cddacb5b62aafaa1",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO3",
+      "evidence": ", EFUSE_STRAP_JTAG_SEL = 0. USB Serieal/JTAG Controller, GPIO3 = Ignored. USB Serieal/JTAG Controller, EFUSE_DIS_PAD_JT",
+      "chunk_id": "cddacb5b62aafaa1",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "function with TRAX compressor, up to 16 KB trace memory - JTAG for debugging For information about the Xtensa ® Instruct",
+      "chunk_id": "7c278aa2d5e1760a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "240_MHZ",
+      "evidence": "age pipeline that supports the clock frequency of up to 240 MHz - 16-bit/24-bit instruction set providing high code den",
+      "chunk_id": "7c278aa2d5e1760a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "JTAG",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "16_KB",
+      "evidence": "l registers - Trace function with TRAX compressor, up to 16 KB trace memory - JTAG for debugging For information about",
+      "chunk_id": "7c278aa2d5e1760a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "mplified, low-power replacement of CPU in sleep modes. It can be also used to supplement the functions of the CPU in no",
+      "chunk_id": "04f4b06252a67950",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "DMA",
+      "evidence": "ESP32-S3 has a general-purpose DMA controller (GDMA) with five independent channels for tran",
+      "chunk_id": "8b337e87f6493728",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ory-to-memory data transfer at a high speed. All channels can access internal and external RAM. The ten peripherals on",
+      "chunk_id": "8b337e87f6493728",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI_2",
+      "evidence": "RAM. The ten peripherals on ESP32-S3 with DMA feature are SPI2, SPI3, UHCI0, I2S0, I2S1, LCD/CAM, AES, SHA, ADC, and RMT",
+      "chunk_id": "8b337e87f6493728",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI_3",
+      "evidence": "he ten peripherals on ESP32-S3 with DMA feature are SPI2, SPI3, UHCI0, I2S0, I2S1, LCD/CAM, AES, SHA, ADC, and RMT. For",
+      "chunk_id": "8b337e87f6493728",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "ure are SPI2, SPI3, UHCI0, I2S0, I2S1, LCD/CAM, AES, SHA, ADC, and RMT. For details, see ESP32-S3 Technical Reference M",
+      "chunk_id": "8b337e87f6493728",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ction fetch by the main CPU (LX7 dual-core processor). It can retain data in Deep-sleep mode - RTC SLOW Memory: 8 KB SR",
+      "chunk_id": "607b130bfa68a5a1",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "384_KB",
+      "evidence": "- 384 KB ROM: for booting and core functions - 512 KB on-chip SRA",
+      "chunk_id": "607b130bfa68a5a1",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "512_KB",
+      "evidence": "- 384 KB ROM: for booting and core functions - 512 KB on-chip SRAM: for data and instructions, running at a co",
+      "chunk_id": "607b130bfa68a5a1",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "CAN",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "240_MHZ",
+      "evidence": "tructions, running at a configurable frequency of up to 240 MHz - RTC FAST memory: 8 KB SRAM that supports read/write/i",
+      "chunk_id": "607b130bfa68a5a1",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "CAN",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "8_KB",
+      "evidence": "onfigurable frequency of up to 240 MHz - RTC FAST memory: 8 KB SRAM that supports read/write/instruction fetch by the ma",
+      "chunk_id": "607b130bfa68a5a1",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "ESP32-S3 supports SPI, Dual SPI, Quad SPI, Octal SPI, QPI, and OPI interfaces t",
+      "chunk_id": "7aece6c8f6dae667",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ltiple external flash and RAM. The external flash and RAM can be mapped into the CPU instruction memory space and read-",
+      "chunk_id": "7aece6c8f6dae667",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "CAN",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "32_MB",
+      "evidence": "ort at a time up to: - External flash or RAM mapped into 32 MB instruction space as individual blocks of 64 KB - Extern",
+      "chunk_id": "7aece6c8f6dae667",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "CAN",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "64_KB",
+      "evidence": "ped into 32 MB instruction space as individual blocks of 64 KB - External RAM mapped into 32 MB data space as individua",
+      "chunk_id": "7aece6c8f6dae667",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "After ESP32-S3 is initialized, firmware can customize the mapping of external RAM or flash into the C",
+      "chunk_id": "3d64f9a6bb918c5b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "and a data cache shared by the two CPU cores. Each cache can be partitioned into multiple banks.",
+      "chunk_id": "05d83adb86dec5d8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "16_KB",
+      "evidence": "- Instruction cache: 16 KB (one bank) or 32 KB (two banks) Data cache: 32 KB (one b",
+      "chunk_id": "998267d022357121",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "32_KB",
+      "evidence": "- Instruction cache: 16 KB (one bank) or 32 KB (two banks) Data cache: 32 KB (one bank) or 64 KB (two b",
+      "chunk_id": "998267d022357121",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "64_KB",
+      "evidence": "nk) or 32 KB (two banks) Data cache: 32 KB (one bank) or 64 KB (two banks) - Instruction cache: four-way or eight-way s",
+      "chunk_id": "998267d022357121",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "and the GPIO pins - 175 digital peripheral input signals can be sourced from the input of any GPIO pins - The output o",
+      "chunk_id": "11817a775e08f684",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "g GPIO matrix - Supports some high-speed digital signals (SPI, JTAG, UART) bypassing GPIO matrix for better high-freque",
+      "chunk_id": "11817a775e08f684",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "O matrix - Supports some high-speed digital signals (SPI, JTAG, UART) bypassing GPIO matrix for better high-frequency di",
+      "chunk_id": "11817a775e08f684",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART",
+      "evidence": "ix - Supports some high-speed digital signals (SPI, JTAG, UART) bypassing GPIO matrix for better high-frequency digital",
+      "chunk_id": "11817a775e08f684",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ur reset levels: - CPU Reset: only resets CPUx core. CPUx can be CPU0 or CPU1 here. Once such reset is released, progra",
+      "chunk_id": "57c531df835428bf",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "y about 17.5 MHz, adjustable) - PLL clock The application can select the clock source from the three clocks above. The",
+      "chunk_id": "3c40e34977351879",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "CAN",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "17_5_MHZ",
+      "evidence": "al clock - Internal fast RC oscillator (typically about 17.5 MHz, adjustable) - PLL clock The application can select the",
+      "chunk_id": "3c40e34977351879",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "17_5_MHZ",
+      "evidence": "ded by 2 - Internal fast RC oscillator (typically about 17.5 MHz, adjustable) For details, see ESP32-S3 Technical Refere",
+      "chunk_id": "f291e95d80a66b55",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ESP32-S3 has an advanced Power Management Unit (PMU). It can be flexibly configured to power up different power domain",
+      "chunk_id": "44179e047ff70a6b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "is awaken from Deep-sleep or Light-sleep mode - Counters can be stalled if the CPU is stalled or in OCD mode For detai",
+      "chunk_id": "55f3f521b36931c7",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "16_MHZ",
+      "evidence": "- Counters with a clock frequency of 16 MHz - Three types of independent interrupts generated accord",
+      "chunk_id": "55f3f521b36931c7",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "es: - Each with a programmable timeout value - Each stage can be configured, enabled and disabled separately - Upon exp",
+      "chunk_id": "23a0927596853efb",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "ntly - Flash boot protection: If the boot process from an SPI flash does not complete within a predetermined period of",
+      "chunk_id": "23a0927596853efb",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "l memory, peripherals, external flash, and RAM). The host can access its slave only if it has the right permission. In",
+      "chunk_id": "743f68989b5e7679",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI1",
+      "evidence": "DMA - Manage access to external flash and RAM by: - MMU - SPI1 - GDMA - CPU through Cache - Manage access to peripherals",
+      "chunk_id": "194c34d9968f5b78",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "grate permission lock register - All permission registers can be locked with the permission lock register. Once locked,",
+      "chunk_id": "194c34d9968f5b78",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ESP32-S3 can divide the hardware and software resources into a Secure",
+      "chunk_id": "5ccea826cfe71011",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "DMA",
+      "evidence": "hing between secure and non-secure worlds - Control of 15 DMA peripherals switching between secure and non-secure world",
+      "chunk_id": "3c75607d5cd21b34",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ESP32-S3 system registers can be used to control the following peripheral blocks and co",
+      "chunk_id": "2a928a530ed23865",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "DMA",
+      "evidence": "A-512/256 - SHA-512/t - Two working modes - Typical SHA - DMA-SHA - interleaved function when working in Typical SHA wo",
+      "chunk_id": "dae64a10001f244e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "DMA",
+      "evidence": "orking mode - AES-128/AES-256 encryption and decryption - DMA-AES working mode - AES-128/AES-256 encryption and decrypt",
+      "chunk_id": "391b70b66d068d69",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "t to ensure only signed firmware (with RSA-PSS signature) can be booted.",
+      "chunk_id": "bcfc3f2490807671",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "(RSA_DS) (in downstream mode) - Re-enables soft-disabled JTAG (in downstream mode) For details, see ESP32-S3 Technical",
+      "chunk_id": "92a85a375641fed7",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART",
+      "evidence": "ESP32-S3 has three UART (Universal Asynchronous Receiver Transmitter) controllers",
+      "chunk_id": "540904a0c1d99486",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART0",
+      "evidence": "al Asynchronous Receiver Transmitter) controllers, i.e., UART0, UART1, and UART2, which support IrDA and asynchronous c",
+      "chunk_id": "540904a0c1d99486",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART1",
+      "evidence": "chronous Receiver Transmitter) controllers, i.e., UART0, UART1, and UART2, which support IrDA and asynchronous communic",
+      "chunk_id": "540904a0c1d99486",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART2",
+      "evidence": "ceiver Transmitter) controllers, i.e., UART0, UART1, and UART2, which support IrDA and asynchronous communication (RS23",
+      "chunk_id": "540904a0c1d99486",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "- Three clock sources that can be divided - Programmable baud rate - 1024 x 8-bit RAM sh",
+      "chunk_id": "6261099f0ddfc581",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART",
+      "evidence": "x 8-bit RAM shared by TX FIFOs and RX FIFOs of the three UART controllers - Full-duplex asynchronous communication - Au",
+      "chunk_id": "6261099f0ddfc581",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "I2C",
+      "evidence": "ESP32-S3 has two I2C bus interfaces which are used for I2C master mode or slav",
+      "chunk_id": "1e0b6feb1c5e5190",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "I2C",
+      "evidence": "a command abstraction layer to simplify the usage of the I2C peripheral. For details, see ESP32-S3 Technical Reference",
+      "chunk_id": "bfdf9dbdb5978568",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ESP32-S3 includes two standard I2S interfaces. They can operate in master mode or slave mode, in full-duplex mode",
+      "chunk_id": "868b446d662a6bf8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "DMA",
+      "evidence": "o 40 MHz, is supported. The I2S interface has a dedicated DMA controller. It supports TDM PCM, TDM MSB alignment, TDM L",
+      "chunk_id": "868b446d662a6bf8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "DMA",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "40_MHZ",
+      "evidence": "r output channel. BCK clock frequency, from 10 kHz up to 40 MHz, is supported. The I2S interface has a dedicated DMA con",
+      "chunk_id": "868b446d662a6bf8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "40_MHZ",
+      "evidence": "80, and MOTO6800 interfaces. These interfaces operate at 40 MHz or lower, and support conversion among RGB565, YUV422, Y",
+      "chunk_id": "a8868a7a40f5faa7",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "ESP32-S3 has the following SPI interfaces: - SPI0 used by ESP32-S3's GDMA controller and",
+      "chunk_id": "2f6fb2568a28f236",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI0",
+      "evidence": "ESP32-S3 has the following SPI interfaces: - SPI0 used by ESP32-S3's GDMA controller and cache to access in",
+      "chunk_id": "2f6fb2568a28f236",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI1",
+      "evidence": "d cache to access in-package or off-package flash/PSRAM - SPI1 used by the CPU to access in-package or off-package flash",
+      "chunk_id": "2f6fb2568a28f236",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI_2",
+      "evidence": "the CPU to access in-package or off-package flash/PSRAM - SPI2 is a general purpose SPI controller with access to a DMA",
+      "chunk_id": "2f6fb2568a28f236",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "DMA",
+      "evidence": "SPI2 is a general purpose SPI controller with access to a DMA channel allocated by the GDMA controller - SPI3 is a gene",
+      "chunk_id": "2f6fb2568a28f236",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI_3",
+      "evidence": "ccess to a DMA channel allocated by the GDMA controller - SPI3 is a general purpose SPI controller with access to a DMA",
+      "chunk_id": "2f6fb2568a28f236",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI0",
+      "evidence": "- SPI0 and SPI1: - Supports Single SPI, Dual SPI, Quad SPI, Octa",
+      "chunk_id": "8e7b9962d541e29f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI1",
+      "evidence": "- SPI0 and SPI1: - Supports Single SPI, Dual SPI, Quad SPI, Octal SPI, QP",
+      "chunk_id": "8e7b9962d541e29f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "- SPI0 and SPI1: - Supports Single SPI, Dual SPI, Quad SPI, Octal SPI, QPI, and OPI modes - 8-li",
+      "chunk_id": "8e7b9962d541e29f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI_2",
+      "evidence": "-line SPI SDR/DDR modes - Data transmission is in bytes - SPI2: - Supports operation as a master or slave - Connects to",
+      "chunk_id": "8e7b9962d541e29f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "DMA",
+      "evidence": "- Supports operation as a master or slave - Connects to a DMA channel allocated by the GDMA controller - Supports Singl",
+      "chunk_id": "8e7b9962d541e29f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "120_MHZ",
+      "evidence": "(DDR) - Configurable clock frequency with a maximum of 120 MHz for 8-line SPI SDR/DDR modes - Data transmission is in",
+      "chunk_id": "8e7b9962d541e29f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "80_MHZ",
+      "evidence": "ine full-duplex communication with clock frequency up to 80 MHz * Full-duplex 8-line SPI mode supports single data rate",
+      "chunk_id": "8e7b9962d541e29f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "40_MHZ",
+      "evidence": "gle data rate (up to 80 MHz) and double data rate (up to 40 MHz) * Provides six SPI_CS pins for connection with six inde",
+      "chunk_id": "8e7b9962d541e29f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "60_MHZ",
+      "evidence": "ine full-duplex communication with clock frequency up to 60 MHz * Supports 1-, 2-, 4-line half-duplex communication with",
+      "chunk_id": "8e7b9962d541e29f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI_3",
+      "evidence": "- SPI3: - Supports operation as a master or slave - Connects to",
+      "chunk_id": "1d44dd7d9c7223d8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "DMA",
+      "evidence": "- Supports operation as a master or slave - Connects to a DMA channel allocated by the GDMA controller - Supports Singl",
+      "chunk_id": "1d44dd7d9c7223d8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "hannel allocated by the GDMA controller - Supports Single SPI, Dual SPI, Quad SPI, and QPI modes - Configurable clock p",
+      "chunk_id": "1d44dd7d9c7223d8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "80_MHZ",
+      "evidence": "ine full-duplex communication with clock frequency up to 80 MHz * Supports 1-, 2-, 4-line half-duplex communication with",
+      "chunk_id": "1d44dd7d9c7223d8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "60_MHZ",
+      "evidence": "ine full-duplex communication with clock frequency up to 60 MHz * Supports 1-, 2-, 4-line half-duplex communication with",
+      "chunk_id": "1d44dd7d9c7223d8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "- Compatible with ISO 11898-1 protocol (CAN Specification 2.0) - Standard frame format (11-bit ID) an",
+      "chunk_id": "5a70a03e6df62ab9",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "ESP32-S3 features a full-speed USB OTG interface along with an integrated transceiver. The U",
+      "chunk_id": "1b8f4a1d76693a6f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "DMA",
+      "evidence": "sizing - Multiple modes of memory access - Scatter/Gather DMA mode - Buffer DMA mode - Slave mode - Can choose integrat",
+      "chunk_id": "2588605bccf99289",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "Scatter/Gather DMA mode - Buffer DMA mode - Slave mode - Can choose integrated transceiver or external transceiver - U",
+      "chunk_id": "2588605bccf99289",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "ernal transceiver - Utilizing integrated transceiver with USB Serial/JTAG by time-division multiplexing when only integ",
+      "chunk_id": "2588605bccf99289",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "ceiver - Utilizing integrated transceiver with USB Serial/JTAG by time-division multiplexing when only integrated transc",
+      "chunk_id": "2588605bccf99289",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "etails, see ESP32-S3 Technical Reference Manual > Chapter USB On-The-Go.",
+      "chunk_id": "c34b20efa5d84184",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "ESP32-S3 integrates a USB Serial/JTAG controller.",
+      "chunk_id": "32d857498a567fbe",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "ESP32-S3 integrates a USB Serial/JTAG controller.",
+      "chunk_id": "32d857498a567fbe",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "USB",
+      "evidence": "- USB Full-speed device. - Can be configured to either use inte",
+      "chunk_id": "7884e49d47ab02d7",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "- USB Full-speed device. - Can be configured to either use internal USB PHY of ESP32-S3",
+      "chunk_id": "7884e49d47ab02d7",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "JTAG",
+      "evidence": "(Communication Device Class - Abstract Control Model) and JTAG adapter functionality. - Two OUT Endpoints, three IN Endp",
+      "chunk_id": "7884e49d47ab02d7",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "80_MHZ",
+      "evidence": "version 4.41, eMMC version 4.5 and version 4.51) - Up to 80 MHz clock output - Three data bus modes: - 1-bit - 4-bit (su",
+      "chunk_id": "e0ed0f4cb8283eae",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_8_V",
+      "evidence": "two SD/SDIO/MMC 4.41 cards, and one SD card operating at 1.8 V in 4-bit mode) - 8-bit",
+      "chunk_id": "e0ed0f4cb8283eae",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "80_MHZ",
+      "evidence": "When working at 80 MHz, the clock phase adjustment is limited and only phase 0°",
+      "chunk_id": "a6dc05f33c8d9be9",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "- Can generate a digital waveform with configurable periods and",
+      "chunk_id": "c7762cf5824023f1",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "PWM",
+      "evidence": "ls, see ESP32-S3 Technical Reference Manual > Chapter LED PWM Controller.",
+      "chunk_id": "c7762cf5824023f1",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ESP32-S3 integrates two MCPWMs that can be used to drive digital motors and smart light. Each MCP",
+      "chunk_id": "f426be2a7342aabe",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "PWM",
+      "evidence": "MCPWM peripheral has one clock divider (prescaler), three PWM timers, three PWM operators, and a capture module. PWM ti",
+      "chunk_id": "f426be2a7342aabe",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "DMA",
+      "evidence": "lses - Wrap TX mode - Wrap RX mode - Continuous TX mode - DMA access for TX mode on channel 3 - DMA access for RX mode",
+      "chunk_id": "17946c2d9b899c5d",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "or power-saving purpose, the ULP coprocessors in ESP32-S3 can also be used to measure voltage in sleep modes. By using",
+      "chunk_id": "71afbed3f925021b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "h temperature. The voltage is internally converted via an ADC into a digital value. The temperature sensor has a range",
+      "chunk_id": "65101fdbfda2f6b1",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "it allow relatively small pads to be used. Arrays of pads can also be used, so that a larger area or more points can be",
+      "chunk_id": "917eda8911ccfe8e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_4_GHZ",
+      "evidence": "The 2.4 GHz receiver demodulates the 2.4 GHz RF signal to quadratur",
+      "chunk_id": "ea53fcf43ae8348c",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_4_GHZ",
+      "evidence": "The 2.4 GHz transmitter modulates the quadrature baseband signals t",
+      "chunk_id": "e9216bbedd891e91",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_4_GHZ",
+      "evidence": "he clock generator produces quadrature clock signals of 2.4 GHz for both the receiver and the transmitter. All componen",
+      "chunk_id": "2bc50d867656885c",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "20_MHZ",
+      "evidence": "g features: - 802.11b/g/n - 802.11n MCS0-7 that supports 20 MHz and 40 MHz bandwidth - 802.11n MCS32 - 802.11n 0.4 µs gu",
+      "chunk_id": "10dd9766809fc0dd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "40_MHZ",
+      "evidence": "- 802.11b/g/n - 802.11n MCS0-7 that supports 20 MHz and 40 MHz bandwidth - 802.11n MCS32 - 802.11n 0.4 µs guard-interva",
+      "chunk_id": "10dd9766809fc0dd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "g to eFuses, the voltage on VDD3P3_CPU should not exceed 3.3 V as the circuits responsible for burning eFuses are sensi",
+      "chunk_id": "c57223cf4ba7f61a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "500_MA",
+      "evidence": "a single power supply, the recommended output current is 500 mA or more.",
+      "chunk_id": "c57223cf4ba7f61a",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "cription 1 = VDD_SPI powered by VDD3P3_RTC via RSP I for 3.3 V flash/PSRAM 2. RSP I, Typ = 14. RSP I, Unit = Ω. ISP I,",
+      "chunk_id": "a23ed507eeaccef8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_8_V",
+      "evidence": "t when VDD_SPI is powered by Flash Voltage Regulator for 1.8 V flash/PSRAM. ISP I, Typ = 40. ISP I, Unit = mA 1 See in",
+      "chunk_id": "a23ed507eeaccef8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "| - | | Table 5-4. DC Characteristics (3.3 V, 25 °C) | | CIN, Description = Pin capacitance. CIN, Min",
+      "chunk_id": "666f47f020241eb6",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_64_V",
+      "evidence": "ption = High-level source current (VDD 1 = 3.3 V, VOH >= 2.64 V, PAD_DRIVER = 3). IOH, Min = -. IOH, Typ = 40. IOH, Max",
+      "chunk_id": "666f47f020241eb6",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "0_495_V",
+      "evidence": "cription = Low-level sink current (VDD 1 = 3.3 V, VOL = 0.495 V, PAD_DRIVER = 3). IOL, Min = -. IOL, Typ = 28. IOL, Max",
+      "chunk_id": "666f47f020241eb6",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "taken with an external 100 nF capacitor connected to the ADC, using DC signals as input, and at an ambient temperature",
+      "chunk_id": "36352e8b0b691efc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "ing rate, Unit = kSPS 2 1 To get better DNL results, you can sample multiple times and apply a filter, or calculate th",
+      "chunk_id": "36352e8b0b691efc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "The current consumption measurements are taken with a 3.3 V supply at 25 °C ambient temperature. TX current consumpt",
+      "chunk_id": "4afdfafc4ca4bfec",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_4_GHZ",
+      "evidence": "the CPU idle. Table 5-7. Current Consumption for Wi-Fi (2.4 GHz) in Active Mode Active (RF working), RF Condition = TX",
+      "chunk_id": "4afdfafc4ca4bfec",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "when accessing flash. For a flash rated at 80 Mbit/s, in SPI 2-line mode the consumption is 10 mA.",
+      "chunk_id": "0839356e1918c999",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "10_MA",
+      "evidence": "ated at 80 Mbit/s, in SPI 2-line mode the consumption is 10 mA.",
+      "chunk_id": "0839356e1918c999",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "Power off, Typ (µA) = 11 In Light-sleep mode, all related SPI pins are pulled up. For chips embedded with PSRAM, please",
+      "chunk_id": "863680ec21b30f61",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "I2C",
+      "evidence": "co-processor is powered on, peripherals such as GPIO and I2C are able to operate.",
+      "chunk_id": "863680ec21b30f61",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "8_MB",
+      "evidence": "corresponding PSRAM consumption values, e.g., 140 µA for 8 MB 8-line PSRAM (3.3 V), 200 µA for 8 MB 8-line PSRAM (1.8 V",
+      "chunk_id": "863680ec21b30f61",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "SPI",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "consumption values, e.g., 140 µA for 8 MB 8-line PSRAM (3.3 V), 200 µA for 8 MB 8-line PSRAM (1.8 V) and 40 µA for 2 M",
+      "chunk_id": "863680ec21b30f61",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "I2C",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "8_MB",
+      "evidence": "s, e.g., 140 µA for 8 MB 8-line PSRAM (3.3 V), 200 µA for 8 MB 8-line PSRAM (1.8 V) and 40 µA for 2 MB 4-line PSRAM (3.3",
+      "chunk_id": "863680ec21b30f61",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "I2C",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_8_V",
+      "evidence": "8 MB 8-line PSRAM (3.3 V), 200 µA for 8 MB 8-line PSRAM (1.8 V) and 40 µA for 2 MB 4-line PSRAM (3.3 V).2 During Deep-s",
+      "chunk_id": "863680ec21b30f61",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "I2C",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_MB",
+      "evidence": ".3 V), 200 µA for 8 MB 8-line PSRAM (1.8 V) and 40 µA for 2 MB 4-line PSRAM (3.3 V).2 During Deep-sleep, when the ULP co",
+      "chunk_id": "863680ec21b30f61",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "I2C",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "MB 8-line PSRAM (1.8 V) and 40 µA for 2 MB 4-line PSRAM (3.3 V).2 During Deep-sleep, when the ULP co-processor is power",
+      "chunk_id": "863680ec21b30f61",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_8_V",
+      "evidence": "Specifications VCC, Description = Power supply voltage (1.8 V) Power supply voltage (3.3 V). VCC, Min = 1.65 2.7. VCC,",
+      "chunk_id": "80c9a514be12dcae",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "ion = Power supply voltage (1.8 V) Power supply voltage (3.3 V). VCC, Min = 1.65 2.7. VCC, Typ = 1.80 3.3. VCC, Max = 2",
+      "chunk_id": "80c9a514be12dcae",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "4_KB",
+      "evidence": "5. TP P, Unit = ms. TSE, Description = Sector erase time (4 KB). TSE, Min = -. TSE, Typ = 70. TSE, Max = 500. TSE, Unit",
+      "chunk_id": "80c9a514be12dcae",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "32_KB",
+      "evidence": "rom previous page TBE1, Description = Block erase time (32 KB). TBE1, Min = -. TBE1, Typ = 0.2. TBE1, Max = 2. TBE1, U",
+      "chunk_id": "f97702681cb9a36e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "64_KB",
+      "evidence": "2. TBE1, Unit = s. TBE2, Description = Block erase time (64 KB). TBE2, Min = -. TBE2, Typ = 0.3. TBE2, Max = 3. TBE2, U",
+      "chunk_id": "f97702681cb9a36e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_8_V",
+      "evidence": "Specifications VCC, Description = Power supply voltage (1.8 V). VCC, Min = 1.62. VCC, Typ = 1.80. VCC, Max = 1.98. VCC",
+      "chunk_id": "f97702681cb9a36e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "VCC, Unit = V. VCC, Description = Power supply voltage (3.3 V). VCC, Min = 2.7. VCC, Typ = 3.3. VCC, Max = 3.6. VCC, U",
+      "chunk_id": "f97702681cb9a36e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2000_V",
+      "evidence": "ctro-Static, Test Conditions = HBM (Human Body Mode) 1 ± 2000 V. ESD (Electro-Static, Test Standard = JS-001. Discharge",
+      "chunk_id": "1abba67c2d7fc645",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1000_V",
+      "evidence": "itivity), Test Conditions = CDM (Charge Device Mode) 2 ± 1000 V. Discharge Sensitivity), Test Standard = JS-002. Latch u",
+      "chunk_id": "1abba67c2d7fc645",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "200_MA",
+      "evidence": "= JS-002. Latch up, Test Conditions = Current trigger ± 200 mA Voltage trigger 1.5 × VDDmax. Latch up, Test Standard =",
+      "chunk_id": "1abba67c2d7fc645",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "500_V",
+      "evidence": "ndard = JESD22-A119 1 JEDEC document JEP155 states that 500 V HBM allows safe manufacturing with a standard ESD contro",
+      "chunk_id": "1abba67c2d7fc645",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "250_V",
+      "evidence": "SD control process. 2 JEDEC document JEP157 states that 250 V CDM allows safe manufacturing with a standard ESD contro",
+      "chunk_id": "1abba67c2d7fc645",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_3_V",
+      "evidence": "less otherwise stated, the RF tests are conducted with a 3.3 V (±5%) supply at 25 ºC ambient temperature.",
+      "chunk_id": "e2bb39551a5a3186",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2484_MHZ",
+      "evidence": "quency range of operating channel, Description = 2412 ~ 2484 MHz. Wi-Fi wireless standard, Description = IEEE 802.11b/g/",
+      "chunk_id": "959f6d1a899b6fb1",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_MHZ",
+      "evidence": ", Unit = kHz. In-band spurious emissions, Description = ±2 MHz offset. In-band spurious emissions, Min = -. In-band spu",
+      "chunk_id": "b3d995ed5a46fd38",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_MHZ",
+      "evidence": ", Unit = dBm. In-band spurious emissions, Description = ±3 MHz offset. In-band spurious emissions, Min = -. In-band spu",
+      "chunk_id": "b3d995ed5a46fd38",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_MHZ",
+      "evidence": "= -. Co-channel C/I, Unit = dB. , Description = F = F0 + 1 MHz. , Min = -. , Typ = -3. , Max = -. , Unit = dB. Adjacent",
+      "chunk_id": "f6f260a5da2a6268",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_MHZ",
+      "evidence": "Adjacent channel selectivity C/I, Description = F = F0 + 2 MHz. Adjacent channel selectivity C/I, Min = -. Adjacent cha",
+      "chunk_id": "f6f260a5da2a6268",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_MHZ",
+      "evidence": "Adjacent channel selectivity C/I, Description = F = F0 + 3 MHz. Adjacent channel selectivity C/I, Min = -. Adjacent cha",
+      "chunk_id": "f6f260a5da2a6268",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_MHZ",
+      "evidence": "Adjacent channel selectivity C/I, Description = F = F0 - 3 MHz. Adjacent channel selectivity C/I, Min = -. Adjacent cha",
+      "chunk_id": "4ea7bc7dead202c9",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_MHZ",
+      "evidence": "t channel to image frequency, Description = F = Fimage + 1 MHz. Adjacent channel to image frequency, Min = -. Adjacent",
+      "chunk_id": "4ea7bc7dead202c9",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "30_MHZ",
+      "evidence": "us page Out-of-band blocking performance, Description = 30 MHz ~ 2000 MHz. Out-of-band blocking performance, Min = -. O",
+      "chunk_id": "664af724fe199d14",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2000_MHZ",
+      "evidence": "ut-of-band blocking performance, Description = 30 MHz ~ 2000 MHz. Out-of-band blocking performance, Min = -. Out-of-band",
+      "chunk_id": "664af724fe199d14",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2003_MHZ",
+      "evidence": "= dBm. Out-of-band blocking performance, Description = 2003 MHz ~ 2399 MHz. Out-of-band blocking performance, Min = -.",
+      "chunk_id": "664af724fe199d14",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2399_MHZ",
+      "evidence": "-of-band blocking performance, Description = 2003 MHz ~ 2399 MHz. Out-of-band blocking performance, Min = -. Out-of-band",
+      "chunk_id": "664af724fe199d14",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2484_MHZ",
+      "evidence": "= dBm. Out-of-band blocking performance, Description = 2484 MHz ~ 2997 MHz. Out-of-band blocking performance, Min = -.",
+      "chunk_id": "664af724fe199d14",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2997_MHZ",
+      "evidence": "-of-band blocking performance, Description = 2484 MHz ~ 2997 MHz. Out-of-band blocking performance, Min = -. Out-of-band",
+      "chunk_id": "664af724fe199d14",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3000_MHZ",
+      "evidence": "= dBm. Out-of-band blocking performance, Description = 3000 MHz ~ 12.75 GHz. Out-of-band blocking performance, Min = -.",
+      "chunk_id": "664af724fe199d14",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "12_75_GHZ",
+      "evidence": "of-band blocking performance, Description = 3000 MHz ~ 12.75 GHz. Out-of-band blocking performance, Min = -. Out-of-ban",
+      "chunk_id": "664af724fe199d14",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_MHZ",
+      "evidence": "= -. Co-channel C/I, Unit = dB. , Description = F = F0 + 2 MHz. , Min = -. , Typ = -8. , Max = -. , Unit = dB. Adjacent",
+      "chunk_id": "ba1daa5ea5d0bdcd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "4_MHZ",
+      "evidence": "Adjacent channel selectivity C/I, Description = F = F0 + 4 MHz. Adjacent channel selectivity C/I, Min = -. Adjacent cha",
+      "chunk_id": "ba1daa5ea5d0bdcd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "6_MHZ",
+      "evidence": "Adjacent channel selectivity C/I, Description = F = F0 + 6 MHz. Adjacent channel selectivity C/I, Min = -. Adjacent cha",
+      "chunk_id": "ba1daa5ea5d0bdcd",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "6_MHZ",
+      "evidence": "Adjacent channel selectivity C/I, Description = F = F0 - 6 MHz. Adjacent channel selectivity C/I, Min = -. Adjacent cha",
+      "chunk_id": "e63a33132ce2fe29",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_MHZ",
+      "evidence": "t channel to image frequency, Description = F = Fimage + 2 MHz. Adjacent channel to image frequency, Min = -. Adjacent",
+      "chunk_id": "e63a33132ce2fe29",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "30_MHZ",
+      "evidence": "it = dB. Out-of-band blocking performance, Description = 30 MHz ~ 2000 MHz. Out-of-band blocking performance, Min = -. O",
+      "chunk_id": "e63a33132ce2fe29",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2000_MHZ",
+      "evidence": "ut-of-band blocking performance, Description = 30 MHz ~ 2000 MHz. Out-of-band blocking performance, Min = -. Out-of-band",
+      "chunk_id": "e63a33132ce2fe29",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2003_MHZ",
+      "evidence": "= dBm. Out-of-band blocking performance, Description = 2003 MHz ~ 2399 MHz. Out-of-band blocking performance, Min = -.",
+      "chunk_id": "e63a33132ce2fe29",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2399_MHZ",
+      "evidence": "-of-band blocking performance, Description = 2003 MHz ~ 2399 MHz. Out-of-band blocking performance, Min = -. Out-of-band",
+      "chunk_id": "e63a33132ce2fe29",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2484_MHZ",
+      "evidence": "= dBm. Out-of-band blocking performance, Description = 2484 MHz ~ 2997 MHz. Out-of-band blocking performance, Min = -.",
+      "chunk_id": "f2810b7439011fdc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2997_MHZ",
+      "evidence": "-of-band blocking performance, Description = 2484 MHz ~ 2997 MHz. Out-of-band blocking performance, Min = -. Out-of-band",
+      "chunk_id": "f2810b7439011fdc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3000_MHZ",
+      "evidence": "= dBm. Out-of-band blocking performance, Description = 3000 MHz ~ 12.75 GHz. Out-of-band blocking performance, Min = -.",
+      "chunk_id": "f2810b7439011fdc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "12_75_GHZ",
+      "evidence": "of-band blocking performance, Description = 3000 MHz ~ 12.75 GHz. Out-of-band blocking performance, Min = -. Out-of-ban",
+      "chunk_id": "f2810b7439011fdc",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_MHZ",
+      "evidence": "= -. Co-channel C/I, Unit = dB. , Description = F = F0 + 1 MHz. , Min = -. , Typ = -6. , Max = -. , Unit = dB. , Descri",
+      "chunk_id": "ba364738160bd6d5",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_MHZ",
+      "evidence": "p = -5. , Max = -. , Unit = dB. , Description = F = F0 + 2 MHz. , Min = -. , Typ = -32. , Max = -. , Unit = dB. , Descr",
+      "chunk_id": "ba364738160bd6d5",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_MHZ",
+      "evidence": "Adjacent channel selectivity C/I, Description = F = F0 + 3 MHz. Adjacent channel selectivity C/I, Min = -. Adjacent cha",
+      "chunk_id": "ba364738160bd6d5",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_MHZ",
+      "evidence": "14 - cont'd from previous page , Description = F > F0 - 3 MHz. , Min = -. , Typ = -48. , Max = -. , Unit = dB. Image f",
+      "chunk_id": "c1fbe065c3eb6d5f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_MHZ",
+      "evidence": "t channel to image frequency, Description = F = Fimage + 1 MHz. Adjacent channel to image frequency, Min = -. Adjacent",
+      "chunk_id": "c1fbe065c3eb6d5f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_MHZ",
+      "evidence": "= -. Co-channel C/I, Unit = dB. , Description = F = F0 + 1 MHz. , Min = -. , Typ = -5. , Max = -. , Unit = dB. Adjacent",
+      "chunk_id": "28ad3055a54e8eff",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "2_MHZ",
+      "evidence": "Adjacent channel selectivity C/I, Description = F = F0 + 2 MHz. Adjacent channel selectivity C/I, Min = -. Adjacent cha",
+      "chunk_id": "28ad3055a54e8eff",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_MHZ",
+      "evidence": "Adjacent channel selectivity C/I, Description = F = F0 + 3 MHz. Adjacent channel selectivity C/I, Min = -. Adjacent cha",
+      "chunk_id": "28ad3055a54e8eff",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "3_MHZ",
+      "evidence": "Adjacent channel selectivity C/I, Description = F = F0 - 3 MHz. Adjacent channel selectivity C/I, Min = -. Adjacent cha",
+      "chunk_id": "af36d805cf452368",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "HAS_ELECTRICAL_SPEC",
+      "object_id": "1_MHZ",
+      "evidence": "t channel to image frequency, Description = F = Fimage + 1 MHz. Adjacent channel to image frequency, Min = -. Adjacent",
+      "chunk_id": "af36d805cf452368",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "pattern source file (asc) is available for download. You can import the file with software such as PADS and Altium Des",
+      "chunk_id": "0f429b7edb8c6957",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO10",
+      "evidence": "GPIO10IOVDD3P3_RTCIERTC_GPIO10TOUCH10ADC1_CH9GPIO10I/O/T GPIO10 I/O/T FSPIIO4I1/O/T SUBSPICS0 O/TFSPICS0 I1/O/T16GPIO11I",
+      "chunk_id": "3e5e32891c97e272",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO12",
+      "evidence": "GPIO12IOVDD3P3_RTCIERTC_GPIO12TOUCH12ADC2_CH1GPIO12I/O/T GPIO12 I/O/T FSPIIO6I1/O/T SUBSPICLK O/TFSPICLK I1/O/T18GPIO13I",
+      "chunk_id": "3e5e32891c97e272",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO13",
+      "evidence": "PIO13IOVDD3P3_RTCIERTC_GPIO13TOUCH13ADC2_CH2 GPIO13I/O/T GPIO13 I/O/T FSPIIO7I1/O/T SUBSPIQI1/O/T FSPIQI1/O/T19GPIO14IOV",
+      "chunk_id": "3e5e32891c97e272",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO15",
+      "evidence": "2K_PIOVDD3P3_RTCRTC_GPIO15XTAL_32K_P ADC2_CH4GPIO15I/O/T GPIO15 I/O/T U0RTSO22",
+      "chunk_id": "3e5e32891c97e272",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO16",
+      "evidence": "_N IOVDD3P3_RTCRTC_GPIO16XTAL_32K_N ADC2_CH5 GPIO16I/O/T GPIO16 I/O/T U0CTSI123GPIO17IOVDD3P3_RTCIERTC_GPIO17ADC2_CH6 GP",
+      "chunk_id": "32ac4213caf6bdaa",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO20",
+      "evidence": "3P3_RTCUSB_PU USB_PURTC_GPIO20USB_D+ADC2_CH9 GPIO20I/O/T GPIO20 I/O/T U1CTSI1CLK_OUT1 O27GPIO21IOVDD3P3_RTCRTC_GPIO21GPI",
+      "chunk_id": "32ac4213caf6bdaa",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO28",
+      "evidence": "/T GPIO27I/O/T31SPIWPIOVDD_SPIWPU, IE WPU, IESPIWPI1/O/T GPIO28 I/O/T32SPICS0IOVDD_SPIWPU, IE WPU, IESPICS0O/TGPIO29 I/O",
+      "chunk_id": "32ac4213caf6bdaa",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO31",
+      "evidence": "KO/TGPIO30 I/O/T34SPIQIOVDD_SPIWPU, IE WPU, IESPIQI1/O/T GPIO31",
+      "chunk_id": "32ac4213caf6bdaa",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO32",
+      "evidence": "I/O/T35SPIDIOVDD_SPIWPU, IE WPU, IESPIDI1/O/T GPIO32 I/O/T36SPICLK_NIOVDD_SPI/VDD3P3_CPU IEIESPICLK_P_DIFF O/",
+      "chunk_id": "8e53ee55008e5681",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO33",
+      "evidence": "ICLK_N_DIFF O/T38GPIO33IOVDD_SPI/VDD3P3_CPUIEGPIO33I/O/T GPIO33 I/O/T FSPIHDI1/O/T SUBSPIHDI1/O/T SPIIO4I1/O/T39GPIO34IO",
+      "chunk_id": "8e53ee55008e5681",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO34",
+      "evidence": "/T SPIIO4I1/O/T39GPIO34IOVDD_SPI/VDD3P3_CPUIEGPIO34I/O/T GPIO34 I/O/T FSPICS0I1/O/T SUBSPICS0 O/TSPIIO5I1/O/T40GPIO35IOV",
+      "chunk_id": "8e53ee55008e5681",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO35",
+      "evidence": "O/TSPIIO5I1/O/T40GPIO35IOVDD_SPI/VDD3P3_CPUIEGPIO35I/O/T GPIO35 I/O/T FSPIDI1/O/T SUBSPIDI1/O/T SPIIO6I1/O/T41GPIO36IOVD",
+      "chunk_id": "8e53ee55008e5681",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO36",
+      "evidence": "/T SPIIO6I1/O/T41GPIO36IOVDD_SPI/VDD3P3_CPUIEGPIO36I/O/T GPIO36 I/O/T FSPICLKI1/O/T SUBSPICLK O/TSPIIO7I1/O/T42GPIO37IOV",
+      "chunk_id": "8e53ee55008e5681",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO38",
+      "evidence": "SPIQI1/O/T SPIDQSI0/O/T43GPIO38IOVDD3P3_CPUIEGPIO38I/O/T GPIO38 I/O/T FSPIWPI1/O/T SUBSPIWPI1/O/T44MTCKIOVDD3P3_CPUIEMTC",
+      "chunk_id": "8e53ee55008e5681",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO39",
+      "evidence": "GPIO39 I/O/T CLK_OUT3OSUBSPICS1 O/T45MTDOIOVDD3P3_CPUIEMTDOO/TG",
+      "chunk_id": "68fc5938d1c4310e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO45",
+      "evidence": "CLK_OUT2O51GPIO45IOVDD3P3_CPUWPD, IE WPD, IEGPIO45I/O/T GPIO45 I/O/T52GPIO46IOVDD3P3_CPUWPD, IE WPD, IEGPIO46I/O/T GPIO",
+      "chunk_id": "68fc5938d1c4310e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO46",
+      "evidence": "IO45 I/O/T52GPIO46IOVDD3P3_CPUWPD, IE WPD, IEGPIO46I/O/T GPIO46 I/O/T53XTAL_NAnalog54XTAL_PAnalog55VDDAPower56VDDAPower5",
+      "chunk_id": "68fc5938d1c4310e",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "tain operational settings during the chip's power-up, and can be reconfigured as normal GPIO after the chip's reset 32",
+      "chunk_id": "79fbc44533698282",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "rammable fuse (eFuse) memory within a chip. The parameter can be set by programming EFUSE_PGM_DATAn_REG registers, and",
+      "chunk_id": "e9140b3a2d4b735b",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "de in which users load and execute the existing code from SPI flash 33",
+      "chunk_id": "1ac7fb3875916478",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "A boot mode in which users can download code into flash via the UART or other interfaces",
+      "chunk_id": "e53329c99ac17032",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "UART",
+      "evidence": "mode in which users can download code into flash via the UART or other interfaces (see Table 3-3 Chip Boot Mode Control",
+      "chunk_id": "e53329c99ac17032",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "CAN",
+      "evidence": "Engineer (E2E) Community for Espressif products where you can post questions, share knowledge, explore ideas, and help",
+      "chunk_id": "d3e08d314b67ce6f",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "Section 3.1 Chip Boot Mode Control · Updated Section 5.5 ADC Characteristics · Other minor updates · Removed the sampl",
+      "chunk_id": "55a95fbbeebfe365",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "GPIO20",
+      "evidence": "ded the predefined settings at reset and after reset for GPIO20 in Table 2-1 Pin Overview · Updated notes for Table 2-4",
+      "chunk_id": "55a95fbbeebfe365",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "criptions in Section 4.2.1.5 Serial Peripheral Interface (SPI) and Section 4.1.4.3 RSA Accelerator · Other minor update",
+      "chunk_id": "55a95fbbeebfe365",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "Unit (PMU) - Section 4.2.1.5 Serial Peripheral Interface (SPI) - Section 5.1 Absolute Maximum Ratings - Section 5.2 Rec",
+      "chunk_id": "0ace3ab4ffe2eaf4",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "Section 5.3 VDD_SPI Output Characteristics - Section 5.5 ADC Characteristics · Added ESP32-S3 Consolidated Pin Overvie",
+      "chunk_id": "0ace3ab4ffe2eaf4",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "SPI",
+      "evidence": "roughout · Updated pin description in Table 2-1 · Updated SPI resistance in Table 5-3 · Added information about chip ES",
+      "chunk_id": "ef5a0014ea0ef6e8",
+      "doc_id": "esp32_s3_datasheet"
+    },
+    {
+      "subject_id": "ESP32_S3",
+      "predicate": "SUPPORTS_PERIPHERAL",
+      "object_id": "ADC",
+      "evidence": "d Table 3-4 for default configurations of VDD_SPI · Added ADC calibration results in Table 5-5 · Added typical values w",
+      "chunk_id": "ef5a0014ea0ef6e8",
+      "doc_id": "esp32_s3_datasheet"
+    }
+  ]
+}
